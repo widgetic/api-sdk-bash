@@ -4,51 +4,51 @@ All URIs are relative to */v1*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**confirmPartnerAdapterConnection_0**](PartnersApi.md#confirmPartnerAdapterConnection_0) | **POST** /partners/{partnerId}/adapter-connections/{adapterId}/{credentialKey}/confirm | Confirm a partner&#39;s adapter address with the code that was emailed to it
-[**createPartnerExtraCreditsInvoice_0**](PartnersApi.md#createPartnerExtraCreditsInvoice_0) | **POST** /partners/{partnerId}/credits/extra-invoice | Buy extra credits for a partner
-[**getMyPartners_0**](PartnersApi.md#getMyPartners_0) | **GET** /partners/mine | Find the partner you administer
-[**getPartnerAdapterConnections_0**](PartnersApi.md#getPartnerAdapterConnections_0) | **GET** /partners/{partnerId}/adapter-connections | See which adapter keys a partner has connected
-[**getPartnerAnalyticsByManagedUser_0**](PartnersApi.md#getPartnerAnalyticsByManagedUser_0) | **GET** /partners/{partnerId}/analytics/managed-users | What each managed user&#39;s widgets did
-[**getPartnerAnalyticsSummary_0**](PartnersApi.md#getPartnerAnalyticsSummary_0) | **GET** /partners/{partnerId}/analytics/summary | What was done with a partner&#39;s published widgets
-[**getPartnerAnalyticsTimeline_0**](PartnersApi.md#getPartnerAnalyticsTimeline_0) | **GET** /partners/{partnerId}/analytics/timeline | What was done with a partner&#39;s widgets, day by day
-[**getPartnerAnalyticsTopWidgets_0**](PartnersApi.md#getPartnerAnalyticsTopWidgets_0) | **GET** /partners/{partnerId}/analytics/top-widgets | Which widgets were viewed the most
-[**getPartnerBillingOverview_0**](PartnersApi.md#getPartnerBillingOverview_0) | **GET** /partners/{partnerId}/billing-overview | Get comprehensive partner billing overview
-[**getPartnerContract_0**](PartnersApi.md#getPartnerContract_0) | **GET** /partners/{partnerId}/contract | Get a partner&#39;s contract
-[**getPartnerCreditBalance_0**](PartnersApi.md#getPartnerCreditBalance_0) | **GET** /partners/{partnerId}/credits/balance | Get partner credit balance
-[**getPartnerCreditTransactions_0**](PartnersApi.md#getPartnerCreditTransactions_0) | **GET** /partners/{partnerId}/credits/transactions | Get partner credit transaction history
-[**getPartnerDataDatabase_0**](PartnersApi.md#getPartnerDataDatabase_0) | **GET** /partners/{partnerId}/data-database | See the Neon database a partner keeps the data of its compositions in
-[**getPartnerDesignDefaults_0**](PartnersApi.md#getPartnerDesignDefaults_0) | **GET** /partners/{partnerId}/design-defaults | Read partner-wide design defaults
-[**getPartnerEntryContextSigning_0**](PartnersApi.md#getPartnerEntryContextSigning_0) | **GET** /partners/{partnerId}/entry-context-signing | See how the context of your embeds is signed
-[**getPartnerNotificationSettings_0**](PartnersApi.md#getPartnerNotificationSettings_0) | **GET** /partners/{partnerId}/notifications/settings | Where your notifications go
-[**getPartnerStorageDestination_0**](PartnersApi.md#getPartnerStorageDestination_0) | **GET** /partners/{partnerId}/storage | Get where a partner&#39;s uploaded files are stored
-[**getPartnerStorageUsage_0**](PartnersApi.md#getPartnerStorageUsage_0) | **GET** /partners/{partnerId}/storage/usage | What a partner&#39;s customers store
-[**listPartnerNotificationDeliveries_0**](PartnersApi.md#listPartnerNotificationDeliveries_0) | **GET** /partners/{partnerId}/notifications/deliveries | How your notifications reached you
-[**listPartnerNotifications_0**](PartnersApi.md#listPartnerNotifications_0) | **GET** /partners/{partnerId}/notifications | What your partner account was told
-[**listPartnerPresets_0**](PartnersApi.md#listPartnerPresets_0) | **GET** /partners/{partnerId}/presets | List the widgets a partner offers as presets
-[**listPartnerWorkflowPresets_0**](PartnersApi.md#listPartnerWorkflowPresets_0) | **GET** /partners/{partnerId}/workflow-presets | List the workflows a partner offers as places to start
-[**removePartnerAdapterConnection_0**](PartnersApi.md#removePartnerAdapterConnection_0) | **DELETE** /partners/{partnerId}/adapter-connections/{adapterId}/{credentialKey} | Remove an adapter key from a partner
-[**removePartnerDataDatabase_0**](PartnersApi.md#removePartnerDataDatabase_0) | **DELETE** /partners/{partnerId}/data-database | Stop keeping the data of a partner&#39;s compositions in its own database
-[**removePartnerPreset_0**](PartnersApi.md#removePartnerPreset_0) | **DELETE** /partners/{partnerId}/presets/{key} | Take a widget off the partner&#39;s presets
-[**removePartnerStorageDestination_0**](PartnersApi.md#removePartnerStorageDestination_0) | **DELETE** /partners/{partnerId}/storage | Stop storing a partner&#39;s uploaded files in its own bucket
-[**removePartnerWorkflowPreset_0**](PartnersApi.md#removePartnerWorkflowPreset_0) | **DELETE** /partners/{partnerId}/workflow-presets/{key} | Stop offering a workflow as a place to start
-[**replayPartnerNotificationDelivery_0**](PartnersApi.md#replayPartnerNotificationDelivery_0) | **POST** /partners/{partnerId}/notifications/deliveries/{deliveryId}/replay | Send a webhook delivery again
-[**rotatePartnerEntryContextSecret_0**](PartnersApi.md#rotatePartnerEntryContextSecret_0) | **POST** /partners/{partnerId}/entry-context-signing/secret | Make a secret to sign the context of your embeds
-[**rotatePartnerWebhookSecret_0**](PartnersApi.md#rotatePartnerWebhookSecret_0) | **POST** /partners/{partnerId}/notifications/webhook-secret | Make a new secret for your webhook
-[**sendPartnerNotificationTestEvent_0**](PartnersApi.md#sendPartnerNotificationTestEvent_0) | **POST** /partners/{partnerId}/notifications/test-event | Send a test event to your webhook
-[**setPartnerAdapterConnection_0**](PartnersApi.md#setPartnerAdapterConnection_0) | **PUT** /partners/{partnerId}/adapter-connections/{adapterId}/{credentialKey} | Connect an adapter key to a partner
-[**setPartnerDataDatabase_0**](PartnersApi.md#setPartnerDataDatabase_0) | **PUT** /partners/{partnerId}/data-database | Keep the data of a partner&#39;s compositions in a Neon database of its own
-[**setPartnerDesignDefaults_0**](PartnersApi.md#setPartnerDesignDefaults_0) | **PUT** /partners/{partnerId}/design-defaults | Set or clear partner-wide design defaults
-[**setPartnerPreset_0**](PartnersApi.md#setPartnerPreset_0) | **PUT** /partners/{partnerId}/presets/{key} | Make a widget a preset, or replace a preset
-[**setPartnerStorageDestination_0**](PartnersApi.md#setPartnerStorageDestination_0) | **PUT** /partners/{partnerId}/storage | Set where a partner&#39;s uploaded files are stored
-[**setPartnerWorkflowPreset_0**](PartnersApi.md#setPartnerWorkflowPreset_0) | **PUT** /partners/{partnerId}/workflow-presets/{key} | Offer a workflow as a place to start, or replace what a key offers
-[**updatePartnerEntryContextSigning_0**](PartnersApi.md#updatePartnerEntryContextSigning_0) | **PUT** /partners/{partnerId}/entry-context-signing | Require a signed context, or stop requiring it
-[**updatePartnerNotificationSettings_0**](PartnersApi.md#updatePartnerNotificationSettings_0) | **PUT** /partners/{partnerId}/notifications/settings | Choose where your notifications go
-[**verifyPartnerDataDatabase_0**](PartnersApi.md#verifyPartnerDataDatabase_0) | **POST** /partners/{partnerId}/data-database/verify | Check that a partner&#39;s own database still works
-[**verifyPartnerStorageDestination_0**](PartnersApi.md#verifyPartnerStorageDestination_0) | **POST** /partners/{partnerId}/storage/verify | Check that a partner&#39;s storage destination still works
+[**confirmPartnerAdapterConnection**](PartnersApi.md#confirmPartnerAdapterConnection) | **POST** /partners/{partnerId}/adapter-connections/{adapterId}/{credentialKey}/confirm | Confirm a partner&#39;s adapter address with the code that was emailed to it
+[**createPartnerExtraCreditsInvoice**](PartnersApi.md#createPartnerExtraCreditsInvoice) | **POST** /partners/{partnerId}/credits/extra-invoice | Buy extra credits for a partner
+[**getMyPartners**](PartnersApi.md#getMyPartners) | **GET** /partners/mine | Find the partner you administer
+[**getPartnerAdapterConnections**](PartnersApi.md#getPartnerAdapterConnections) | **GET** /partners/{partnerId}/adapter-connections | See which adapter keys a partner has connected
+[**getPartnerAnalyticsByManagedUser**](PartnersApi.md#getPartnerAnalyticsByManagedUser) | **GET** /partners/{partnerId}/analytics/managed-users | What each managed user&#39;s widgets did
+[**getPartnerAnalyticsSummary**](PartnersApi.md#getPartnerAnalyticsSummary) | **GET** /partners/{partnerId}/analytics/summary | What was done with a partner&#39;s published widgets
+[**getPartnerAnalyticsTimeline**](PartnersApi.md#getPartnerAnalyticsTimeline) | **GET** /partners/{partnerId}/analytics/timeline | What was done with a partner&#39;s widgets, day by day
+[**getPartnerAnalyticsTopWidgets**](PartnersApi.md#getPartnerAnalyticsTopWidgets) | **GET** /partners/{partnerId}/analytics/top-widgets | Which widgets were viewed the most
+[**getPartnerBillingOverview**](PartnersApi.md#getPartnerBillingOverview) | **GET** /partners/{partnerId}/billing-overview | Get comprehensive partner billing overview
+[**getPartnerContract**](PartnersApi.md#getPartnerContract) | **GET** /partners/{partnerId}/contract | Get a partner&#39;s contract
+[**getPartnerCreditBalance**](PartnersApi.md#getPartnerCreditBalance) | **GET** /partners/{partnerId}/credits/balance | Get partner credit balance
+[**getPartnerCreditTransactions**](PartnersApi.md#getPartnerCreditTransactions) | **GET** /partners/{partnerId}/credits/transactions | Get partner credit transaction history
+[**getPartnerDataDatabase**](PartnersApi.md#getPartnerDataDatabase) | **GET** /partners/{partnerId}/data-database | See the Neon database a partner keeps the data of its compositions in
+[**getPartnerDesignDefaults**](PartnersApi.md#getPartnerDesignDefaults) | **GET** /partners/{partnerId}/design-defaults | Read partner-wide design defaults
+[**getPartnerEntryContextSigning**](PartnersApi.md#getPartnerEntryContextSigning) | **GET** /partners/{partnerId}/entry-context-signing | See how the context of your embeds is signed
+[**getPartnerNotificationSettings**](PartnersApi.md#getPartnerNotificationSettings) | **GET** /partners/{partnerId}/notifications/settings | Where your notifications go
+[**getPartnerStorageDestination**](PartnersApi.md#getPartnerStorageDestination) | **GET** /partners/{partnerId}/storage | Get where a partner&#39;s uploaded files are stored
+[**getPartnerStorageUsage**](PartnersApi.md#getPartnerStorageUsage) | **GET** /partners/{partnerId}/storage/usage | What a partner&#39;s customers store
+[**listPartnerNotificationDeliveries**](PartnersApi.md#listPartnerNotificationDeliveries) | **GET** /partners/{partnerId}/notifications/deliveries | How your notifications reached you
+[**listPartnerNotifications**](PartnersApi.md#listPartnerNotifications) | **GET** /partners/{partnerId}/notifications | What your partner account was told
+[**listPartnerPresets**](PartnersApi.md#listPartnerPresets) | **GET** /partners/{partnerId}/presets | List the widgets a partner offers as presets
+[**listPartnerWorkflowPresets**](PartnersApi.md#listPartnerWorkflowPresets) | **GET** /partners/{partnerId}/workflow-presets | List the workflows a partner offers as places to start
+[**removePartnerAdapterConnection**](PartnersApi.md#removePartnerAdapterConnection) | **DELETE** /partners/{partnerId}/adapter-connections/{adapterId}/{credentialKey} | Remove an adapter key from a partner
+[**removePartnerDataDatabase**](PartnersApi.md#removePartnerDataDatabase) | **DELETE** /partners/{partnerId}/data-database | Stop keeping the data of a partner&#39;s compositions in its own database
+[**removePartnerPreset**](PartnersApi.md#removePartnerPreset) | **DELETE** /partners/{partnerId}/presets/{key} | Take a widget off the partner&#39;s presets
+[**removePartnerStorageDestination**](PartnersApi.md#removePartnerStorageDestination) | **DELETE** /partners/{partnerId}/storage | Stop storing a partner&#39;s uploaded files in its own bucket
+[**removePartnerWorkflowPreset**](PartnersApi.md#removePartnerWorkflowPreset) | **DELETE** /partners/{partnerId}/workflow-presets/{key} | Stop offering a workflow as a place to start
+[**replayPartnerNotificationDelivery**](PartnersApi.md#replayPartnerNotificationDelivery) | **POST** /partners/{partnerId}/notifications/deliveries/{deliveryId}/replay | Send a webhook delivery again
+[**rotatePartnerEntryContextSecret**](PartnersApi.md#rotatePartnerEntryContextSecret) | **POST** /partners/{partnerId}/entry-context-signing/secret | Make a secret to sign the context of your embeds
+[**rotatePartnerWebhookSecret**](PartnersApi.md#rotatePartnerWebhookSecret) | **POST** /partners/{partnerId}/notifications/webhook-secret | Make a new secret for your webhook
+[**sendPartnerNotificationTestEvent**](PartnersApi.md#sendPartnerNotificationTestEvent) | **POST** /partners/{partnerId}/notifications/test-event | Send a test event to your webhook
+[**setPartnerAdapterConnection**](PartnersApi.md#setPartnerAdapterConnection) | **PUT** /partners/{partnerId}/adapter-connections/{adapterId}/{credentialKey} | Connect an adapter key to a partner
+[**setPartnerDataDatabase**](PartnersApi.md#setPartnerDataDatabase) | **PUT** /partners/{partnerId}/data-database | Keep the data of a partner&#39;s compositions in a Neon database of its own
+[**setPartnerDesignDefaults**](PartnersApi.md#setPartnerDesignDefaults) | **PUT** /partners/{partnerId}/design-defaults | Set or clear partner-wide design defaults
+[**setPartnerPreset**](PartnersApi.md#setPartnerPreset) | **PUT** /partners/{partnerId}/presets/{key} | Make a widget a preset, or replace a preset
+[**setPartnerStorageDestination**](PartnersApi.md#setPartnerStorageDestination) | **PUT** /partners/{partnerId}/storage | Set where a partner&#39;s uploaded files are stored
+[**setPartnerWorkflowPreset**](PartnersApi.md#setPartnerWorkflowPreset) | **PUT** /partners/{partnerId}/workflow-presets/{key} | Offer a workflow as a place to start, or replace what a key offers
+[**updatePartnerEntryContextSigning**](PartnersApi.md#updatePartnerEntryContextSigning) | **PUT** /partners/{partnerId}/entry-context-signing | Require a signed context, or stop requiring it
+[**updatePartnerNotificationSettings**](PartnersApi.md#updatePartnerNotificationSettings) | **PUT** /partners/{partnerId}/notifications/settings | Choose where your notifications go
+[**verifyPartnerDataDatabase**](PartnersApi.md#verifyPartnerDataDatabase) | **POST** /partners/{partnerId}/data-database/verify | Check that a partner&#39;s own database still works
+[**verifyPartnerStorageDestination**](PartnersApi.md#verifyPartnerStorageDestination) | **POST** /partners/{partnerId}/storage/verify | Check that a partner&#39;s storage destination still works
 
 
 
-## confirmPartnerAdapterConnection_0
+## confirmPartnerAdapterConnection
 
 Confirm a partner's adapter address with the code that was emailed to it
 
@@ -70,7 +70,7 @@ Widgetic administrator.
 ### Example
 
 ```bash
-client.sh confirmPartnerAdapterConnection_0 partnerId=value adapterId=value credentialKey=value
+client.sh confirmPartnerAdapterConnection partnerId=value adapterId=value credentialKey=value
 ```
 
 ### Parameters
@@ -85,7 +85,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-[**SetUserAdapterConnection200Response**](SetUserAdapterConnection200Response.md)
+[**AdapterConnectionResponse**](AdapterConnectionResponse.md)
 
 ### Authorization
 
@@ -99,7 +99,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## createPartnerExtraCreditsInvoice_0
+## createPartnerExtraCreditsInvoice
 
 Buy extra credits for a partner
 
@@ -130,7 +130,7 @@ needs 'billing:write'.
 ### Example
 
 ```bash
-client.sh createPartnerExtraCreditsInvoice_0 partnerId=value Idempotency-Key:value
+client.sh createPartnerExtraCreditsInvoice partnerId=value Idempotency-Key:value
 ```
 
 ### Parameters
@@ -158,15 +158,16 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getMyPartners_0
+## getMyPartners
 
 Find the partner you administer
 
 Returns the partner (nearly always one) that the signed-in account administers, with the id every other
 partner route asks for and the standing it is in: 'active', 'inactive' (not activated yet), 'suspended'
 (paused, with the reason Widgetic gave) or 'payment_arrears' (a contract invoice is past its due date and
-unpaid, since 'overdueSince'; the partner is stopped until it is paid). A partner API key is that account's
-key, so it reads its own partner here.
+unpaid, since 'overdueSince'; the partner is stopped until it is paid). A partner API key ('wgt_prt_') is that
+account's key, and so is a workspace key ('wdg_org_') of the partner's home workspace, so either reads its own
+partner here.
 
 An account that administers no partner is not refused: it gets 'standing: not_a_partner' and an empty
 list, so a dashboard can tell \"this is not a partner account\" from \"something failed\".
@@ -177,7 +178,7 @@ dashboard has to say why.
 ### Example
 
 ```bash
-client.sh getMyPartners_0
+client.sh getMyPartners
 ```
 
 ### Parameters
@@ -200,7 +201,7 @@ This endpoint does not need any parameter.
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getPartnerAdapterConnections_0
+## getPartnerAdapterConnections
 
 See which adapter keys a partner has connected
 
@@ -222,7 +223,7 @@ The caller must be the person who administers the partner (an API key of that ac
 ### Example
 
 ```bash
-client.sh getPartnerAdapterConnections_0 partnerId=value
+client.sh getPartnerAdapterConnections partnerId=value
 ```
 
 ### Parameters
@@ -234,7 +235,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-[**GetUserAdapterConnections200Response**](GetUserAdapterConnections200Response.md)
+[**AdapterConnectionListResponse**](AdapterConnectionListResponse.md)
 
 ### Authorization
 
@@ -248,7 +249,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getPartnerAnalyticsByManagedUser_0
+## getPartnerAnalyticsByManagedUser
 
 What each managed user's widgets did
 
@@ -268,7 +269,7 @@ partner (an API key of that account works, with the 'partner:read' scope), or a 
 ### Example
 
 ```bash
-client.sh getPartnerAnalyticsByManagedUser_0 partnerId=value  startDate=value  endDate=value  limit=value  offset=value
+client.sh getPartnerAnalyticsByManagedUser partnerId=value  startDate=value  endDate=value  limit=value  offset=value
 ```
 
 ### Parameters
@@ -298,7 +299,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getPartnerAnalyticsSummary_0
+## getPartnerAnalyticsSummary
 
 What was done with a partner's published widgets
 
@@ -321,7 +322,7 @@ The caller must be the person who administers the partner (an API key of that ac
 ### Example
 
 ```bash
-client.sh getPartnerAnalyticsSummary_0 partnerId=value  startDate=value  endDate=value  managedUserId=value  managedUserExternalId=value
+client.sh getPartnerAnalyticsSummary partnerId=value  startDate=value  endDate=value  managedUserId=value  managedUserExternalId=value
 ```
 
 ### Parameters
@@ -351,7 +352,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getPartnerAnalyticsTimeline_0
+## getPartnerAnalyticsTimeline
 
 What was done with a partner's widgets, day by day
 
@@ -366,7 +367,7 @@ so that the first and the last day are whole days. The caller must be the person
 ### Example
 
 ```bash
-client.sh getPartnerAnalyticsTimeline_0 partnerId=value  startDate=value  endDate=value  managedUserId=value  managedUserExternalId=value
+client.sh getPartnerAnalyticsTimeline partnerId=value  startDate=value  endDate=value  managedUserId=value  managedUserExternalId=value
 ```
 
 ### Parameters
@@ -396,7 +397,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getPartnerAnalyticsTopWidgets_0
+## getPartnerAnalyticsTopWidgets
 
 Which widgets were viewed the most
 
@@ -411,7 +412,7 @@ partner (an API key of that account works, with the 'partner:read' scope), or a 
 ### Example
 
 ```bash
-client.sh getPartnerAnalyticsTopWidgets_0 partnerId=value  startDate=value  endDate=value  managedUserId=value  managedUserExternalId=value  limit=value
+client.sh getPartnerAnalyticsTopWidgets partnerId=value  startDate=value  endDate=value  managedUserId=value  managedUserExternalId=value  limit=value
 ```
 
 ### Parameters
@@ -442,17 +443,17 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getPartnerBillingOverview_0
+## getPartnerBillingOverview
 
 Get comprehensive partner billing overview
 
 Retrieves the partner's credits ('operationalCredits'), the partner's contract terms ('partnerCustomization', the same fields as 'getPartnerContract') and billing integration status. Internal negotiation notes are not part of it.
-'operationalCredits' is the one account a partner has for its credits: the account of the person who administers it. It holds 'balance' (the same balance 'getPartnerCreditBalance' reads), 'reservedBalance', 'availableBalance' (what a new operation can use) and 'recentTransactions' (the ten newest entries of the ledger 'getPartnerCreditTransactions' lists). A partner with no administrator has no account, and reads 0 and an empty list.
+'operationalCredits' is the credits of the partner's workspace, held in the one account a partner has for its credits: the account of the person who administers it. It holds 'balance' (the same balance 'getPartnerCreditBalance' reads), 'reservedBalance', 'availableBalance' (what a new operation can use) and 'recentTransactions' (the ten newest entries of the ledger 'getPartnerCreditTransactions' lists). A partner with no administrator has no account, and reads 0 and an empty list.
 
 ### Example
 
 ```bash
-client.sh getPartnerBillingOverview_0 partnerId=value
+client.sh getPartnerBillingOverview partnerId=value
 ```
 
 ### Parameters
@@ -478,7 +479,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getPartnerContract_0
+## getPartnerContract
 
 Get a partner's contract
 
@@ -493,7 +494,7 @@ partner, which is the case until Widgetic sets its terms.
 ### Example
 
 ```bash
-client.sh getPartnerContract_0 partnerId=value
+client.sh getPartnerContract partnerId=value
 ```
 
 ### Parameters
@@ -519,15 +520,17 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getPartnerCreditBalance_0
+## getPartnerCreditBalance
 
 Get partner credit balance
 
 Returns the credits the partner has, and how much of that is reserved by operations that are still running.
-A partner has ONE account for its credits: the account of the person who administers it, the same account
-its API key acts as. There is nothing else to create or to fund. What its customers' editor sessions and its
-own API calls spend comes out of that account, and the credits a paid invoice carries are added to it, so
-this is the same balance 'getUserCreditBalance' reads for that person.
+A partner's credits belong to its own workspace, the one that is made with the partner, and are all held in
+ONE account: the account of the person who administers it, the same account its API key acts as. There is
+nothing else to create or to fund. What its customers' editor sessions and its own API calls spend comes out of that
+workspace, and the credits a paid invoice carries are added to it, so this is the balance of the partner's
+workspace, where 'getUserCreditBalance' reads the workspace the request acts in. The other workspaces its
+administrator may own hold credits of their own, which are not the partner's and are not in this balance.
 
 A partner with no administrator has no account to hold credits, and reads a balance of 0.
 
@@ -536,7 +539,7 @@ Access: the person who administers the partner, or a Widgetic administrator.
 ### Example
 
 ```bash
-client.sh getPartnerCreditBalance_0 partnerId=value
+client.sh getPartnerCreditBalance partnerId=value
 ```
 
 ### Parameters
@@ -562,15 +565,17 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getPartnerCreditTransactions_0
+## getPartnerCreditTransactions
 
 Get partner credit transaction history
 
-Lists what happened to the partner's credits, newest first: the entries of the credit ledger of the account of
-the person who administers it, the one account a partner has for its credits. Every operation that spends
-credits is a 'debit' entry, and the credits an invoice carried arrive as 'credit' entries when the invoice is
-paid, so this is also how the partner's usage is read. It is the same ledger 'getUserCreditTransactions'
-reads for that person.
+Lists what happened to the partner's credits, newest first: the entries of the credit ledger of the partner's
+workspace, held in the account of the person who administers it, the one account a partner has for its credits.
+Every operation that spends credits is a 'debit' entry, the credits an invoice carried arrive as 'credit'
+entries when the invoice is paid, and the credits of a contract period that end are an 'expiration' entry, so
+this is also how the partner's usage is read. It is the statement of the partner's workspace, where
+'getUserCreditTransactions' reads the workspace the request acts in; the entries of the other workspaces its
+administrator may own are not in it.
 
 A partner with no administrator has no account, and an empty ledger.
 
@@ -581,7 +586,7 @@ Access: the person who administers the partner, or a Widgetic administrator.
 ### Example
 
 ```bash
-client.sh getPartnerCreditTransactions_0 partnerId=value  limit=value  offset=value  type=value
+client.sh getPartnerCreditTransactions partnerId=value  limit=value  offset=value  type=value
 ```
 
 ### Parameters
@@ -596,7 +601,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-[**GetPartnerCreditTransactions200Response**](GetPartnerCreditTransactions200Response.md)
+[**AccountCreditTransactionListResponse**](AccountCreditTransactionListResponse.md)
 
 ### Authorization
 
@@ -610,7 +615,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getPartnerDataDatabase_0
+## getPartnerDataDatabase
 
 See the Neon database a partner keeps the data of its compositions in
 
@@ -624,7 +629,7 @@ The caller must be the person who administers the partner (an API key of that ac
 ### Example
 
 ```bash
-client.sh getPartnerDataDatabase_0 partnerId=value
+client.sh getPartnerDataDatabase partnerId=value
 ```
 
 ### Parameters
@@ -650,14 +655,14 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getPartnerDesignDefaults_0
+## getPartnerDesignDefaults
 
 Read partner-wide design defaults
 
 ### Example
 
 ```bash
-client.sh getPartnerDesignDefaults_0 partnerId=value
+client.sh getPartnerDesignDefaults partnerId=value
 ```
 
 ### Parameters
@@ -669,7 +674,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-[**GetPartnerDesignDefaults200Response**](GetPartnerDesignDefaults200Response.md)
+[**DesignDefaultsResponse**](DesignDefaultsResponse.md)
 
 ### Authorization
 
@@ -683,7 +688,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getPartnerEntryContextSigning_0
+## getPartnerEntryContextSigning
 
 See how the context of your embeds is signed
 
@@ -699,7 +704,7 @@ account works, with the 'partner:read' scope), or a Widgetic administrator.
 ### Example
 
 ```bash
-client.sh getPartnerEntryContextSigning_0 partnerId=value
+client.sh getPartnerEntryContextSigning partnerId=value
 ```
 
 ### Parameters
@@ -725,7 +730,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getPartnerNotificationSettings_0
+## getPartnerNotificationSettings
 
 Where your notifications go
 
@@ -739,7 +744,7 @@ The caller must be the person who administers the partner (an API key of that ac
 ### Example
 
 ```bash
-client.sh getPartnerNotificationSettings_0 partnerId=value
+client.sh getPartnerNotificationSettings partnerId=value
 ```
 
 ### Parameters
@@ -765,7 +770,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getPartnerStorageDestination_0
+## getPartnerStorageDestination
 
 Get where a partner's uploaded files are stored
 
@@ -780,7 +785,7 @@ The caller must be the person who administers the partner, or a Widgetic adminis
 ### Example
 
 ```bash
-client.sh getPartnerStorageDestination_0 partnerId=value
+client.sh getPartnerStorageDestination partnerId=value
 ```
 
 ### Parameters
@@ -806,7 +811,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getPartnerStorageUsage_0
+## getPartnerStorageUsage
 
 What a partner's customers store
 
@@ -815,11 +820,11 @@ how much of it is in Widgetic's storage and how much in your own storage destina
 ('setPartnerStorageDestination'). Use it to see which customers store the most, or to charge them for it.
 
 A file is counted for a managed user when it was filed under that user: by naming 'managed_user_id' or
-'managed_user_external_id' when you upload it ('uploadsPost', or the metadata of a resumable upload), or
+'managed_user_external_id' when you upload it ('uploadFile', or the metadata of a resumable upload), or
 because it was uploaded through that user's editor session, which files everything under its user. The files
 that are not filed under anyone (your own, and the ones uploaded without naming a managed user) are the row
 whose 'managedUserId' is null. Deleted files are not counted. To list the files of one managed user, use the
-'managed_user_id' filter of 'uploadsGet'.
+'managed_user_id' filter of 'listUploads'.
 
 The answer is counted when you ask, so it is always current. The groups are ordered by size, the heaviest
 first, and 'page.hasMore' says whether more follow.
@@ -830,7 +835,7 @@ The caller must be the person who administers the partner (an API key of that ac
 ### Example
 
 ```bash
-client.sh getPartnerStorageUsage_0 partnerId=value  limit=value  offset=value
+client.sh getPartnerStorageUsage partnerId=value  limit=value  offset=value
 ```
 
 ### Parameters
@@ -858,7 +863,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## listPartnerNotificationDeliveries_0
+## listPartnerNotificationDeliveries
 
 How your notifications reached you
 
@@ -878,7 +883,7 @@ The caller must be the person who administers the partner (an API key of that ac
 ### Example
 
 ```bash
-client.sh listPartnerNotificationDeliveries_0 partnerId=value  limit=value
+client.sh listPartnerNotificationDeliveries partnerId=value  limit=value
 ```
 
 ### Parameters
@@ -905,7 +910,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## listPartnerNotifications_0
+## listPartnerNotifications
 
 What your partner account was told
 
@@ -923,7 +928,7 @@ The caller must be the person who administers the partner (an API key of that ac
 ### Example
 
 ```bash
-client.sh listPartnerNotifications_0 partnerId=value  limit=value  before=value
+client.sh listPartnerNotifications partnerId=value  limit=value  before=value
 ```
 
 ### Parameters
@@ -951,7 +956,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## listPartnerPresets_0
+## listPartnerPresets
 
 List the widgets a partner offers as presets
 
@@ -973,7 +978,7 @@ Widgetic administrator.
 ### Example
 
 ```bash
-client.sh listPartnerPresets_0 partnerId=value
+client.sh listPartnerPresets partnerId=value
 ```
 
 ### Parameters
@@ -999,7 +1004,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## listPartnerWorkflowPresets_0
+## listPartnerWorkflowPresets
 
 List the workflows a partner offers as places to start
 
@@ -1017,7 +1022,7 @@ administrator.
 ### Example
 
 ```bash
-client.sh listPartnerWorkflowPresets_0 partnerId=value
+client.sh listPartnerWorkflowPresets partnerId=value
 ```
 
 ### Parameters
@@ -1043,7 +1048,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## removePartnerAdapterConnection_0
+## removePartnerAdapterConnection
 
 Remove an adapter key from a partner
 
@@ -1060,7 +1065,7 @@ Widgetic administrator.
 ### Example
 
 ```bash
-client.sh removePartnerAdapterConnection_0 partnerId=value adapterId=value credentialKey=value
+client.sh removePartnerAdapterConnection partnerId=value adapterId=value credentialKey=value
 ```
 
 ### Parameters
@@ -1074,7 +1079,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-[**RemoveUserAdapterConnection200Response**](RemoveUserAdapterConnection200Response.md)
+[**AdapterConnectionRemovalResponse**](AdapterConnectionRemovalResponse.md)
 
 ### Authorization
 
@@ -1088,7 +1093,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## removePartnerDataDatabase_0
+## removePartnerDataDatabase
 
 Stop keeping the data of a partner's compositions in its own database
 
@@ -1109,7 +1114,7 @@ Widgetic administrator.
 ### Example
 
 ```bash
-client.sh removePartnerDataDatabase_0 partnerId=value
+client.sh removePartnerDataDatabase partnerId=value
 ```
 
 ### Parameters
@@ -1135,7 +1140,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## removePartnerPreset_0
+## removePartnerPreset
 
 Take a widget off the partner's presets
 
@@ -1147,7 +1152,7 @@ Removing a preset the partner does not have is not an error: the answer is 'remo
 ### Example
 
 ```bash
-client.sh removePartnerPreset_0 partnerId=value key=value
+client.sh removePartnerPreset partnerId=value key=value
 ```
 
 ### Parameters
@@ -1174,7 +1179,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## removePartnerStorageDestination_0
+## removePartnerStorageDestination
 
 Stop storing a partner's uploaded files in its own bucket
 
@@ -1191,7 +1196,7 @@ The caller must be the person who administers the partner, or a Widgetic adminis
 ### Example
 
 ```bash
-client.sh removePartnerStorageDestination_0 partnerId=value
+client.sh removePartnerStorageDestination partnerId=value
 ```
 
 ### Parameters
@@ -1217,7 +1222,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## removePartnerWorkflowPreset_0
+## removePartnerWorkflowPreset
 
 Stop offering a workflow as a place to start
 
@@ -1229,7 +1234,7 @@ Removing a starting point the partner does not offer is not an error: the answer
 ### Example
 
 ```bash
-client.sh removePartnerWorkflowPreset_0 partnerId=value key=value
+client.sh removePartnerWorkflowPreset partnerId=value key=value
 ```
 
 ### Parameters
@@ -1256,7 +1261,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## replayPartnerNotificationDelivery_0
+## replayPartnerNotificationDelivery
 
 Send a webhook delivery again
 
@@ -1272,7 +1277,7 @@ administrator.
 ### Example
 
 ```bash
-client.sh replayPartnerNotificationDelivery_0 partnerId=value deliveryId=value Idempotency-Key:value
+client.sh replayPartnerNotificationDelivery partnerId=value deliveryId=value Idempotency-Key:value
 ```
 
 ### Parameters
@@ -1300,7 +1305,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## rotatePartnerEntryContextSecret_0
+## rotatePartnerEntryContextSecret
 
 Make a secret to sign the context of your embeds
 
@@ -1363,7 +1368,7 @@ person who administers the partner, or a Widgetic administrator.
 ### Example
 
 ```bash
-client.sh rotatePartnerEntryContextSecret_0 partnerId=value Idempotency-Key:value
+client.sh rotatePartnerEntryContextSecret partnerId=value Idempotency-Key:value
 ```
 
 ### Parameters
@@ -1390,7 +1395,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## rotatePartnerWebhookSecret_0
+## rotatePartnerWebhookSecret
 
 Make a new secret for your webhook
 
@@ -1410,7 +1415,7 @@ Widgetic administrator.
 ### Example
 
 ```bash
-client.sh rotatePartnerWebhookSecret_0 partnerId=value Idempotency-Key:value
+client.sh rotatePartnerWebhookSecret partnerId=value Idempotency-Key:value
 ```
 
 ### Parameters
@@ -1437,7 +1442,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## sendPartnerNotificationTestEvent_0
+## sendPartnerNotificationTestEvent
 
 Send a test event to your webhook
 
@@ -1467,7 +1472,7 @@ administers the partner, or a Widgetic administrator. Five tests a minute.
 ### Example
 
 ```bash
-client.sh sendPartnerNotificationTestEvent_0 partnerId=value Idempotency-Key:value
+client.sh sendPartnerNotificationTestEvent partnerId=value Idempotency-Key:value
 ```
 
 ### Parameters
@@ -1495,7 +1500,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## setPartnerAdapterConnection_0
+## setPartnerAdapterConnection
 
 Connect an adapter key to a partner
 
@@ -1529,7 +1534,7 @@ Widgetic administrator. A retry is harmless: saving the same key twice only refr
 ### Example
 
 ```bash
-client.sh setPartnerAdapterConnection_0 partnerId=value adapterId=value credentialKey=value
+client.sh setPartnerAdapterConnection partnerId=value adapterId=value credentialKey=value
 ```
 
 ### Parameters
@@ -1544,7 +1549,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-[**SetUserAdapterConnection200Response**](SetUserAdapterConnection200Response.md)
+[**AdapterConnectionResponse**](AdapterConnectionResponse.md)
 
 ### Authorization
 
@@ -1558,7 +1563,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## setPartnerDataDatabase_0
+## setPartnerDataDatabase
 
 Keep the data of a partner's compositions in a Neon database of its own
 
@@ -1616,7 +1621,7 @@ checked and saved.
 ### Example
 
 ```bash
-client.sh setPartnerDataDatabase_0 partnerId=value
+client.sh setPartnerDataDatabase partnerId=value
 ```
 
 ### Parameters
@@ -1643,7 +1648,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## setPartnerDesignDefaults_0
+## setPartnerDesignDefaults
 
 Set or clear partner-wide design defaults
 
@@ -1653,7 +1658,7 @@ widget base and under each managed user's default and the request body.
 ### Example
 
 ```bash
-client.sh setPartnerDesignDefaults_0 partnerId=value
+client.sh setPartnerDesignDefaults partnerId=value
 ```
 
 ### Parameters
@@ -1666,7 +1671,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-[**GetPartnerDesignDefaults200Response**](GetPartnerDesignDefaults200Response.md)
+[**DesignDefaultsResponse**](DesignDefaultsResponse.md)
 
 ### Authorization
 
@@ -1680,7 +1685,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## setPartnerPreset_0
+## setPartnerPreset
 
 Make a widget a preset, or replace a preset
 
@@ -1702,7 +1707,7 @@ Deleting the widget removes its preset.
 ### Example
 
 ```bash
-client.sh setPartnerPreset_0 partnerId=value key=value
+client.sh setPartnerPreset partnerId=value key=value
 ```
 
 ### Parameters
@@ -1730,14 +1735,14 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## setPartnerStorageDestination_0
+## setPartnerStorageDestination
 
 Set where a partner's uploaded files are stored
 
 Points the partner at a bucket of its own on an S3-compatible service (Cloudflare R2, Amazon S3,
 Wasabi, MinIO and the like). From then on, every file the account that administers the
 partner stores is kept in that bucket instead of with Widgetic, whichever way it arrives: a file sent with
-'uploadsPost' (with an API key, an SDK token, an editor session or from the Widgetic website), a resumable
+'uploadFile' (with an API key, an SDK token, an editor session or from the Widgetic website), a resumable
 upload, the media library, and the files the agent tools and the MCP server save. It takes none of the
 account's storage allowance, and its 'url' is served from 'publicBaseUrl'. The chunks of a resumable
 upload wait in Widgetic's temporary staging area until it is completed and are removed then: the finished
@@ -1777,7 +1782,7 @@ is refused with 403 whether or not the partner exists. Widgetic administrators c
 ### Example
 
 ```bash
-client.sh setPartnerStorageDestination_0 partnerId=value
+client.sh setPartnerStorageDestination partnerId=value
 ```
 
 ### Parameters
@@ -1804,7 +1809,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## setPartnerWorkflowPreset_0
+## setPartnerWorkflowPreset
 
 Offer a workflow as a place to start, or replace what a key offers
 
@@ -1835,7 +1840,7 @@ administrator, who offers the partner's workflow on its behalf.
 ### Example
 
 ```bash
-client.sh setPartnerWorkflowPreset_0 partnerId=value key=value
+client.sh setPartnerWorkflowPreset partnerId=value key=value
 ```
 
 ### Parameters
@@ -1863,7 +1868,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## updatePartnerEntryContextSigning_0
+## updatePartnerEntryContextSigning
 
 Require a signed context, or stop requiring it
 
@@ -1885,7 +1890,7 @@ Widgetic administrator.
 ### Example
 
 ```bash
-client.sh updatePartnerEntryContextSigning_0 partnerId=value Idempotency-Key:value
+client.sh updatePartnerEntryContextSigning partnerId=value Idempotency-Key:value
 ```
 
 ### Parameters
@@ -1913,7 +1918,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## updatePartnerNotificationSettings_0
+## updatePartnerNotificationSettings
 
 Choose where your notifications go
 
@@ -1950,7 +1955,7 @@ The caller must be the person who administers the partner, or a Widgetic adminis
 ### Example
 
 ```bash
-client.sh updatePartnerNotificationSettings_0 partnerId=value Idempotency-Key:value
+client.sh updatePartnerNotificationSettings partnerId=value Idempotency-Key:value
 ```
 
 ### Parameters
@@ -1978,7 +1983,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## verifyPartnerDataDatabase_0
+## verifyPartnerDataDatabase
 
 Check that a partner's own database still works
 
@@ -1999,7 +2004,7 @@ Widgetic administrator.
 ### Example
 
 ```bash
-client.sh verifyPartnerDataDatabase_0 partnerId=value
+client.sh verifyPartnerDataDatabase partnerId=value
 ```
 
 ### Parameters
@@ -2025,7 +2030,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## verifyPartnerStorageDestination_0
+## verifyPartnerStorageDestination
 
 Check that a partner's storage destination still works
 
@@ -2043,7 +2048,7 @@ The caller must be the person who administers the partner, or a Widgetic adminis
 ### Example
 
 ```bash
-client.sh verifyPartnerStorageDestination_0 partnerId=value
+client.sh verifyPartnerStorageDestination partnerId=value
 ```
 
 ### Parameters

@@ -17,6 +17,7 @@ Name | Type | Description | Notes
 **conversationUnderscoreid** | **string** |  | [optional] [default to null]
 **managedUnderscoreuserUnderscoreid** | **string** |  | [optional] [default to null]
 **purpose** | **string** |  | [optional] [default to null]
+**libraryUnderscorefolderUnderscorepath** | **string** |  | [optional] [default to null]
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 

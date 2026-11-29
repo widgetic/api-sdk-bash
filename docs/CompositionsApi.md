@@ -4,46 +4,49 @@ All URIs are relative to */v1*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**addAiAnswersKnowledgeDocument_0**](CompositionsApi.md#addAiAnswersKnowledgeDocument_0) | **POST** /compositions/{id}/adapters/ai-answers/knowledge/documents | Add a document for a widget&#39;s AI to answer from
-[**addAiAnswersKnowledgeFile_0**](CompositionsApi.md#addAiAnswersKnowledgeFile_0) | **POST** /compositions/{id}/adapters/ai-answers/knowledge/documents/file | Add a text file or a picture of a document (a PDF once PDFs are read) for a widget&#39;s AI to answer from
-[**checkCompositionAccess_0**](CompositionsApi.md#checkCompositionAccess_0) | **GET** /compositions/{id}/access | Check Composition Access
-[**createCompositionContentItem_0**](CompositionsApi.md#createCompositionContentItem_0) | **POST** /compositions/{id}/content/{list}/items | Add a content list item
-[**createCompositionDatabaseRecord_0**](CompositionsApi.md#createCompositionDatabaseRecord_0) | **POST** /compositions/{id}/database/{table} | Create Record In Composition Database
-[**createComposition_0**](CompositionsApi.md#createComposition_0) | **POST** /compositions | Create Composition
-[**deleteCompositionContentItem_0**](CompositionsApi.md#deleteCompositionContentItem_0) | **DELETE** /compositions/{id}/content/{list}/items/{itemId} | Delete a content list item
-[**deleteCompositionDataSource_0**](CompositionsApi.md#deleteCompositionDataSource_0) | **DELETE** /compositions/{id}/data-source | Remove the composition data source binding
-[**deleteCompositionDatabaseRecord_0**](CompositionsApi.md#deleteCompositionDatabaseRecord_0) | **DELETE** /compositions/{id}/database/{table}/{recordId} | Delete Record From Composition Database
-[**deleteComposition_0**](CompositionsApi.md#deleteComposition_0) | **DELETE** /compositions/{id} | Delete Composition
-[**describeCompositionEntries_0**](CompositionsApi.md#describeCompositionEntries_0) | **GET** /compositions/{id}/entries | Describe What a Composition Keeps
-[**duplicateComposition_0**](CompositionsApi.md#duplicateComposition_0) | **POST** /compositions/{id}/duplicate | Duplicate Composition
-[**getAiAnswersKnowledge_0**](CompositionsApi.md#getAiAnswersKnowledge_0) | **GET** /compositions/{id}/adapters/ai-answers/knowledge | See the documents a widget&#39;s AI answers from
-[**getAllCompositions_0**](CompositionsApi.md#getAllCompositions_0) | **GET** /compositions | Get All Compositions
-[**getCompositionById_0**](CompositionsApi.md#getCompositionById_0) | **GET** /compositions/{id} | Get Composition
-[**getCompositionContentSchema_0**](CompositionsApi.md#getCompositionContentSchema_0) | **GET** /compositions/{id}/schema/content | Get Content Schema
-[**getCompositionContent_0**](CompositionsApi.md#getCompositionContent_0) | **GET** /compositions/{id}/content | Get Current Content
-[**getCompositionDataSource_0**](CompositionsApi.md#getCompositionDataSource_0) | **GET** /compositions/{id}/data-source | Read the composition data source binding
-[**getCompositionDatabaseRecord_0**](CompositionsApi.md#getCompositionDatabaseRecord_0) | **GET** /compositions/{id}/database/{table}/{recordId} | Get Record From Composition Database
-[**getCompositionDatabaseRecords_0**](CompositionsApi.md#getCompositionDatabaseRecords_0) | **GET** /compositions/{id}/database/{table} | Get All Records From Composition Database Table
-[**getCompositionDesignSchema_0**](CompositionsApi.md#getCompositionDesignSchema_0) | **GET** /compositions/{id}/schema/design | Get Design Schema
-[**getCompositionDesign_0**](CompositionsApi.md#getCompositionDesign_0) | **GET** /compositions/{id}/design | Get Composition Design
-[**getCompositionEmbedSchema_0**](CompositionsApi.md#getCompositionEmbedSchema_0) | **GET** /compositions/{id}/schema/embed | Get Embed Schema
-[**getCompositionEmbedSettings_0**](CompositionsApi.md#getCompositionEmbedSettings_0) | **GET** /compositions/{id}/embed-settings | Get Composition Embed Settings
-[**getCompositionPreview_0**](CompositionsApi.md#getCompositionPreview_0) | **GET** /compositions/{id}/preview | Get Composition Preview
-[**getCompositionVersions_0**](CompositionsApi.md#getCompositionVersions_0) | **GET** /compositions/{id}/versions | Get Composition Versions
-[**getCompositionsBatch_0**](CompositionsApi.md#getCompositionsBatch_0) | **POST** /compositions/batch | Get Compositions Batch
-[**patchCompositionContentItem_0**](CompositionsApi.md#patchCompositionContentItem_0) | **PATCH** /compositions/{id}/content/{list}/items/{itemId} | Update a content list item
-[**readCompositionEntries_0**](CompositionsApi.md#readCompositionEntries_0) | **GET** /compositions/{id}/entries/{table} | Read the Entries of a Composition&#39;s Table
-[**removeAiAnswersKnowledgeDocument_0**](CompositionsApi.md#removeAiAnswersKnowledgeDocument_0) | **DELETE** /compositions/{id}/adapters/ai-answers/knowledge/documents/{documentId} | Remove a document from a widget&#39;s knowledge base
-[**setCompositionDataSource_0**](CompositionsApi.md#setCompositionDataSource_0) | **PUT** /compositions/{id}/data-source | Bind a public JSON data source for embed refresh
-[**setDynamicContent_0**](CompositionsApi.md#setDynamicContent_0) | **PUT** /compositions/{id}/content | Set Dynamic Content
-[**updateCompositionDatabaseRecord_0**](CompositionsApi.md#updateCompositionDatabaseRecord_0) | **PUT** /compositions/{id}/database/{table}/{recordId} | Update Record In Composition Database
-[**updateCompositionStatus_0**](CompositionsApi.md#updateCompositionStatus_0) | **PUT** /compositions/{id}/status | Update Composition Status
-[**updateComposition_0**](CompositionsApi.md#updateComposition_0) | **PUT** /compositions/{id} | Update Composition
-[**validateCompositionContent_0**](CompositionsApi.md#validateCompositionContent_0) | **POST** /compositions/{id}/content/validate | Validate Content
+[**addAiAnswersKnowledgeDocument**](CompositionsApi.md#addAiAnswersKnowledgeDocument) | **POST** /compositions/{id}/adapters/ai-answers/knowledge/documents | Add a document for a widget&#39;s AI to answer from
+[**addAiAnswersKnowledgeFile**](CompositionsApi.md#addAiAnswersKnowledgeFile) | **POST** /compositions/{id}/adapters/ai-answers/knowledge/documents/file | Add a text file or a picture of a document (a PDF once PDFs are read) for a widget&#39;s AI to answer from
+[**checkCompositionAccess**](CompositionsApi.md#checkCompositionAccess) | **GET** /compositions/{id}/access | Check Composition Access
+[**createComposition**](CompositionsApi.md#createComposition) | **POST** /compositions | Create Composition
+[**createCompositionContentItem**](CompositionsApi.md#createCompositionContentItem) | **POST** /compositions/{id}/content/{list}/items | Add a content list item
+[**createCompositionDatabaseRecord**](CompositionsApi.md#createCompositionDatabaseRecord) | **POST** /compositions/{id}/database/{table} | Create Record In Composition Database
+[**deleteComposition**](CompositionsApi.md#deleteComposition) | **DELETE** /compositions/{id} | Delete Composition
+[**deleteCompositionContentItem**](CompositionsApi.md#deleteCompositionContentItem) | **DELETE** /compositions/{id}/content/{list}/items/{itemId} | Delete a content list item
+[**deleteCompositionDataSource**](CompositionsApi.md#deleteCompositionDataSource) | **DELETE** /compositions/{id}/data-source | Remove the composition data source binding
+[**deleteCompositionDatabaseRecord**](CompositionsApi.md#deleteCompositionDatabaseRecord) | **DELETE** /compositions/{id}/database/{table}/{recordId} | Delete Record From Composition Database
+[**deleteCompositionEntryItems**](CompositionsApi.md#deleteCompositionEntryItems) | **DELETE** /compositions/{id}/entries/{table}/items | Delete composition entry items by id or host context
+[**describeCompositionEntries**](CompositionsApi.md#describeCompositionEntries) | **GET** /compositions/{id}/entries | Describe What a Composition Keeps
+[**duplicateComposition**](CompositionsApi.md#duplicateComposition) | **POST** /compositions/{id}/duplicate | Duplicate Composition
+[**exportCompositionEntryItems**](CompositionsApi.md#exportCompositionEntryItems) | **GET** /compositions/{id}/entries/{table}/export | Export composition entry items
+[**getAiAnswersKnowledge**](CompositionsApi.md#getAiAnswersKnowledge) | **GET** /compositions/{id}/adapters/ai-answers/knowledge | See the documents a widget&#39;s AI answers from
+[**getAllCompositions**](CompositionsApi.md#getAllCompositions) | **GET** /compositions | Get All Compositions
+[**getCompositionById**](CompositionsApi.md#getCompositionById) | **GET** /compositions/{id} | Get Composition
+[**getCompositionContent**](CompositionsApi.md#getCompositionContent) | **GET** /compositions/{id}/content | Get Current Content
+[**getCompositionContentSchema**](CompositionsApi.md#getCompositionContentSchema) | **GET** /compositions/{id}/schema/content | Get Content Schema
+[**getCompositionDataSource**](CompositionsApi.md#getCompositionDataSource) | **GET** /compositions/{id}/data-source | Read the composition data source binding
+[**getCompositionDatabaseRecord**](CompositionsApi.md#getCompositionDatabaseRecord) | **GET** /compositions/{id}/database/{table}/{recordId} | Get Record From Composition Database
+[**getCompositionDatabaseRecords**](CompositionsApi.md#getCompositionDatabaseRecords) | **GET** /compositions/{id}/database/{table} | Get All Records From Composition Database Table
+[**getCompositionDesign**](CompositionsApi.md#getCompositionDesign) | **GET** /compositions/{id}/design | Get Composition Design
+[**getCompositionDesignSchema**](CompositionsApi.md#getCompositionDesignSchema) | **GET** /compositions/{id}/schema/design | Get Design Schema
+[**getCompositionEmbedSchema**](CompositionsApi.md#getCompositionEmbedSchema) | **GET** /compositions/{id}/schema/embed | Get Embed Schema
+[**getCompositionEmbedSettings**](CompositionsApi.md#getCompositionEmbedSettings) | **GET** /compositions/{id}/embed-settings | Get Composition Embed Settings
+[**getCompositionPreview**](CompositionsApi.md#getCompositionPreview) | **GET** /compositions/{id}/preview | Get Composition Preview
+[**getCompositionVersions**](CompositionsApi.md#getCompositionVersions) | **GET** /compositions/{id}/versions | Get Composition Versions
+[**getCompositionsBatch**](CompositionsApi.md#getCompositionsBatch) | **POST** /compositions/batch | Get Compositions Batch
+[**listCompositionEntryItems**](CompositionsApi.md#listCompositionEntryItems) | **GET** /compositions/{id}/entries/{table}/items | List composition entry items with paging and filters
+[**patchCompositionContentItem**](CompositionsApi.md#patchCompositionContentItem) | **PATCH** /compositions/{id}/content/{list}/items/{itemId} | Update a content list item
+[**readCompositionEntries**](CompositionsApi.md#readCompositionEntries) | **GET** /compositions/{id}/entries/{table} | Read the Entries of a Composition&#39;s Table
+[**removeAiAnswersKnowledgeDocument**](CompositionsApi.md#removeAiAnswersKnowledgeDocument) | **DELETE** /compositions/{id}/adapters/ai-answers/knowledge/documents/{documentId} | Remove a document from a widget&#39;s knowledge base
+[**setCompositionDataSource**](CompositionsApi.md#setCompositionDataSource) | **PUT** /compositions/{id}/data-source | Bind a public JSON data source for embed refresh
+[**setDynamicContent**](CompositionsApi.md#setDynamicContent) | **PUT** /compositions/{id}/content | Set Dynamic Content
+[**updateComposition**](CompositionsApi.md#updateComposition) | **PUT** /compositions/{id} | Update Composition
+[**updateCompositionDatabaseRecord**](CompositionsApi.md#updateCompositionDatabaseRecord) | **PUT** /compositions/{id}/database/{table}/{recordId} | Update Record In Composition Database
+[**updateCompositionStatus**](CompositionsApi.md#updateCompositionStatus) | **PUT** /compositions/{id}/status | Update Composition Status
+[**validateCompositionContent**](CompositionsApi.md#validateCompositionContent) | **POST** /compositions/{id}/content/validate | Validate Content
 
 
 
-## addAiAnswersKnowledgeDocument_0
+## addAiAnswersKnowledgeDocument
 
 Add a document for a widget's AI to answer from
 
@@ -74,7 +77,7 @@ counted with the partner's other customers'.
 ### Example
 
 ```bash
-client.sh addAiAnswersKnowledgeDocument_0 id=value X-Managed-User-Id:value X-Managed-User-External-Id:value
+client.sh addAiAnswersKnowledgeDocument id=value X-Managed-User-Id:value X-Managed-User-External-Id:value
 ```
 
 ### Parameters
@@ -89,7 +92,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-[**AddAiAnswersKnowledgeDocument201Response**](AddAiAnswersKnowledgeDocument201Response.md)
+[**AiAnswersKnowledgeDocumentResponse**](AiAnswersKnowledgeDocumentResponse.md)
 
 ### Authorization
 
@@ -103,7 +106,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## addAiAnswersKnowledgeFile_0
+## addAiAnswersKnowledgeFile
 
 Add a text file or a picture of a document (a PDF once PDFs are read) for a widget's AI to answer from
 
@@ -154,7 +157,7 @@ of its own: its adds are not counted with the partner's other customers'.
 ### Example
 
 ```bash
-client.sh addAiAnswersKnowledgeFile_0 id=value X-Managed-User-Id:value X-Managed-User-External-Id:value
+client.sh addAiAnswersKnowledgeFile id=value X-Managed-User-Id:value X-Managed-User-External-Id:value
 ```
 
 ### Parameters
@@ -170,7 +173,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-[**AddAiAnswersKnowledgeDocument201Response**](AddAiAnswersKnowledgeDocument201Response.md)
+[**AiAnswersKnowledgeDocumentResponse**](AiAnswersKnowledgeDocumentResponse.md)
 
 ### Authorization
 
@@ -184,7 +187,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## checkCompositionAccess_0
+## checkCompositionAccess
 
 Check Composition Access
 
@@ -193,7 +196,7 @@ Checks if the authenticated user can access a specific composition based on work
 ### Example
 
 ```bash
-client.sh checkCompositionAccess_0 id=value
+client.sh checkCompositionAccess id=value
 ```
 
 ### Parameters
@@ -219,88 +222,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## createCompositionContentItem_0
-
-Add a content list item
-
-Creates one item in a widget content list without replacing the whole list. Item field keys are widget data (camelCase or snake_case are kept as sent). Partners use this to keep galleries in sync.
-
-### Example
-
-```bash
-client.sh createCompositionContentItem_0 id=value list=value Idempotency-Key:value If-Match:value X-Managed-User-Id:value X-Managed-User-External-Id:value
-```
-
-### Parameters
-
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **id** | **string** |  | [default to null]
- **list** | **string** | List name from the content schema ('contentItems') or 'items' | [default to null]
- **idempotencyKey** | **string** | Required: a call without it is refused with '400'. A key of your own that names this one request; a UUID is ideal. It is 8 to 50 characters of letters, digits, '-' and '_'. Send the same key again when you retry (after a timeout, a dropped connection or a '5xx') and the call is carried out once: the retry gets the first answer back, marked 'X-Idempotency-Cached: true'. The same key with a different body is refused with '422', and a retry that arrives while the first call is still running with '409' (see 'Retry-After'). | [default to null]
- **createCompositionContentItemRequest** | [**CreateCompositionContentItemRequest**](CreateCompositionContentItemRequest.md) |  |
- **ifMatch** | **string** | Optional content version from ETag | [optional] [default to null]
- **xManagedUserId** | **string** | The id Widgetic gave the managed user ('POST /managed-users'). Makes this call for one of your managed users, so that a mistake in your own code cannot reach another customer's work. Send this header, or the other one, never both. Left out, the call works on your whole account, as it always has. With it, the call reaches only that user's compositions and workflows: a list shows only theirs, a composition or a workflow the call makes is filed under them, and one of another user, or one that does not exist, answers '404' (the same answer, so the call cannot be used to find out what another customer has). A managed user that is not yours answers '404' with 'MANAGED_USER_NOT_FOUND'. An empty, repeated or malformed header is '400' with 'MANAGED_USER_SCOPE_INVALID'; an empty header is never read as no header. A call that is about the whole account, such as the list of your managed users, is refused with '403' and 'MANAGED_USER_SCOPE_ROUTE_NOT_AVAILABLE': send it without the header. Only your API key can send it. The header is a limit the call asks for: whoever holds the key can leave it out, so for a credential that a customer's browser holds, use an editor session. An 'Idempotency-Key' is kept apart for each managed user. | [optional] [default to null]
- **xManagedUserExternalId** | **string** | Your own id for the managed user (its 'externalId'), when you do not keep Widgetic's. Makes this call for one of your managed users, so that a mistake in your own code cannot reach another customer's work. Send this header, or the other one, never both. Left out, the call works on your whole account, as it always has. With it, the call reaches only that user's compositions and workflows: a list shows only theirs, a composition or a workflow the call makes is filed under them, and one of another user, or one that does not exist, answers '404' (the same answer, so the call cannot be used to find out what another customer has). A managed user that is not yours answers '404' with 'MANAGED_USER_NOT_FOUND'. An empty, repeated or malformed header is '400' with 'MANAGED_USER_SCOPE_INVALID'; an empty header is never read as no header. A call that is about the whole account, such as the list of your managed users, is refused with '403' and 'MANAGED_USER_SCOPE_ROUTE_NOT_AVAILABLE': send it without the header. Only your API key can send it. The header is a limit the call asks for: whoever holds the key can leave it out, so for a credential that a customer's browser holds, use an editor session. An 'Idempotency-Key' is kept apart for each managed user. | [optional] [default to null]
-
-### Return type
-
-[**CreateCompositionContentItem201Response**](CreateCompositionContentItem201Response.md)
-
-### Authorization
-
-[apiKeyAuth](../README.md#apiKeyAuth)
-
-### HTTP request headers
-
-- **Content-Type**: application/json
-- **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
-
-## createCompositionDatabaseRecord_0
-
-Create Record In Composition Database
-
-Creates a new record in one of the composition's tables. Only the composition's own tables (made from its 'databaseSchema' or from the tables its widget declares) can be reached; any other table name answers '404'.
-
-### Example
-
-```bash
-client.sh createCompositionDatabaseRecord_0 id=value table=value Idempotency-Key:value X-Managed-User-Id:value X-Managed-User-External-Id:value
-```
-
-### Parameters
-
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **id** | **string** | ID of the composition | [default to null]
- **table** | **string** | Name of the database table | [default to null]
- **idempotencyKey** | **string** | Required: a call without it is refused with '400'. A key of your own that names this one request; a UUID is ideal. It is 8 to 50 characters of letters, digits, '-' and '_'. Send the same key again when you retry (after a timeout, a dropped connection or a '5xx') and the call is carried out once: the retry gets the first answer back, marked 'X-Idempotency-Cached: true'. The same key with a different body is refused with '422', and a retry that arrives while the first call is still running with '409' (see 'Retry-After'). | [default to null]
- **body** | **map** |  |
- **xManagedUserId** | **string** | The id Widgetic gave the managed user ('POST /managed-users'). Makes this call for one of your managed users, so that a mistake in your own code cannot reach another customer's work. Send this header, or the other one, never both. Left out, the call works on your whole account, as it always has. With it, the call reaches only that user's compositions and workflows: a list shows only theirs, a composition or a workflow the call makes is filed under them, and one of another user, or one that does not exist, answers '404' (the same answer, so the call cannot be used to find out what another customer has). A managed user that is not yours answers '404' with 'MANAGED_USER_NOT_FOUND'. An empty, repeated or malformed header is '400' with 'MANAGED_USER_SCOPE_INVALID'; an empty header is never read as no header. A call that is about the whole account, such as the list of your managed users, is refused with '403' and 'MANAGED_USER_SCOPE_ROUTE_NOT_AVAILABLE': send it without the header. Only your API key can send it. The header is a limit the call asks for: whoever holds the key can leave it out, so for a credential that a customer's browser holds, use an editor session. An 'Idempotency-Key' is kept apart for each managed user. | [optional] [default to null]
- **xManagedUserExternalId** | **string** | Your own id for the managed user (its 'externalId'), when you do not keep Widgetic's. Makes this call for one of your managed users, so that a mistake in your own code cannot reach another customer's work. Send this header, or the other one, never both. Left out, the call works on your whole account, as it always has. With it, the call reaches only that user's compositions and workflows: a list shows only theirs, a composition or a workflow the call makes is filed under them, and one of another user, or one that does not exist, answers '404' (the same answer, so the call cannot be used to find out what another customer has). A managed user that is not yours answers '404' with 'MANAGED_USER_NOT_FOUND'. An empty, repeated or malformed header is '400' with 'MANAGED_USER_SCOPE_INVALID'; an empty header is never read as no header. A call that is about the whole account, such as the list of your managed users, is refused with '403' and 'MANAGED_USER_SCOPE_ROUTE_NOT_AVAILABLE': send it without the header. Only your API key can send it. The header is a limit the call asks for: whoever holds the key can leave it out, so for a credential that a customer's browser holds, use an editor session. An 'Idempotency-Key' is kept apart for each managed user. | [optional] [default to null]
-
-### Return type
-
-[**CreateCompositionDatabaseRecord201Response**](CreateCompositionDatabaseRecord201Response.md)
-
-### Authorization
-
-[apiKeyAuth](../README.md#apiKeyAuth)
-
-### HTTP request headers
-
-- **Content-Type**: application/json
-- **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
-
-## createComposition_0
+## createComposition
 
 Create Composition
 
@@ -334,7 +256,7 @@ composition is created, not two.
 ### Example
 
 ```bash
-client.sh createComposition_0 Idempotency-Key:value X-Managed-User-Id:value X-Managed-User-External-Id:value
+client.sh createComposition Idempotency-Key:value X-Managed-User-Id:value X-Managed-User-External-Id:value
 ```
 
 ### Parameters
@@ -349,7 +271,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-[**CreateCompositionFromWidget201Response**](CreateCompositionFromWidget201Response.md)
+[**CompositionResponse**](CompositionResponse.md)
 
 ### Authorization
 
@@ -363,14 +285,132 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## deleteCompositionContentItem_0
+## createCompositionContentItem
+
+Add a content list item
+
+Creates one item in a widget content list without replacing the whole list. Item field keys are widget data (camelCase or snake_case are kept as sent). Partners use this to keep galleries in sync.
+
+### Example
+
+```bash
+client.sh createCompositionContentItem id=value list=value Idempotency-Key:value If-Match:value X-Managed-User-Id:value X-Managed-User-External-Id:value
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **id** | **string** |  | [default to null]
+ **list** | **string** | List name from the content schema ('contentItems') or 'items' | [default to null]
+ **idempotencyKey** | **string** | Required: a call without it is refused with '400'. A key of your own that names this one request; a UUID is ideal. It is 8 to 50 characters of letters, digits, '-' and '_'. Send the same key again when you retry (after a timeout, a dropped connection or a '5xx') and the call is carried out once: the retry gets the first answer back, marked 'X-Idempotency-Cached: true'. The same key with a different body is refused with '422', and a retry that arrives while the first call is still running with '409' (see 'Retry-After'). | [default to null]
+ **createCompositionContentItemRequest** | [**CreateCompositionContentItemRequest**](CreateCompositionContentItemRequest.md) |  |
+ **ifMatch** | **string** | Optional content version from ETag | [optional] [default to null]
+ **xManagedUserId** | **string** | The id Widgetic gave the managed user ('POST /managed-users'). Makes this call for one of your managed users, so that a mistake in your own code cannot reach another customer's work. Send this header, or the other one, never both. Left out, the call works on your whole account, as it always has. With it, the call reaches only that user's compositions and workflows: a list shows only theirs, a composition or a workflow the call makes is filed under them, and one of another user, or one that does not exist, answers '404' (the same answer, so the call cannot be used to find out what another customer has). A managed user that is not yours answers '404' with 'MANAGED_USER_NOT_FOUND'. An empty, repeated or malformed header is '400' with 'MANAGED_USER_SCOPE_INVALID'; an empty header is never read as no header. A call that is about the whole account, such as the list of your managed users, is refused with '403' and 'MANAGED_USER_SCOPE_ROUTE_NOT_AVAILABLE': send it without the header. Only your API key can send it. The header is a limit the call asks for: whoever holds the key can leave it out, so for a credential that a customer's browser holds, use an editor session. An 'Idempotency-Key' is kept apart for each managed user. | [optional] [default to null]
+ **xManagedUserExternalId** | **string** | Your own id for the managed user (its 'externalId'), when you do not keep Widgetic's. Makes this call for one of your managed users, so that a mistake in your own code cannot reach another customer's work. Send this header, or the other one, never both. Left out, the call works on your whole account, as it always has. With it, the call reaches only that user's compositions and workflows: a list shows only theirs, a composition or a workflow the call makes is filed under them, and one of another user, or one that does not exist, answers '404' (the same answer, so the call cannot be used to find out what another customer has). A managed user that is not yours answers '404' with 'MANAGED_USER_NOT_FOUND'. An empty, repeated or malformed header is '400' with 'MANAGED_USER_SCOPE_INVALID'; an empty header is never read as no header. A call that is about the whole account, such as the list of your managed users, is refused with '403' and 'MANAGED_USER_SCOPE_ROUTE_NOT_AVAILABLE': send it without the header. Only your API key can send it. The header is a limit the call asks for: whoever holds the key can leave it out, so for a credential that a customer's browser holds, use an editor session. An 'Idempotency-Key' is kept apart for each managed user. | [optional] [default to null]
+
+### Return type
+
+[**ContentItemWriteResultResponse**](ContentItemWriteResultResponse.md)
+
+### Authorization
+
+[apiKeyAuth](../README.md#apiKeyAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+
+## createCompositionDatabaseRecord
+
+Create Record In Composition Database
+
+Creates a new record in one of the composition's tables. Only the composition's own tables (made from its 'databaseSchema' or from the tables its widget declares) can be reached; any other table name answers '404'.
+
+### Example
+
+```bash
+client.sh createCompositionDatabaseRecord id=value table=value Idempotency-Key:value X-Managed-User-Id:value X-Managed-User-External-Id:value
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **id** | **string** | ID of the composition | [default to null]
+ **table** | **string** | Name of the database table | [default to null]
+ **idempotencyKey** | **string** | Required: a call without it is refused with '400'. A key of your own that names this one request; a UUID is ideal. It is 8 to 50 characters of letters, digits, '-' and '_'. Send the same key again when you retry (after a timeout, a dropped connection or a '5xx') and the call is carried out once: the retry gets the first answer back, marked 'X-Idempotency-Cached: true'. The same key with a different body is refused with '422', and a retry that arrives while the first call is still running with '409' (see 'Retry-After'). | [default to null]
+ **body** | **map** |  |
+ **xManagedUserId** | **string** | The id Widgetic gave the managed user ('POST /managed-users'). Makes this call for one of your managed users, so that a mistake in your own code cannot reach another customer's work. Send this header, or the other one, never both. Left out, the call works on your whole account, as it always has. With it, the call reaches only that user's compositions and workflows: a list shows only theirs, a composition or a workflow the call makes is filed under them, and one of another user, or one that does not exist, answers '404' (the same answer, so the call cannot be used to find out what another customer has). A managed user that is not yours answers '404' with 'MANAGED_USER_NOT_FOUND'. An empty, repeated or malformed header is '400' with 'MANAGED_USER_SCOPE_INVALID'; an empty header is never read as no header. A call that is about the whole account, such as the list of your managed users, is refused with '403' and 'MANAGED_USER_SCOPE_ROUTE_NOT_AVAILABLE': send it without the header. Only your API key can send it. The header is a limit the call asks for: whoever holds the key can leave it out, so for a credential that a customer's browser holds, use an editor session. An 'Idempotency-Key' is kept apart for each managed user. | [optional] [default to null]
+ **xManagedUserExternalId** | **string** | Your own id for the managed user (its 'externalId'), when you do not keep Widgetic's. Makes this call for one of your managed users, so that a mistake in your own code cannot reach another customer's work. Send this header, or the other one, never both. Left out, the call works on your whole account, as it always has. With it, the call reaches only that user's compositions and workflows: a list shows only theirs, a composition or a workflow the call makes is filed under them, and one of another user, or one that does not exist, answers '404' (the same answer, so the call cannot be used to find out what another customer has). A managed user that is not yours answers '404' with 'MANAGED_USER_NOT_FOUND'. An empty, repeated or malformed header is '400' with 'MANAGED_USER_SCOPE_INVALID'; an empty header is never read as no header. A call that is about the whole account, such as the list of your managed users, is refused with '403' and 'MANAGED_USER_SCOPE_ROUTE_NOT_AVAILABLE': send it without the header. Only your API key can send it. The header is a limit the call asks for: whoever holds the key can leave it out, so for a credential that a customer's browser holds, use an editor session. An 'Idempotency-Key' is kept apart for each managed user. | [optional] [default to null]
+
+### Return type
+
+[**CompositionDatabaseRecordResponse**](CompositionDatabaseRecordResponse.md)
+
+### Authorization
+
+[apiKeyAuth](../README.md#apiKeyAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+
+## deleteComposition
+
+Delete Composition
+
+Deletes a specific composition, and the data it keeps (the tables it declared and what visitors left in them).
+
+### Example
+
+```bash
+client.sh deleteComposition id=value X-Managed-User-Id:value X-Managed-User-External-Id:value
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **id** | **string** | The ID of the composition to delete | [default to null]
+ **xManagedUserId** | **string** | The id Widgetic gave the managed user ('POST /managed-users'). Makes this call for one of your managed users, so that a mistake in your own code cannot reach another customer's work. Send this header, or the other one, never both. Left out, the call works on your whole account, as it always has. With it, the call reaches only that user's compositions and workflows: a list shows only theirs, a composition or a workflow the call makes is filed under them, and one of another user, or one that does not exist, answers '404' (the same answer, so the call cannot be used to find out what another customer has). A managed user that is not yours answers '404' with 'MANAGED_USER_NOT_FOUND'. An empty, repeated or malformed header is '400' with 'MANAGED_USER_SCOPE_INVALID'; an empty header is never read as no header. A call that is about the whole account, such as the list of your managed users, is refused with '403' and 'MANAGED_USER_SCOPE_ROUTE_NOT_AVAILABLE': send it without the header. Only your API key can send it. The header is a limit the call asks for: whoever holds the key can leave it out, so for a credential that a customer's browser holds, use an editor session. An 'Idempotency-Key' is kept apart for each managed user. | [optional] [default to null]
+ **xManagedUserExternalId** | **string** | Your own id for the managed user (its 'externalId'), when you do not keep Widgetic's. Makes this call for one of your managed users, so that a mistake in your own code cannot reach another customer's work. Send this header, or the other one, never both. Left out, the call works on your whole account, as it always has. With it, the call reaches only that user's compositions and workflows: a list shows only theirs, a composition or a workflow the call makes is filed under them, and one of another user, or one that does not exist, answers '404' (the same answer, so the call cannot be used to find out what another customer has). A managed user that is not yours answers '404' with 'MANAGED_USER_NOT_FOUND'. An empty, repeated or malformed header is '400' with 'MANAGED_USER_SCOPE_INVALID'; an empty header is never read as no header. A call that is about the whole account, such as the list of your managed users, is refused with '403' and 'MANAGED_USER_SCOPE_ROUTE_NOT_AVAILABLE': send it without the header. Only your API key can send it. The header is a limit the call asks for: whoever holds the key can leave it out, so for a credential that a customer's browser holds, use an editor session. An 'Idempotency-Key' is kept apart for each managed user. | [optional] [default to null]
+
+### Return type
+
+(empty response body)
+
+### Authorization
+
+[apiKeyAuth](../README.md#apiKeyAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not Applicable
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+
+## deleteCompositionContentItem
 
 Delete a content list item
 
 ### Example
 
 ```bash
-client.sh deleteCompositionContentItem_0 id=value list=value itemId=value Idempotency-Key:value If-Match:value X-Managed-User-Id:value X-Managed-User-External-Id:value
+client.sh deleteCompositionContentItem id=value list=value itemId=value Idempotency-Key:value If-Match:value X-Managed-User-Id:value X-Managed-User-External-Id:value
 ```
 
 ### Parameters
@@ -402,7 +442,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## deleteCompositionDataSource_0
+## deleteCompositionDataSource
 
 Remove the composition data source binding
 
@@ -411,7 +451,7 @@ Removes the binding. Asking again, or asking for a composition that had none, is
 ### Example
 
 ```bash
-client.sh deleteCompositionDataSource_0 id=value Idempotency-Key:value X-Managed-User-Id:value X-Managed-User-External-Id:value
+client.sh deleteCompositionDataSource id=value Idempotency-Key:value X-Managed-User-Id:value X-Managed-User-External-Id:value
 ```
 
 ### Parameters
@@ -440,7 +480,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## deleteCompositionDatabaseRecord_0
+## deleteCompositionDatabaseRecord
 
 Delete Record From Composition Database
 
@@ -449,7 +489,7 @@ Deletes a specific record from one of the composition's tables. Only the composi
 ### Example
 
 ```bash
-client.sh deleteCompositionDatabaseRecord_0 id=value table=value recordId=value X-Managed-User-Id:value X-Managed-User-External-Id:value
+client.sh deleteCompositionDatabaseRecord id=value table=value recordId=value X-Managed-User-Id:value X-Managed-User-External-Id:value
 ```
 
 ### Parameters
@@ -465,7 +505,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-[**CreateCompositionDatabaseRecord201Response**](CreateCompositionDatabaseRecord201Response.md)
+[**CompositionDatabaseRecordResponse**](CompositionDatabaseRecordResponse.md)
 
 ### Authorization
 
@@ -479,16 +519,16 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## deleteComposition_0
+## deleteCompositionEntryItems
 
-Delete Composition
+Delete composition entry items by id or host context
 
-Deletes a specific composition, and the data it keeps (the tables it declared and what visitors left in them).
+Delete by comma-separated ids (1–100) or by context filters (not both). Rate limit 30 requests per minute.
 
 ### Example
 
 ```bash
-client.sh deleteComposition_0 id=value X-Managed-User-Id:value X-Managed-User-External-Id:value
+client.sh deleteCompositionEntryItems id=value table=value  ids=value  Specify as:   Specify as:  X-Managed-User-Id:value X-Managed-User-External-Id:value
 ```
 
 ### Parameters
@@ -496,13 +536,17 @@ client.sh deleteComposition_0 id=value X-Managed-User-Id:value X-Managed-User-Ex
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **id** | **string** | The ID of the composition to delete | [default to null]
+ **id** | **string** |  | [default to null]
+ **table** | **string** |  | [default to null]
+ **ids** | **string** |  | [optional] [default to null]
+ **context** | [**map[String, string]**](string.md) | Host context filters as 'context[key]=value' (max 5 keys, counting dotted 'context.key' too). Use 'column.<name>=value' for columns whose names collide with reserved parameters. | [optional] [default to null]
+ **filter** | [**map[String, string]**](string.md) | Column filters as 'filter[columnName]=value' (same meaning as bare 'columnName=value' or 'column.columnName=value'; max 10 column filters counting all spellings). A plain 'filter=value' still filters a column named 'filter'. | [optional] [default to null]
  **xManagedUserId** | **string** | The id Widgetic gave the managed user ('POST /managed-users'). Makes this call for one of your managed users, so that a mistake in your own code cannot reach another customer's work. Send this header, or the other one, never both. Left out, the call works on your whole account, as it always has. With it, the call reaches only that user's compositions and workflows: a list shows only theirs, a composition or a workflow the call makes is filed under them, and one of another user, or one that does not exist, answers '404' (the same answer, so the call cannot be used to find out what another customer has). A managed user that is not yours answers '404' with 'MANAGED_USER_NOT_FOUND'. An empty, repeated or malformed header is '400' with 'MANAGED_USER_SCOPE_INVALID'; an empty header is never read as no header. A call that is about the whole account, such as the list of your managed users, is refused with '403' and 'MANAGED_USER_SCOPE_ROUTE_NOT_AVAILABLE': send it without the header. Only your API key can send it. The header is a limit the call asks for: whoever holds the key can leave it out, so for a credential that a customer's browser holds, use an editor session. An 'Idempotency-Key' is kept apart for each managed user. | [optional] [default to null]
  **xManagedUserExternalId** | **string** | Your own id for the managed user (its 'externalId'), when you do not keep Widgetic's. Makes this call for one of your managed users, so that a mistake in your own code cannot reach another customer's work. Send this header, or the other one, never both. Left out, the call works on your whole account, as it always has. With it, the call reaches only that user's compositions and workflows: a list shows only theirs, a composition or a workflow the call makes is filed under them, and one of another user, or one that does not exist, answers '404' (the same answer, so the call cannot be used to find out what another customer has). A managed user that is not yours answers '404' with 'MANAGED_USER_NOT_FOUND'. An empty, repeated or malformed header is '400' with 'MANAGED_USER_SCOPE_INVALID'; an empty header is never read as no header. A call that is about the whole account, such as the list of your managed users, is refused with '403' and 'MANAGED_USER_SCOPE_ROUTE_NOT_AVAILABLE': send it without the header. Only your API key can send it. The header is a limit the call asks for: whoever holds the key can leave it out, so for a credential that a customer's browser holds, use an editor session. An 'Idempotency-Key' is kept apart for each managed user. | [optional] [default to null]
 
 ### Return type
 
-(empty response body)
+[**CompositionEntryDeleteSuccess**](CompositionEntryDeleteSuccess.md)
 
 ### Authorization
 
@@ -516,7 +560,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## describeCompositionEntries_0
+## describeCompositionEntries
 
 Describe What a Composition Keeps
 
@@ -533,7 +577,7 @@ An editor session cannot call this route.
 ### Example
 
 ```bash
-client.sh describeCompositionEntries_0 id=value X-Managed-User-Id:value X-Managed-User-External-Id:value
+client.sh describeCompositionEntries id=value X-Managed-User-Id:value X-Managed-User-External-Id:value
 ```
 
 ### Parameters
@@ -561,7 +605,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## duplicateComposition_0
+## duplicateComposition
 
 Duplicate Composition
 
@@ -578,7 +622,7 @@ duplicate is made, not two.
 ### Example
 
 ```bash
-client.sh duplicateComposition_0 id=value Idempotency-Key:value X-Managed-User-Id:value X-Managed-User-External-Id:value
+client.sh duplicateComposition id=value Idempotency-Key:value X-Managed-User-Id:value X-Managed-User-External-Id:value
 ```
 
 ### Parameters
@@ -608,7 +652,59 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getAiAnswersKnowledge_0
+## exportCompositionEntryItems
+
+Export composition entry items
+
+Streams up to 50,000 matching rows in batches of 1,000. Tables without cursor paging export at most one batch; when more rows exist the response sets 'X-Widgetic-Export-Truncated: true'. Rate limit 20 requests per minute.
+
+### Example
+
+```bash
+client.sh exportCompositionEntryItems id=value table=value  format=value  order=value  since=value  until=value  Specify as:   Specify as:  X-Managed-User-Id:value X-Managed-User-External-Id:value
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **id** | **string** |  | [default to null]
+ **table** | **string** |  | [default to null]
+ **format** | **string** |  | [optional] [default to csv]
+ **order** | **string** | 'desc' (the default) lists the newest entry first, 'asc' the oldest. Entries are sorted by their time, then
+by their id (compared as text, byte by byte) in the same direction, so the order of two entries made at the
+same instant is always the same; an entry with no time counts as the oldest. A table with no time column is
+sorted by its id. The managed-user feed sorts by time, then by composition id, table and id. | [optional] [default to desc]
+ **since** | **string** | Only entries made at this time or later: 'since' is INCLUSIVE (an entry made at exactly 'since' is
+returned). A date and time with an offset, such as '2026-10-01T00:00:00Z'; anything else answers 400
+'INVALID_SINCE'. An entry with no time never matches, and a table with no time column answers 400
+'ENTRY_TABLE_HAS_NO_TIME'. | [optional] [default to null]
+ **_until** | **string** | Only entries made before this time: 'until' is EXCLUSIVE (an entry made at exactly 'until' is NOT
+returned), so 'since=A&until=B' followed by 'since=B&until=C' counts every entry once. Same form and same
+refusals as 'since' (400 'INVALID_UNTIL'). | [optional] [default to null]
+ **context** | [**map[String, string]**](string.md) | Host context filters as 'context[key]=value' (max 5 keys, counting dotted 'context.key' too). Use 'column.<name>=value' for columns whose names collide with reserved parameters. | [optional] [default to null]
+ **filter** | [**map[String, string]**](string.md) | Column filters as 'filter[columnName]=value' (same meaning as bare 'columnName=value' or 'column.columnName=value'; max 10 column filters counting all spellings). A plain 'filter=value' still filters a column named 'filter'. | [optional] [default to null]
+ **xManagedUserId** | **string** | The id Widgetic gave the managed user ('POST /managed-users'). Makes this call for one of your managed users, so that a mistake in your own code cannot reach another customer's work. Send this header, or the other one, never both. Left out, the call works on your whole account, as it always has. With it, the call reaches only that user's compositions and workflows: a list shows only theirs, a composition or a workflow the call makes is filed under them, and one of another user, or one that does not exist, answers '404' (the same answer, so the call cannot be used to find out what another customer has). A managed user that is not yours answers '404' with 'MANAGED_USER_NOT_FOUND'. An empty, repeated or malformed header is '400' with 'MANAGED_USER_SCOPE_INVALID'; an empty header is never read as no header. A call that is about the whole account, such as the list of your managed users, is refused with '403' and 'MANAGED_USER_SCOPE_ROUTE_NOT_AVAILABLE': send it without the header. Only your API key can send it. The header is a limit the call asks for: whoever holds the key can leave it out, so for a credential that a customer's browser holds, use an editor session. An 'Idempotency-Key' is kept apart for each managed user. | [optional] [default to null]
+ **xManagedUserExternalId** | **string** | Your own id for the managed user (its 'externalId'), when you do not keep Widgetic's. Makes this call for one of your managed users, so that a mistake in your own code cannot reach another customer's work. Send this header, or the other one, never both. Left out, the call works on your whole account, as it always has. With it, the call reaches only that user's compositions and workflows: a list shows only theirs, a composition or a workflow the call makes is filed under them, and one of another user, or one that does not exist, answers '404' (the same answer, so the call cannot be used to find out what another customer has). A managed user that is not yours answers '404' with 'MANAGED_USER_NOT_FOUND'. An empty, repeated or malformed header is '400' with 'MANAGED_USER_SCOPE_INVALID'; an empty header is never read as no header. A call that is about the whole account, such as the list of your managed users, is refused with '403' and 'MANAGED_USER_SCOPE_ROUTE_NOT_AVAILABLE': send it without the header. Only your API key can send it. The header is a limit the call asks for: whoever holds the key can leave it out, so for a credential that a customer's browser holds, use an editor session. An 'Idempotency-Key' is kept apart for each managed user. | [optional] [default to null]
+
+### Return type
+
+**string**
+
+### Authorization
+
+[apiKeyAuth](../README.md#apiKeyAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not Applicable
+- **Accept**: text/csv, application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+
+## getAiAnswersKnowledge
 
 See the documents a widget's AI answers from
 
@@ -628,7 +724,7 @@ administrator. An API key needs the 'content:read' scope.
 ### Example
 
 ```bash
-client.sh getAiAnswersKnowledge_0 id=value X-Managed-User-Id:value X-Managed-User-External-Id:value
+client.sh getAiAnswersKnowledge id=value X-Managed-User-Id:value X-Managed-User-External-Id:value
 ```
 
 ### Parameters
@@ -656,7 +752,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getAllCompositions_0
+## getAllCompositions
 
 Get All Compositions
 
@@ -674,7 +770,7 @@ managed user.
 ### Example
 
 ```bash
-client.sh getAllCompositions_0  page=value  size=value  sort=value  widgetId=value  workspace=value  projectFolder=value  status=value  managedUserId=value  managedUserExternalId=value X-Managed-User-Id:value X-Managed-User-External-Id:value
+client.sh getAllCompositions  page=value  size=value  sort=value  widgetId=value  workspace=value  projectFolder=value  status=value  managedUserId=value  managedUserExternalId=value X-Managed-User-Id:value X-Managed-User-External-Id:value
 ```
 
 ### Parameters
@@ -712,7 +808,7 @@ Default: 'createdAt:desc'. Any other field is a 400. | [optional] [default to nu
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getCompositionById_0
+## getCompositionById
 
 Get Composition
 
@@ -736,7 +832,7 @@ a person is told who a teammate is.
 ### Example
 
 ```bash
-client.sh getCompositionById_0 id=value X-Managed-User-Id:value X-Managed-User-External-Id:value
+client.sh getCompositionById id=value If-None-Match:value X-Managed-User-Id:value X-Managed-User-External-Id:value
 ```
 
 ### Parameters
@@ -745,12 +841,13 @@ client.sh getCompositionById_0 id=value X-Managed-User-Id:value X-Managed-User-E
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **id** | **string** | Composition ID | [default to null]
+ **ifNoneMatch** | **string** | When it contains the composition's current content version (as quoted integer, e.g. '\"3\"'), and nothing else on the row changed that the version does not cover, the answer is 304 with an ETag and no body. Express's weak body-hash validators never match a numeric content version. | [optional] [default to null]
  **xManagedUserId** | **string** | The id Widgetic gave the managed user ('POST /managed-users'). Makes this call for one of your managed users, so that a mistake in your own code cannot reach another customer's work. Send this header, or the other one, never both. Left out, the call works on your whole account, as it always has. With it, the call reaches only that user's compositions and workflows: a list shows only theirs, a composition or a workflow the call makes is filed under them, and one of another user, or one that does not exist, answers '404' (the same answer, so the call cannot be used to find out what another customer has). A managed user that is not yours answers '404' with 'MANAGED_USER_NOT_FOUND'. An empty, repeated or malformed header is '400' with 'MANAGED_USER_SCOPE_INVALID'; an empty header is never read as no header. A call that is about the whole account, such as the list of your managed users, is refused with '403' and 'MANAGED_USER_SCOPE_ROUTE_NOT_AVAILABLE': send it without the header. Only your API key can send it. The header is a limit the call asks for: whoever holds the key can leave it out, so for a credential that a customer's browser holds, use an editor session. An 'Idempotency-Key' is kept apart for each managed user. | [optional] [default to null]
  **xManagedUserExternalId** | **string** | Your own id for the managed user (its 'externalId'), when you do not keep Widgetic's. Makes this call for one of your managed users, so that a mistake in your own code cannot reach another customer's work. Send this header, or the other one, never both. Left out, the call works on your whole account, as it always has. With it, the call reaches only that user's compositions and workflows: a list shows only theirs, a composition or a workflow the call makes is filed under them, and one of another user, or one that does not exist, answers '404' (the same answer, so the call cannot be used to find out what another customer has). A managed user that is not yours answers '404' with 'MANAGED_USER_NOT_FOUND'. An empty, repeated or malformed header is '400' with 'MANAGED_USER_SCOPE_INVALID'; an empty header is never read as no header. A call that is about the whole account, such as the list of your managed users, is refused with '403' and 'MANAGED_USER_SCOPE_ROUTE_NOT_AVAILABLE': send it without the header. Only your API key can send it. The header is a limit the call asks for: whoever holds the key can leave it out, so for a credential that a customer's browser holds, use an editor session. An 'Idempotency-Key' is kept apart for each managed user. | [optional] [default to null]
 
 ### Return type
 
-[**CreateCompositionFromWidget201Response**](CreateCompositionFromWidget201Response.md)
+[**CompositionResponse**](CompositionResponse.md)
 
 ### Authorization
 
@@ -764,44 +861,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getCompositionContentSchema_0
-
-Get Content Schema
-
-Retrieves the content schema for a composition based on its widget type
-
-### Example
-
-```bash
-client.sh getCompositionContentSchema_0 id=value X-Managed-User-Id:value X-Managed-User-External-Id:value
-```
-
-### Parameters
-
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **id** | **string** | ID of the composition | [default to null]
- **xManagedUserId** | **string** | The id Widgetic gave the managed user ('POST /managed-users'). Makes this call for one of your managed users, so that a mistake in your own code cannot reach another customer's work. Send this header, or the other one, never both. Left out, the call works on your whole account, as it always has. With it, the call reaches only that user's compositions and workflows: a list shows only theirs, a composition or a workflow the call makes is filed under them, and one of another user, or one that does not exist, answers '404' (the same answer, so the call cannot be used to find out what another customer has). A managed user that is not yours answers '404' with 'MANAGED_USER_NOT_FOUND'. An empty, repeated or malformed header is '400' with 'MANAGED_USER_SCOPE_INVALID'; an empty header is never read as no header. A call that is about the whole account, such as the list of your managed users, is refused with '403' and 'MANAGED_USER_SCOPE_ROUTE_NOT_AVAILABLE': send it without the header. Only your API key can send it. The header is a limit the call asks for: whoever holds the key can leave it out, so for a credential that a customer's browser holds, use an editor session. An 'Idempotency-Key' is kept apart for each managed user. | [optional] [default to null]
- **xManagedUserExternalId** | **string** | Your own id for the managed user (its 'externalId'), when you do not keep Widgetic's. Makes this call for one of your managed users, so that a mistake in your own code cannot reach another customer's work. Send this header, or the other one, never both. Left out, the call works on your whole account, as it always has. With it, the call reaches only that user's compositions and workflows: a list shows only theirs, a composition or a workflow the call makes is filed under them, and one of another user, or one that does not exist, answers '404' (the same answer, so the call cannot be used to find out what another customer has). A managed user that is not yours answers '404' with 'MANAGED_USER_NOT_FOUND'. An empty, repeated or malformed header is '400' with 'MANAGED_USER_SCOPE_INVALID'; an empty header is never read as no header. A call that is about the whole account, such as the list of your managed users, is refused with '403' and 'MANAGED_USER_SCOPE_ROUTE_NOT_AVAILABLE': send it without the header. Only your API key can send it. The header is a limit the call asks for: whoever holds the key can leave it out, so for a credential that a customer's browser holds, use an editor session. An 'Idempotency-Key' is kept apart for each managed user. | [optional] [default to null]
-
-### Return type
-
-[**GetCompositionContentSchemaResponse**](GetCompositionContentSchemaResponse.md)
-
-### Authorization
-
-[apiKeyAuth](../README.md#apiKeyAuth)
-
-### HTTP request headers
-
-- **Content-Type**: Not Applicable
-- **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
-
-## getCompositionContent_0
+## getCompositionContent
 
 Get Current Content
 
@@ -810,7 +870,7 @@ Retrieves the current content of a composition
 ### Example
 
 ```bash
-client.sh getCompositionContent_0 id=value X-Managed-User-Id:value X-Managed-User-External-Id:value
+client.sh getCompositionContent id=value X-Managed-User-Id:value X-Managed-User-External-Id:value
 ```
 
 ### Parameters
@@ -838,7 +898,44 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getCompositionDataSource_0
+## getCompositionContentSchema
+
+Get Content Schema
+
+Retrieves the content schema for a composition based on its widget type
+
+### Example
+
+```bash
+client.sh getCompositionContentSchema id=value X-Managed-User-Id:value X-Managed-User-External-Id:value
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **id** | **string** | ID of the composition | [default to null]
+ **xManagedUserId** | **string** | The id Widgetic gave the managed user ('POST /managed-users'). Makes this call for one of your managed users, so that a mistake in your own code cannot reach another customer's work. Send this header, or the other one, never both. Left out, the call works on your whole account, as it always has. With it, the call reaches only that user's compositions and workflows: a list shows only theirs, a composition or a workflow the call makes is filed under them, and one of another user, or one that does not exist, answers '404' (the same answer, so the call cannot be used to find out what another customer has). A managed user that is not yours answers '404' with 'MANAGED_USER_NOT_FOUND'. An empty, repeated or malformed header is '400' with 'MANAGED_USER_SCOPE_INVALID'; an empty header is never read as no header. A call that is about the whole account, such as the list of your managed users, is refused with '403' and 'MANAGED_USER_SCOPE_ROUTE_NOT_AVAILABLE': send it without the header. Only your API key can send it. The header is a limit the call asks for: whoever holds the key can leave it out, so for a credential that a customer's browser holds, use an editor session. An 'Idempotency-Key' is kept apart for each managed user. | [optional] [default to null]
+ **xManagedUserExternalId** | **string** | Your own id for the managed user (its 'externalId'), when you do not keep Widgetic's. Makes this call for one of your managed users, so that a mistake in your own code cannot reach another customer's work. Send this header, or the other one, never both. Left out, the call works on your whole account, as it always has. With it, the call reaches only that user's compositions and workflows: a list shows only theirs, a composition or a workflow the call makes is filed under them, and one of another user, or one that does not exist, answers '404' (the same answer, so the call cannot be used to find out what another customer has). A managed user that is not yours answers '404' with 'MANAGED_USER_NOT_FOUND'. An empty, repeated or malformed header is '400' with 'MANAGED_USER_SCOPE_INVALID'; an empty header is never read as no header. A call that is about the whole account, such as the list of your managed users, is refused with '403' and 'MANAGED_USER_SCOPE_ROUTE_NOT_AVAILABLE': send it without the header. Only your API key can send it. The header is a limit the call asks for: whoever holds the key can leave it out, so for a credential that a customer's browser holds, use an editor session. An 'Idempotency-Key' is kept apart for each managed user. | [optional] [default to null]
+
+### Return type
+
+[**GetCompositionContentSchemaResponse**](GetCompositionContentSchemaResponse.md)
+
+### Authorization
+
+[apiKeyAuth](../README.md#apiKeyAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not Applicable
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+
+## getCompositionDataSource
 
 Read the composition data source binding
 
@@ -847,7 +944,7 @@ The data source that is bound to the composition: 'url' and 'refreshSeconds'. Th
 ### Example
 
 ```bash
-client.sh getCompositionDataSource_0 id=value X-Managed-User-Id:value X-Managed-User-External-Id:value
+client.sh getCompositionDataSource id=value X-Managed-User-Id:value X-Managed-User-External-Id:value
 ```
 
 ### Parameters
@@ -875,7 +972,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getCompositionDatabaseRecord_0
+## getCompositionDatabaseRecord
 
 Get Record From Composition Database
 
@@ -884,7 +981,7 @@ Retrieves a specific record from one of the composition's tables. Only the compo
 ### Example
 
 ```bash
-client.sh getCompositionDatabaseRecord_0 id=value table=value recordId=value X-Managed-User-Id:value X-Managed-User-External-Id:value
+client.sh getCompositionDatabaseRecord id=value table=value recordId=value X-Managed-User-Id:value X-Managed-User-External-Id:value
 ```
 
 ### Parameters
@@ -900,7 +997,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-[**CreateCompositionDatabaseRecord201Response**](CreateCompositionDatabaseRecord201Response.md)
+[**CompositionDatabaseRecordResponse**](CompositionDatabaseRecordResponse.md)
 
 ### Authorization
 
@@ -914,7 +1011,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getCompositionDatabaseRecords_0
+## getCompositionDatabaseRecords
 
 Get All Records From Composition Database Table
 
@@ -923,7 +1020,7 @@ Retrieves all records from one of the composition's tables. Only the composition
 ### Example
 
 ```bash
-client.sh getCompositionDatabaseRecords_0 id=value table=value X-Managed-User-Id:value X-Managed-User-External-Id:value
+client.sh getCompositionDatabaseRecords id=value table=value X-Managed-User-Id:value X-Managed-User-External-Id:value
 ```
 
 ### Parameters
@@ -952,44 +1049,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getCompositionDesignSchema_0
-
-Get Design Schema
-
-Retrieves the design schema for a composition based on its widget type
-
-### Example
-
-```bash
-client.sh getCompositionDesignSchema_0 id=value X-Managed-User-Id:value X-Managed-User-External-Id:value
-```
-
-### Parameters
-
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **id** | **string** | ID of the composition | [default to null]
- **xManagedUserId** | **string** | The id Widgetic gave the managed user ('POST /managed-users'). Makes this call for one of your managed users, so that a mistake in your own code cannot reach another customer's work. Send this header, or the other one, never both. Left out, the call works on your whole account, as it always has. With it, the call reaches only that user's compositions and workflows: a list shows only theirs, a composition or a workflow the call makes is filed under them, and one of another user, or one that does not exist, answers '404' (the same answer, so the call cannot be used to find out what another customer has). A managed user that is not yours answers '404' with 'MANAGED_USER_NOT_FOUND'. An empty, repeated or malformed header is '400' with 'MANAGED_USER_SCOPE_INVALID'; an empty header is never read as no header. A call that is about the whole account, such as the list of your managed users, is refused with '403' and 'MANAGED_USER_SCOPE_ROUTE_NOT_AVAILABLE': send it without the header. Only your API key can send it. The header is a limit the call asks for: whoever holds the key can leave it out, so for a credential that a customer's browser holds, use an editor session. An 'Idempotency-Key' is kept apart for each managed user. | [optional] [default to null]
- **xManagedUserExternalId** | **string** | Your own id for the managed user (its 'externalId'), when you do not keep Widgetic's. Makes this call for one of your managed users, so that a mistake in your own code cannot reach another customer's work. Send this header, or the other one, never both. Left out, the call works on your whole account, as it always has. With it, the call reaches only that user's compositions and workflows: a list shows only theirs, a composition or a workflow the call makes is filed under them, and one of another user, or one that does not exist, answers '404' (the same answer, so the call cannot be used to find out what another customer has). A managed user that is not yours answers '404' with 'MANAGED_USER_NOT_FOUND'. An empty, repeated or malformed header is '400' with 'MANAGED_USER_SCOPE_INVALID'; an empty header is never read as no header. A call that is about the whole account, such as the list of your managed users, is refused with '403' and 'MANAGED_USER_SCOPE_ROUTE_NOT_AVAILABLE': send it without the header. Only your API key can send it. The header is a limit the call asks for: whoever holds the key can leave it out, so for a credential that a customer's browser holds, use an editor session. An 'Idempotency-Key' is kept apart for each managed user. | [optional] [default to null]
-
-### Return type
-
-[**GetCompositionDesignSchemaResponse**](GetCompositionDesignSchemaResponse.md)
-
-### Authorization
-
-[apiKeyAuth](../README.md#apiKeyAuth)
-
-### HTTP request headers
-
-- **Content-Type**: Not Applicable
-- **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
-
-## getCompositionDesign_0
+## getCompositionDesign
 
 Get Composition Design
 
@@ -998,7 +1058,7 @@ Retrieves only the design field from a composition.
 ### Example
 
 ```bash
-client.sh getCompositionDesign_0 id=value X-Managed-User-Id:value X-Managed-User-External-Id:value
+client.sh getCompositionDesign id=value X-Managed-User-Id:value X-Managed-User-External-Id:value
 ```
 
 ### Parameters
@@ -1026,7 +1086,44 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getCompositionEmbedSchema_0
+## getCompositionDesignSchema
+
+Get Design Schema
+
+Retrieves the design schema for a composition based on its widget type
+
+### Example
+
+```bash
+client.sh getCompositionDesignSchema id=value X-Managed-User-Id:value X-Managed-User-External-Id:value
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **id** | **string** | ID of the composition | [default to null]
+ **xManagedUserId** | **string** | The id Widgetic gave the managed user ('POST /managed-users'). Makes this call for one of your managed users, so that a mistake in your own code cannot reach another customer's work. Send this header, or the other one, never both. Left out, the call works on your whole account, as it always has. With it, the call reaches only that user's compositions and workflows: a list shows only theirs, a composition or a workflow the call makes is filed under them, and one of another user, or one that does not exist, answers '404' (the same answer, so the call cannot be used to find out what another customer has). A managed user that is not yours answers '404' with 'MANAGED_USER_NOT_FOUND'. An empty, repeated or malformed header is '400' with 'MANAGED_USER_SCOPE_INVALID'; an empty header is never read as no header. A call that is about the whole account, such as the list of your managed users, is refused with '403' and 'MANAGED_USER_SCOPE_ROUTE_NOT_AVAILABLE': send it without the header. Only your API key can send it. The header is a limit the call asks for: whoever holds the key can leave it out, so for a credential that a customer's browser holds, use an editor session. An 'Idempotency-Key' is kept apart for each managed user. | [optional] [default to null]
+ **xManagedUserExternalId** | **string** | Your own id for the managed user (its 'externalId'), when you do not keep Widgetic's. Makes this call for one of your managed users, so that a mistake in your own code cannot reach another customer's work. Send this header, or the other one, never both. Left out, the call works on your whole account, as it always has. With it, the call reaches only that user's compositions and workflows: a list shows only theirs, a composition or a workflow the call makes is filed under them, and one of another user, or one that does not exist, answers '404' (the same answer, so the call cannot be used to find out what another customer has). A managed user that is not yours answers '404' with 'MANAGED_USER_NOT_FOUND'. An empty, repeated or malformed header is '400' with 'MANAGED_USER_SCOPE_INVALID'; an empty header is never read as no header. A call that is about the whole account, such as the list of your managed users, is refused with '403' and 'MANAGED_USER_SCOPE_ROUTE_NOT_AVAILABLE': send it without the header. Only your API key can send it. The header is a limit the call asks for: whoever holds the key can leave it out, so for a credential that a customer's browser holds, use an editor session. An 'Idempotency-Key' is kept apart for each managed user. | [optional] [default to null]
+
+### Return type
+
+[**GetCompositionDesignSchemaResponse**](GetCompositionDesignSchemaResponse.md)
+
+### Authorization
+
+[apiKeyAuth](../README.md#apiKeyAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not Applicable
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+
+## getCompositionEmbedSchema
 
 Get Embed Schema
 
@@ -1057,7 +1154,7 @@ Its 'defaultTransparency' is a percentage and the saved value a fraction (50 →
 ### Example
 
 ```bash
-client.sh getCompositionEmbedSchema_0 id=value X-Managed-User-Id:value X-Managed-User-External-Id:value
+client.sh getCompositionEmbedSchema id=value X-Managed-User-Id:value X-Managed-User-External-Id:value
 ```
 
 ### Parameters
@@ -1085,7 +1182,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getCompositionEmbedSettings_0
+## getCompositionEmbedSettings
 
 Get Composition Embed Settings
 
@@ -1094,7 +1191,7 @@ Retrieves only the embedSettings field from a composition.
 ### Example
 
 ```bash
-client.sh getCompositionEmbedSettings_0 id=value X-Managed-User-Id:value X-Managed-User-External-Id:value
+client.sh getCompositionEmbedSettings id=value X-Managed-User-Id:value X-Managed-User-External-Id:value
 ```
 
 ### Parameters
@@ -1122,7 +1219,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getCompositionPreview_0
+## getCompositionPreview
 
 Get Composition Preview
 
@@ -1141,7 +1238,7 @@ A widget that has never been published has no page to show: the answer is 409 'W
 ### Example
 
 ```bash
-client.sh getCompositionPreview_0 id=value X-Managed-User-Id:value X-Managed-User-External-Id:value
+client.sh getCompositionPreview id=value X-Managed-User-Id:value X-Managed-User-External-Id:value
 ```
 
 ### Parameters
@@ -1169,7 +1266,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getCompositionVersions_0
+## getCompositionVersions
 
 Get Composition Versions
 
@@ -1178,7 +1275,7 @@ Retrieves version history for a specific composition.
 ### Example
 
 ```bash
-client.sh getCompositionVersions_0 id=value X-Managed-User-Id:value X-Managed-User-External-Id:value
+client.sh getCompositionVersions id=value X-Managed-User-Id:value X-Managed-User-External-Id:value
 ```
 
 ### Parameters
@@ -1206,7 +1303,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getCompositionsBatch_0
+## getCompositionsBatch
 
 Get Compositions Batch
 
@@ -1226,7 +1323,7 @@ compositions of that partner: a partner's list never has to name it.
 ### Example
 
 ```bash
-client.sh getCompositionsBatch_0
+client.sh getCompositionsBatch
 ```
 
 ### Parameters
@@ -1252,14 +1349,67 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## patchCompositionContentItem_0
+## listCompositionEntryItems
+
+List composition entry items with paging and filters
+
+Reads one widget table with cursor paging (time then id in byte order), optional since/until on the time column, and up to five context filters plus ten column filters. Rate limit 120 requests per minute. Each read batch uses a 5 s statement timeout.
+
+### Example
+
+```bash
+client.sh listCompositionEntryItems id=value table=value  limit=value  order=value  since=value  until=value  cursor=value  Specify as:   Specify as:  X-Managed-User-Id:value X-Managed-User-External-Id:value
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **id** | **string** |  | [default to null]
+ **table** | **string** |  | [default to null]
+ **limit** | **integer** |  | [optional] [default to 25]
+ **order** | **string** | 'desc' (the default) lists the newest entry first, 'asc' the oldest. Entries are sorted by their time, then
+by their id (compared as text, byte by byte) in the same direction, so the order of two entries made at the
+same instant is always the same; an entry with no time counts as the oldest. A table with no time column is
+sorted by its id. The managed-user feed sorts by time, then by composition id, table and id. | [optional] [default to desc]
+ **since** | **string** | Only entries made at this time or later: 'since' is INCLUSIVE (an entry made at exactly 'since' is
+returned). A date and time with an offset, such as '2026-10-01T00:00:00Z'; anything else answers 400
+'INVALID_SINCE'. An entry with no time never matches, and a table with no time column answers 400
+'ENTRY_TABLE_HAS_NO_TIME'. | [optional] [default to null]
+ **_until** | **string** | Only entries made before this time: 'until' is EXCLUSIVE (an entry made at exactly 'until' is NOT
+returned), so 'since=A&until=B' followed by 'since=B&until=C' counts every entry once. Same form and same
+refusals as 'since' (400 'INVALID_UNTIL'). | [optional] [default to null]
+ **cursor** | **string** |  | [optional] [default to null]
+ **context** | [**map[String, string]**](string.md) | Host context filters as 'context[key]=value' (max 5 keys, counting dotted 'context.key' too). Use 'column.<name>=value' for columns whose names collide with reserved parameters. | [optional] [default to null]
+ **filter** | [**map[String, string]**](string.md) | Column filters as 'filter[columnName]=value' (same meaning as bare 'columnName=value' or 'column.columnName=value'; max 10 column filters counting all spellings). A plain 'filter=value' still filters a column named 'filter'. | [optional] [default to null]
+ **xManagedUserId** | **string** | The id Widgetic gave the managed user ('POST /managed-users'). Makes this call for one of your managed users, so that a mistake in your own code cannot reach another customer's work. Send this header, or the other one, never both. Left out, the call works on your whole account, as it always has. With it, the call reaches only that user's compositions and workflows: a list shows only theirs, a composition or a workflow the call makes is filed under them, and one of another user, or one that does not exist, answers '404' (the same answer, so the call cannot be used to find out what another customer has). A managed user that is not yours answers '404' with 'MANAGED_USER_NOT_FOUND'. An empty, repeated or malformed header is '400' with 'MANAGED_USER_SCOPE_INVALID'; an empty header is never read as no header. A call that is about the whole account, such as the list of your managed users, is refused with '403' and 'MANAGED_USER_SCOPE_ROUTE_NOT_AVAILABLE': send it without the header. Only your API key can send it. The header is a limit the call asks for: whoever holds the key can leave it out, so for a credential that a customer's browser holds, use an editor session. An 'Idempotency-Key' is kept apart for each managed user. | [optional] [default to null]
+ **xManagedUserExternalId** | **string** | Your own id for the managed user (its 'externalId'), when you do not keep Widgetic's. Makes this call for one of your managed users, so that a mistake in your own code cannot reach another customer's work. Send this header, or the other one, never both. Left out, the call works on your whole account, as it always has. With it, the call reaches only that user's compositions and workflows: a list shows only theirs, a composition or a workflow the call makes is filed under them, and one of another user, or one that does not exist, answers '404' (the same answer, so the call cannot be used to find out what another customer has). A managed user that is not yours answers '404' with 'MANAGED_USER_NOT_FOUND'. An empty, repeated or malformed header is '400' with 'MANAGED_USER_SCOPE_INVALID'; an empty header is never read as no header. A call that is about the whole account, such as the list of your managed users, is refused with '403' and 'MANAGED_USER_SCOPE_ROUTE_NOT_AVAILABLE': send it without the header. Only your API key can send it. The header is a limit the call asks for: whoever holds the key can leave it out, so for a credential that a customer's browser holds, use an editor session. An 'Idempotency-Key' is kept apart for each managed user. | [optional] [default to null]
+
+### Return type
+
+[**CompositionEntryItemsPageSuccess**](CompositionEntryItemsPageSuccess.md)
+
+### Authorization
+
+[apiKeyAuth](../README.md#apiKeyAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not Applicable
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+
+## patchCompositionContentItem
 
 Update a content list item
 
 ### Example
 
 ```bash
-client.sh patchCompositionContentItem_0 id=value list=value itemId=value Idempotency-Key:value If-Match:value X-Managed-User-Id:value X-Managed-User-External-Id:value
+client.sh patchCompositionContentItem id=value list=value itemId=value Idempotency-Key:value If-Match:value X-Managed-User-Id:value X-Managed-User-External-Id:value
 ```
 
 ### Parameters
@@ -1278,7 +1428,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-[**CreateCompositionContentItem201Response**](CreateCompositionContentItem201Response.md)
+[**ContentItemWriteResultResponse**](ContentItemWriteResultResponse.md)
 
 ### Authorization
 
@@ -1292,7 +1442,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## readCompositionEntries_0
+## readCompositionEntries
 
 Read the Entries of a Composition's Table
 
@@ -1335,7 +1485,7 @@ An editor session cannot call this route.
 ### Example
 
 ```bash
-client.sh readCompositionEntries_0 id=value table=value  groupBy=value  rows=value  aggregate=value  column=value  since=value  until=value  Specify as:   Specify as:  X-Managed-User-Id:value X-Managed-User-External-Id:value
+client.sh readCompositionEntries id=value table=value  groupBy=value  rows=value  aggregate=value  column=value  since=value  until=value  Specify as:   Specify as:  X-Managed-User-Id:value X-Managed-User-External-Id:value
 ```
 
 ### Parameters
@@ -1379,7 +1529,7 @@ refusals as 'since' (400 'INVALID_UNTIL'). | [optional] [default to null]
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## removeAiAnswersKnowledgeDocument_0
+## removeAiAnswersKnowledgeDocument
 
 Remove a document from a widget's knowledge base
 
@@ -1391,7 +1541,7 @@ The caller must be allowed to change the widget. An API key needs the 'content:w
 ### Example
 
 ```bash
-client.sh removeAiAnswersKnowledgeDocument_0 id=value documentId=value X-Managed-User-Id:value X-Managed-User-External-Id:value
+client.sh removeAiAnswersKnowledgeDocument id=value documentId=value X-Managed-User-Id:value X-Managed-User-External-Id:value
 ```
 
 ### Parameters
@@ -1420,7 +1570,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## setCompositionDataSource_0
+## setCompositionDataSource
 
 Bind a public JSON data source for embed refresh
 
@@ -1429,7 +1579,7 @@ Stores an https URL the widget runtime may read on load and every 'refreshSecond
 ### Example
 
 ```bash
-client.sh setCompositionDataSource_0 id=value Idempotency-Key:value X-Managed-User-Id:value X-Managed-User-External-Id:value
+client.sh setCompositionDataSource id=value Idempotency-Key:value X-Managed-User-Id:value X-Managed-User-External-Id:value
 ```
 
 ### Parameters
@@ -1459,7 +1609,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## setDynamicContent_0
+## setDynamicContent
 
 Set Dynamic Content
 
@@ -1472,7 +1622,7 @@ or any other field is refused with '403' and 'EDITOR_SESSION_FIELD_NOT_ALLOWED'.
 ### Example
 
 ```bash
-client.sh setDynamicContent_0 id=value Idempotency-Key:value If-Match:value X-Managed-User-Id:value X-Managed-User-External-Id:value
+client.sh setDynamicContent id=value Idempotency-Key:value If-Match:value X-Managed-User-Id:value X-Managed-User-External-Id:value
 ```
 
 ### Parameters
@@ -1503,7 +1653,67 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## updateCompositionDatabaseRecord_0
+## updateComposition
+
+Update Composition
+
+Updates a specific composition.
+
+The 'Idempotency-Key' header is required ('400' without it). Send the same key when you retry.
+
+An editor session (see 'createManagedUserEditorSession') can send only 'name', 'content', 'design' and
+'embedSettings', and only for a composition made for its managed user. A body that names any other field
+is refused with '403' and 'EDITOR_SESSION_FIELD_NOT_ALLOWED'.
+
+Send 'databaseSchema' to add tables to the composition: the tables that are missing are made, and
+the ones that exist are left as they are. A 'databaseSchema' that cannot be used is refused before anything
+is saved, with '400' and 'INVALID_DATABASE_SCHEMA'. If the composition is saved but its tables cannot be made
+just now, the answer is still '200' and 'meta.warnings' says so.
+
+**When several people edit the same composition.** A save that carries 'content' can name the content version
+it started from in the 'If-Match' header (the 'contentVersion' of the composition you read, or the 'ETag' of an
+earlier answer). If somebody saved the content since, nothing is overwritten: the save is refused with '412' and
+'CONTENT_VERSION_MISMATCH', and 'error.details.currentVersion' is the version to start again from. For a
+composition a team shares, 'error.details' also says who got there first: 'lastEditedBy'
+('{ id, name }', or 'null' when nobody can be named) and 'lastEditedAt'. An editor session, or a call made for
+one managed user, is told the version only. A save without 'If-Match' still goes through, and the other
+person's change is replaced, as it always was.
+
+### Example
+
+```bash
+client.sh updateComposition id=value Idempotency-Key:value If-Match:value X-Managed-User-Id:value X-Managed-User-External-Id:value
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **id** | **string** | Composition ID | [default to null]
+ **idempotencyKey** | **string** | Required: a call without it is refused with '400'. A key of your own that names this one request; a UUID is ideal. It is 8 to 50 characters of letters, digits, '-' and '_'. Send the same key again when you retry (after a timeout, a dropped connection or a '5xx') and the call is carried out once: the retry gets the first answer back, marked 'X-Idempotency-Cached: true'. The same key with a different body is refused with '422', and a retry that arrives while the first call is still running with '409' (see 'Retry-After'). | [default to null]
+ **updateComposition** | [**UpdateComposition**](UpdateComposition.md) |  |
+ **ifMatch** | **string** | Optional content version from 'contentVersion' or an 'ETag' ('\"3\"', '3', or '*'). Read only when the body has 'content'. | [optional] [default to null]
+ **xManagedUserId** | **string** | The id Widgetic gave the managed user ('POST /managed-users'). Makes this call for one of your managed users, so that a mistake in your own code cannot reach another customer's work. Send this header, or the other one, never both. Left out, the call works on your whole account, as it always has. With it, the call reaches only that user's compositions and workflows: a list shows only theirs, a composition or a workflow the call makes is filed under them, and one of another user, or one that does not exist, answers '404' (the same answer, so the call cannot be used to find out what another customer has). A managed user that is not yours answers '404' with 'MANAGED_USER_NOT_FOUND'. An empty, repeated or malformed header is '400' with 'MANAGED_USER_SCOPE_INVALID'; an empty header is never read as no header. A call that is about the whole account, such as the list of your managed users, is refused with '403' and 'MANAGED_USER_SCOPE_ROUTE_NOT_AVAILABLE': send it without the header. Only your API key can send it. The header is a limit the call asks for: whoever holds the key can leave it out, so for a credential that a customer's browser holds, use an editor session. An 'Idempotency-Key' is kept apart for each managed user. | [optional] [default to null]
+ **xManagedUserExternalId** | **string** | Your own id for the managed user (its 'externalId'), when you do not keep Widgetic's. Makes this call for one of your managed users, so that a mistake in your own code cannot reach another customer's work. Send this header, or the other one, never both. Left out, the call works on your whole account, as it always has. With it, the call reaches only that user's compositions and workflows: a list shows only theirs, a composition or a workflow the call makes is filed under them, and one of another user, or one that does not exist, answers '404' (the same answer, so the call cannot be used to find out what another customer has). A managed user that is not yours answers '404' with 'MANAGED_USER_NOT_FOUND'. An empty, repeated or malformed header is '400' with 'MANAGED_USER_SCOPE_INVALID'; an empty header is never read as no header. A call that is about the whole account, such as the list of your managed users, is refused with '403' and 'MANAGED_USER_SCOPE_ROUTE_NOT_AVAILABLE': send it without the header. Only your API key can send it. The header is a limit the call asks for: whoever holds the key can leave it out, so for a credential that a customer's browser holds, use an editor session. An 'Idempotency-Key' is kept apart for each managed user. | [optional] [default to null]
+
+### Return type
+
+[**CompositionResponse**](CompositionResponse.md)
+
+### Authorization
+
+[apiKeyAuth](../README.md#apiKeyAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+
+## updateCompositionDatabaseRecord
 
 Update Record In Composition Database
 
@@ -1512,7 +1722,7 @@ Updates a specific record in one of the composition's tables. Only the compositi
 ### Example
 
 ```bash
-client.sh updateCompositionDatabaseRecord_0 id=value table=value recordId=value Idempotency-Key:value X-Managed-User-Id:value X-Managed-User-External-Id:value
+client.sh updateCompositionDatabaseRecord id=value table=value recordId=value Idempotency-Key:value X-Managed-User-Id:value X-Managed-User-External-Id:value
 ```
 
 ### Parameters
@@ -1530,7 +1740,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-[**CreateCompositionDatabaseRecord201Response**](CreateCompositionDatabaseRecord201Response.md)
+[**CompositionDatabaseRecordResponse**](CompositionDatabaseRecordResponse.md)
 
 ### Authorization
 
@@ -1544,7 +1754,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## updateCompositionStatus_0
+## updateCompositionStatus
 
 Update Composition Status
 
@@ -1555,7 +1765,7 @@ The 'Idempotency-Key' header is required ('400' without it). Send the same key w
 ### Example
 
 ```bash
-client.sh updateCompositionStatus_0 id=value Idempotency-Key:value X-Managed-User-Id:value X-Managed-User-External-Id:value
+client.sh updateCompositionStatus id=value Idempotency-Key:value X-Managed-User-Id:value X-Managed-User-External-Id:value
 ```
 
 ### Parameters
@@ -1585,67 +1795,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## updateComposition_0
-
-Update Composition
-
-Updates a specific composition.
-
-The 'Idempotency-Key' header is required ('400' without it). Send the same key when you retry.
-
-An editor session (see 'createManagedUserEditorSession') can send only 'name', 'content', 'design' and
-'embedSettings', and only for a composition made for its managed user. A body that names any other field
-is refused with '403' and 'EDITOR_SESSION_FIELD_NOT_ALLOWED'.
-
-Send 'databaseSchema' to add tables to the composition: the tables that are missing are made, and
-the ones that exist are left as they are. A 'databaseSchema' that cannot be used is refused before anything
-is saved, with '400' and 'INVALID_DATABASE_SCHEMA'. If the composition is saved but its tables cannot be made
-just now, the answer is still '200' and 'meta.warnings' says so.
-
-**When several people edit the same composition.** A save that carries 'content' can name the content version
-it started from in the 'If-Match' header (the 'contentVersion' of the composition you read, or the 'ETag' of an
-earlier answer). If somebody saved the content since, nothing is overwritten: the save is refused with '412' and
-'CONTENT_VERSION_MISMATCH', and 'error.details.currentVersion' is the version to start again from. For a
-composition a team shares, 'error.details' also says who got there first: 'lastEditedBy'
-('{ id, name }', or 'null' when nobody can be named) and 'lastEditedAt'. An editor session, or a call made for
-one managed user, is told the version only. A save without 'If-Match' still goes through, and the other
-person's change is replaced, as it always was.
-
-### Example
-
-```bash
-client.sh updateComposition_0 id=value Idempotency-Key:value If-Match:value X-Managed-User-Id:value X-Managed-User-External-Id:value
-```
-
-### Parameters
-
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **id** | **string** | Composition ID | [default to null]
- **idempotencyKey** | **string** | Required: a call without it is refused with '400'. A key of your own that names this one request; a UUID is ideal. It is 8 to 50 characters of letters, digits, '-' and '_'. Send the same key again when you retry (after a timeout, a dropped connection or a '5xx') and the call is carried out once: the retry gets the first answer back, marked 'X-Idempotency-Cached: true'. The same key with a different body is refused with '422', and a retry that arrives while the first call is still running with '409' (see 'Retry-After'). | [default to null]
- **updateComposition** | [**UpdateComposition**](UpdateComposition.md) |  |
- **ifMatch** | **string** | Optional content version from 'contentVersion' or an 'ETag' ('\"3\"', '3', or '*'). Read only when the body has 'content'. | [optional] [default to null]
- **xManagedUserId** | **string** | The id Widgetic gave the managed user ('POST /managed-users'). Makes this call for one of your managed users, so that a mistake in your own code cannot reach another customer's work. Send this header, or the other one, never both. Left out, the call works on your whole account, as it always has. With it, the call reaches only that user's compositions and workflows: a list shows only theirs, a composition or a workflow the call makes is filed under them, and one of another user, or one that does not exist, answers '404' (the same answer, so the call cannot be used to find out what another customer has). A managed user that is not yours answers '404' with 'MANAGED_USER_NOT_FOUND'. An empty, repeated or malformed header is '400' with 'MANAGED_USER_SCOPE_INVALID'; an empty header is never read as no header. A call that is about the whole account, such as the list of your managed users, is refused with '403' and 'MANAGED_USER_SCOPE_ROUTE_NOT_AVAILABLE': send it without the header. Only your API key can send it. The header is a limit the call asks for: whoever holds the key can leave it out, so for a credential that a customer's browser holds, use an editor session. An 'Idempotency-Key' is kept apart for each managed user. | [optional] [default to null]
- **xManagedUserExternalId** | **string** | Your own id for the managed user (its 'externalId'), when you do not keep Widgetic's. Makes this call for one of your managed users, so that a mistake in your own code cannot reach another customer's work. Send this header, or the other one, never both. Left out, the call works on your whole account, as it always has. With it, the call reaches only that user's compositions and workflows: a list shows only theirs, a composition or a workflow the call makes is filed under them, and one of another user, or one that does not exist, answers '404' (the same answer, so the call cannot be used to find out what another customer has). A managed user that is not yours answers '404' with 'MANAGED_USER_NOT_FOUND'. An empty, repeated or malformed header is '400' with 'MANAGED_USER_SCOPE_INVALID'; an empty header is never read as no header. A call that is about the whole account, such as the list of your managed users, is refused with '403' and 'MANAGED_USER_SCOPE_ROUTE_NOT_AVAILABLE': send it without the header. Only your API key can send it. The header is a limit the call asks for: whoever holds the key can leave it out, so for a credential that a customer's browser holds, use an editor session. An 'Idempotency-Key' is kept apart for each managed user. | [optional] [default to null]
-
-### Return type
-
-[**CreateCompositionFromWidget201Response**](CreateCompositionFromWidget201Response.md)
-
-### Authorization
-
-[apiKeyAuth](../README.md#apiKeyAuth)
-
-### HTTP request headers
-
-- **Content-Type**: application/json
-- **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
-
-## validateCompositionContent_0
+## validateCompositionContent
 
 Validate Content
 
@@ -1654,7 +1804,7 @@ Checks content against the composition's widget schema without saving it. Send w
 ### Example
 
 ```bash
-client.sh validateCompositionContent_0 id=value Idempotency-Key:value X-Managed-User-Id:value X-Managed-User-External-Id:value
+client.sh validateCompositionContent id=value Idempotency-Key:value X-Managed-User-Id:value X-Managed-User-External-Id:value
 ```
 
 ### Parameters

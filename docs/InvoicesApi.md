@@ -4,11 +4,11 @@ All URIs are relative to */v1*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**getInvoicesByPartnerId_0**](InvoicesApi.md#getInvoicesByPartnerId_0) | **GET** /invoices/partner/{partnerId} | List a partner&#39;s invoices
+[**getInvoicesByPartnerId**](InvoicesApi.md#getInvoicesByPartnerId) | **GET** /invoices/partner/{partnerId} | List a partner&#39;s invoices
 
 
 
-## getInvoicesByPartnerId_0
+## getInvoicesByPartnerId
 
 List a partner's invoices
 
@@ -26,7 +26,7 @@ The page is always bounded: 'limit' defaults to 50 and is capped at 100, 'offset
 ### Example
 
 ```bash
-client.sh getInvoicesByPartnerId_0 partnerId=value  status=value  limit=value  offset=value
+client.sh getInvoicesByPartnerId partnerId=value  status=value  limit=value  offset=value
 ```
 
 ### Parameters

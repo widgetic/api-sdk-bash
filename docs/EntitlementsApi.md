@@ -4,12 +4,12 @@ All URIs are relative to */v1*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**getManagedUserEntitlements_0**](EntitlementsApi.md#getManagedUserEntitlements_0) | **GET** /entitlements/managed-users/{managedUserId} | Get managed user entitlements
-[**getPartnerEntitlements_0**](EntitlementsApi.md#getPartnerEntitlements_0) | **GET** /entitlements/partners/{partnerId} | Get partner entitlements
+[**getManagedUserEntitlements**](EntitlementsApi.md#getManagedUserEntitlements) | **GET** /entitlements/managed-users/{managedUserId} | Get managed user entitlements
+[**getPartnerEntitlements**](EntitlementsApi.md#getPartnerEntitlements) | **GET** /entitlements/partners/{partnerId} | Get partner entitlements
 
 
 
-## getManagedUserEntitlements_0
+## getManagedUserEntitlements
 
 Get managed user entitlements
 
@@ -18,7 +18,7 @@ Retrieves all entitlements for a managed user (admin or partner access).
 ### Example
 
 ```bash
-client.sh getManagedUserEntitlements_0 managedUserId=value  includeExpired=value  feature=value  source=value
+client.sh getManagedUserEntitlements managedUserId=value  includeExpired=value  feature=value  source=value
 ```
 
 ### Parameters
@@ -47,7 +47,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getPartnerEntitlements_0
+## getPartnerEntitlements
 
 Get partner entitlements
 
@@ -56,7 +56,7 @@ Retrieves all entitlements for a partner (admin or partner access).
 ### Example
 
 ```bash
-client.sh getPartnerEntitlements_0 partnerId=value  includeExpired=value  feature=value  source=value
+client.sh getPartnerEntitlements partnerId=value  includeExpired=value  feature=value  source=value
 ```
 
 ### Parameters

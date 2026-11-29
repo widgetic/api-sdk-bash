@@ -4,20 +4,21 @@ All URIs are relative to */v1*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**callPublicCompositionAdapter_0**](PublicEmbedApi.md#callPublicCompositionAdapter_0) | **POST** /embed/compositions/{compositionId}/adapters/{adapterId}/{operation} | Call a gateway operation of an adapter a published widget uses
-[**createPublicCompositionEntry_0**](PublicEmbedApi.md#createPublicCompositionEntry_0) | **POST** /embed/compositions/{compositionId}/entries/{table} | Append a visitor entry through the gateway
-[**getPublicCompositionEmbed_0**](PublicEmbedApi.md#getPublicCompositionEmbed_0) | **GET** /embed/compositions/{compositionId} | Resolve a composition UUID to a published widget URL
-[**getPublicCompositionIframe_0**](PublicEmbedApi.md#getPublicCompositionIframe_0) | **GET** /embed/compositions/{compositionId}/frame | Embed a published composition with its saved values
-[**getPublicWorkflowFrame_0**](PublicEmbedApi.md#getPublicWorkflowFrame_0) | **GET** /embed/workflows/{workflowId}/frame | Show a published Workflow in a page of its own
-[**getPublicWorkflowVersion_0**](PublicEmbedApi.md#getPublicWorkflowVersion_0) | **GET** /embed/workflows/{workflowId}/versions/{versionId} | Read one published version of a Workflow
-[**getPublicWorkflow_0**](PublicEmbedApi.md#getPublicWorkflow_0) | **GET** /embed/workflows/{workflowId} | Read the published Workflow of an embed
-[**postPublicCompositionEmbedStatus_0**](PublicEmbedApi.md#postPublicCompositionEmbedStatus_0) | **POST** /embed/compositions/status | Batch-check whether compositions are currently served for embed
-[**reportPublicWorkflowEvents_0**](PublicEmbedApi.md#reportPublicWorkflowEvents_0) | **POST** /embed/workflows/{workflowId}/events | Report what visitors did in a Workflow, as counts
-[**uploadPublicCompositionAdapterFile_0**](PublicEmbedApi.md#uploadPublicCompositionAdapterFile_0) | **PUT** /embed/compositions/{compositionId}/adapters/upload/files/{ticket} | Send the file a visitor chose through the upload adapter of a published widget
+[**callPublicCompositionAdapter**](PublicEmbedApi.md#callPublicCompositionAdapter) | **POST** /embed/compositions/{compositionId}/adapters/{adapterId}/{operation} | Call a gateway operation of an adapter a published widget uses
+[**clearPublicCompositionEntries**](PublicEmbedApi.md#clearPublicCompositionEntries) | **DELETE** /embed/compositions/{compositionId}/entries/{table} | Reset one table of a composition
+[**createPublicCompositionEntry**](PublicEmbedApi.md#createPublicCompositionEntry) | **POST** /embed/compositions/{compositionId}/entries/{table} | Append a visitor entry through the gateway
+[**getPublicCompositionEmbed**](PublicEmbedApi.md#getPublicCompositionEmbed) | **GET** /embed/compositions/{compositionId} | Resolve a composition UUID to a published widget URL
+[**getPublicCompositionIframe**](PublicEmbedApi.md#getPublicCompositionIframe) | **GET** /embed/compositions/{compositionId}/frame | Embed a published composition with its saved values
+[**getPublicWorkflow**](PublicEmbedApi.md#getPublicWorkflow) | **GET** /embed/workflows/{workflowId} | Read the published Workflow of an embed
+[**getPublicWorkflowFrame**](PublicEmbedApi.md#getPublicWorkflowFrame) | **GET** /embed/workflows/{workflowId}/frame | Show a published Workflow in a page of its own
+[**getPublicWorkflowVersion**](PublicEmbedApi.md#getPublicWorkflowVersion) | **GET** /embed/workflows/{workflowId}/versions/{versionId} | Read one published version of a Workflow
+[**postPublicCompositionEmbedStatus**](PublicEmbedApi.md#postPublicCompositionEmbedStatus) | **POST** /embed/compositions/status | Batch-check whether compositions are currently served for embed
+[**reportPublicWorkflowEvents**](PublicEmbedApi.md#reportPublicWorkflowEvents) | **POST** /embed/workflows/{workflowId}/events | Report what visitors did in a Workflow, as counts
+[**uploadPublicCompositionAdapterFile**](PublicEmbedApi.md#uploadPublicCompositionAdapterFile) | **PUT** /embed/compositions/{compositionId}/adapters/upload/files/{ticket} | Send the file a visitor chose through the upload adapter of a published widget
 
 
 
-## callPublicCompositionAdapter_0
+## callPublicCompositionAdapter
 
 Call a gateway operation of an adapter a published widget uses
 
@@ -31,7 +32,7 @@ The door a widget's adapter module calls, from the visitor's browser, for the op
 ### Example
 
 ```bash
-client.sh callPublicCompositionAdapter_0 compositionId=value adapterId=value operation=value
+client.sh callPublicCompositionAdapter compositionId=value adapterId=value operation=value
 ```
 
 ### Parameters
@@ -60,7 +61,44 @@ No authorization required
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## createPublicCompositionEntry_0
+## clearPublicCompositionEntries
+
+Reset one table of a composition
+
+Removes every row of one table. The caller must send the composition write token ('X-Widgetic-Write-Token'), the same token a widget receives as 'entries.writeToken'. No owner session. A permitted Origin is required, the same rule as appending a row.
+
+### Example
+
+```bash
+client.sh clearPublicCompositionEntries compositionId=value table=value X-Widgetic-Write-Token:value
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **compositionId** | **string** |  | [default to null]
+ **table** | **string** |  | [default to null]
+ **xWidgeticWriteToken** | **string** |  | [default to null]
+
+### Return type
+
+[**SuccessResponse**](SuccessResponse.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: Not Applicable
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+
+## createPublicCompositionEntry
 
 Append a visitor entry through the gateway
 
@@ -71,7 +109,7 @@ Public append-only write into a published composition database. No API key. The 
 ### Example
 
 ```bash
-client.sh createPublicCompositionEntry_0 compositionId=value table=value X-Widgetic-Write-Token:value X-Widgetic-Visitor-Id:value
+client.sh createPublicCompositionEntry compositionId=value table=value X-Widgetic-Write-Token:value X-Widgetic-Visitor-Id:value
 ```
 
 ### Parameters
@@ -101,7 +139,7 @@ No authorization required
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getPublicCompositionEmbed_0
+## getPublicCompositionEmbed
 
 Resolve a composition UUID to a published widget URL
 
@@ -113,7 +151,7 @@ If the composition's owner listed the websites it may appear on (the workspace's
 ### Example
 
 ```bash
-client.sh getPublicCompositionEmbed_0 compositionId=value
+client.sh getPublicCompositionEmbed compositionId=value
 ```
 
 ### Parameters
@@ -139,7 +177,7 @@ No authorization required
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getPublicCompositionIframe_0
+## getPublicCompositionIframe
 
 Embed a published composition with its saved values
 
@@ -150,7 +188,7 @@ If the composition's owner listed the websites it may appear on, the page is sen
 ### Example
 
 ```bash
-client.sh getPublicCompositionIframe_0 compositionId=value
+client.sh getPublicCompositionIframe compositionId=value
 ```
 
 ### Parameters
@@ -176,20 +214,57 @@ No authorization required
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getPublicWorkflowFrame_0
+## getPublicWorkflow
+
+Read the published Workflow of an embed
+
+Public read of a workflow for the embed that carries 'workflow-id'. No API key. The answer is the live version (its graph, the composition a new visitor starts on, the time zone, the languages its compositions can be shown in, and the token that lets the browser report counts), or 'status: paused' with nothing else, in which case the embed shows only its first composition. A workflow that is a draft, archived or unknown answers 404, and the embed then behaves as a plain embed of its 'composition-id'. So does a workflow whose owner is not being served (a plan that lapsed, a partner whose agreement is not in force): the answer is the one the compositions of that owner give.
+**Address.** 'https://api.widgetic.com/embed/workflows/{workflowId}': the root of the API host, NOT under '/v1'. A client generated from this description for 'https://api.widgetic.com/v1' must be given the base address 'https://api.widgetic.com' for the calls of the 'Public Embed' tag.
+The answer may be reused for a few seconds ('Cache-Control: public, max-age=15'), so a publish or a pause reaches visitors within moments. The graph is readable by anyone who has the workflow's id: its rules run in the visitor's browser, so a rule must never hold a secret.
+
+### Example
+
+```bash
+client.sh getPublicWorkflow workflowId=value
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **workflowId** | **string** |  | [default to null]
+
+### Return type
+
+[**PublicWorkflowResponse**](PublicWorkflowResponse.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+- **Content-Type**: Not Applicable
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+
+## getPublicWorkflowFrame
 
 Show a published Workflow in a page of its own
 
 A page that runs a published workflow, for a place that can only be given an address or an iframe: a chat messenger, a link page, a site builder, a blog that follows oEmbed. No API key, no SDK to add. The page holds the Embed SDK and the same tag a website carries ('<widgetic workflow-id composition-id>'), so a visitor moves from one composition to the next in place, by the same rules, exactly as on a website. A paused workflow shows its first composition alone, as its embeds do.
 **What the frame can count.** Only what happens inside it: entries, a widget's goals and actions, and waits. The page events a website can send to a workflow ('widgetic:workflow-event') are events of the page around the embed, and they do not cross an iframe, so a connection that waits for one never fires from a frame.
-A workflow that is a draft, is archived, or does not exist, and one whose owner is not being served, answers 404 with a short page that gives no reason. If the owner of the workflow's first composition listed the websites it may appear on, the page is sent with 'Content-Security-Policy: frame-ancestors' naming those websites (and Widgetic's own), so a browser refuses to show it inside any other website. Opening the address directly still works. An owner who listed nothing is not restricted.
+A workflow that is a draft, is archived, or does not exist, and one whose owner is not being served, answers 404 with a short page that gives no reason. If the owner of the workflow's first composition listed the websites it may appear on, the page is sent with 'Content-Security-Policy: frame-ancestors' naming those websites (and Widgetic's own, and the website where the partner the owner administers integrates Widgetic, with its subdomains), so a browser refuses to show it inside any other website. Opening the address directly still works. An owner who listed nothing is not restricted.
 The page links its oEmbed card, so a site that follows oEmbed turns the address of the frame into an embed.
 **Address.** 'https://api.widgetic.com/embed/workflows/{workflowId}/frame': the root of the API host, NOT under '/v1'. A client generated from this description for 'https://api.widgetic.com/v1' must be given the base address 'https://api.widgetic.com' for the calls of the 'Public Embed' tag.
 
 ### Example
 
 ```bash
-client.sh getPublicWorkflowFrame_0 workflowId=value
+client.sh getPublicWorkflowFrame workflowId=value
 ```
 
 ### Parameters
@@ -215,7 +290,7 @@ No authorization required
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getPublicWorkflowVersion_0
+## getPublicWorkflowVersion
 
 Read one published version of a Workflow
 
@@ -225,7 +300,7 @@ Public read of one version of a workflow, for a visitor who started on it before
 ### Example
 
 ```bash
-client.sh getPublicWorkflowVersion_0 workflowId=value versionId=value
+client.sh getPublicWorkflowVersion workflowId=value versionId=value
 ```
 
 ### Parameters
@@ -238,7 +313,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-[**GetPublicWorkflow200Response**](GetPublicWorkflow200Response.md)
+[**PublicWorkflowResponse**](PublicWorkflowResponse.md)
 
 ### Authorization
 
@@ -252,44 +327,7 @@ No authorization required
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getPublicWorkflow_0
-
-Read the published Workflow of an embed
-
-Public read of a workflow for the embed that carries 'workflow-id'. No API key. The answer is the live version (its graph, the composition a new visitor starts on, the time zone, the languages its compositions can be shown in, and the token that lets the browser report counts), or 'status: paused' with nothing else, in which case the embed shows only its first composition. A workflow that is a draft, archived or unknown answers 404, and the embed then behaves as a plain embed of its 'composition-id'. So does a workflow whose owner is not being served (a plan that lapsed, a partner whose agreement is not in force): the answer is the one the compositions of that owner give.
-**Address.** 'https://api.widgetic.com/embed/workflows/{workflowId}': the root of the API host, NOT under '/v1'. A client generated from this description for 'https://api.widgetic.com/v1' must be given the base address 'https://api.widgetic.com' for the calls of the 'Public Embed' tag.
-The answer may be reused for a few seconds ('Cache-Control: public, max-age=15'), so a publish or a pause reaches visitors within moments. The graph is readable by anyone who has the workflow's id: its rules run in the visitor's browser, so a rule must never hold a secret.
-
-### Example
-
-```bash
-client.sh getPublicWorkflow_0 workflowId=value
-```
-
-### Parameters
-
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **workflowId** | **string** |  | [default to null]
-
-### Return type
-
-[**GetPublicWorkflow200Response**](GetPublicWorkflow200Response.md)
-
-### Authorization
-
-No authorization required
-
-### HTTP request headers
-
-- **Content-Type**: Not Applicable
-- **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
-
-## postPublicCompositionEmbedStatus_0
+## postPublicCompositionEmbedStatus
 
 Batch-check whether compositions are currently served for embed
 
@@ -300,7 +338,7 @@ Public batch health check for embed-sdk.js. No API key. Uses the same serving ga
 ### Example
 
 ```bash
-client.sh postPublicCompositionEmbedStatus_0
+client.sh postPublicCompositionEmbedStatus
 ```
 
 ### Parameters
@@ -326,7 +364,7 @@ No authorization required
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## reportPublicWorkflowEvents_0
+## reportPublicWorkflowEvents
 
 Report what visitors did in a Workflow, as counts
 
@@ -338,7 +376,7 @@ The body is JSON, sent as 'application/json' or as 'text/plain' (a \"simple\" cr
 ### Example
 
 ```bash
-client.sh reportPublicWorkflowEvents_0 workflowId=value
+client.sh reportPublicWorkflowEvents workflowId=value
 ```
 
 ### Parameters
@@ -365,7 +403,7 @@ No authorization required
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## uploadPublicCompositionAdapterFile_0
+## uploadPublicCompositionAdapterFile
 
 Send the file a visitor chose through the upload adapter of a published widget
 
@@ -380,7 +418,7 @@ The second of the two calls the 'upload' adapter's module makes from the visitor
 ### Example
 
 ```bash
-client.sh uploadPublicCompositionAdapterFile_0 compositionId=value ticket=value
+client.sh uploadPublicCompositionAdapterFile compositionId=value ticket=value
 ```
 
 ### Parameters

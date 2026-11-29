@@ -7,6 +7,7 @@ Name | Type | Description | Notes
 **sessionId** | **string** |  | [default to null]
 **managedUserId** | **string** |  | [default to null]
 **managedUserExternalId** | **string** |  | [default to null]
+**workspaceId** | **string** |  | [default to null]
 **surfaces** | **array[string]** |  | [default to null]
 **allowedOrigin** | **string** |  | [optional] [default to null]
 **maxCredits** | **integer** |  | [optional] [default to null]

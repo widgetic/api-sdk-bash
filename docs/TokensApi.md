@@ -4,18 +4,25 @@ All URIs are relative to */v1*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**validateToken_0**](TokensApi.md#validateToken_0) | **GET** /tokens/validate | Validate current authentication token
+[**validateToken**](TokensApi.md#validateToken) | **GET** /tokens/validate | Validate current authentication token
 
 
 
-## validateToken_0
+## validateToken
 
 Validate current authentication token
+
+Describes the credential the request was made with: how it signs in ('tokenType'), what it may do ('scopes'), the
+account it belongs to ('userId') and the workspace it works in ('workspace'). An API key works in the one workspace it
+was made for, whichever workspace its owner is looking at on widgetic.com; a signed-in session names none ('workspace'
+is null), and follows the workspace the person has chosen. A credential that belongs to the platform itself, and not to
+a customer's account, is held to no scope: it is answered with 'tokenType' 'service_key', 'scopes' '[\"*:*\"]', no 'userId'
+and no 'workspace'.
 
 ### Example
 
 ```bash
-client.sh validateToken_0
+client.sh validateToken
 ```
 
 ### Parameters

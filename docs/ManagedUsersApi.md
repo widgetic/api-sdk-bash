@@ -4,27 +4,28 @@ All URIs are relative to */v1*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**copyPresetForManagedUser_0**](ManagedUsersApi.md#copyPresetForManagedUser_0) | **POST** /managed-users/{id}/presets/{key}/copy | Give a managed user a copy of one of your presets
-[**createCompositionFromPreset_0**](ManagedUsersApi.md#createCompositionFromPreset_0) | **POST** /managed-users/{id}/presets/{key}/composition | Create a composition from one of your presets in one call
-[**createManagedUserEditorSession_0**](ManagedUsersApi.md#createManagedUserEditorSession_0) | **POST** /managed-users/{id}/editor-sessions | Create an editor session for a managed user
-[**createManagedUser_0**](ManagedUsersApi.md#createManagedUser_0) | **POST** /managed-users | Create Managed User
-[**deleteManagedUser_0**](ManagedUsersApi.md#deleteManagedUser_0) | **DELETE** /managed-users/{id} | Delete Managed User
-[**getAllManagedUsers_0**](ManagedUsersApi.md#getAllManagedUsers_0) | **GET** /managed-users | Get Managed Users
-[**getManagedUserById_0**](ManagedUsersApi.md#getManagedUserById_0) | **GET** /managed-users/{id} | Get Managed User By ID
-[**getManagedUserDesignDefaults_0**](ManagedUsersApi.md#getManagedUserDesignDefaults_0) | **GET** /managed-users/{id}/design-defaults | Read design defaults for one managed user
-[**getManagedUserLimits_0**](ManagedUsersApi.md#getManagedUserLimits_0) | **GET** /managed-users/{id}/limits | Read monthly credit cap and usage for one managed user
-[**getManagedUserStorageUsage_0**](ManagedUsersApi.md#getManagedUserStorageUsage_0) | **GET** /managed-users/{id}/storage-usage | Storage used by one managed user&#39;s uploads
-[**getManagedUserUsage_0**](ManagedUsersApi.md#getManagedUserUsage_0) | **GET** /managed-users/{id}/usage | What a managed user&#39;s editor sessions spent
-[**getManagedUsersByManagerId_0**](ManagedUsersApi.md#getManagedUsersByManagerId_0) | **GET** /users/{managerId}/managed-users | Get Managed Users By Manager
-[**revokeManagedUserEditorSession_0**](ManagedUsersApi.md#revokeManagedUserEditorSession_0) | **DELETE** /managed-users/{id}/editor-sessions/{sessionId} | End one editor session of a managed user
-[**revokeManagedUserEditorSessions_0**](ManagedUsersApi.md#revokeManagedUserEditorSessions_0) | **DELETE** /managed-users/{id}/editor-sessions | End every editor session of a managed user
-[**setManagedUserDesignDefaults_0**](ManagedUsersApi.md#setManagedUserDesignDefaults_0) | **PUT** /managed-users/{id}/design-defaults | Set or clear design defaults for one managed user
-[**setManagedUserLimits_0**](ManagedUsersApi.md#setManagedUserLimits_0) | **PUT** /managed-users/{id}/limits | Set or clear the monthly credit cap for one managed user
-[**updateManagedUser_0**](ManagedUsersApi.md#updateManagedUser_0) | **PUT** /managed-users/{id} | Update Managed User
+[**copyPresetForManagedUser**](ManagedUsersApi.md#copyPresetForManagedUser) | **POST** /managed-users/{id}/presets/{key}/copy | Give a managed user a copy of one of your presets
+[**createCompositionFromPreset**](ManagedUsersApi.md#createCompositionFromPreset) | **POST** /managed-users/{id}/presets/{key}/composition | Create a composition from one of your presets in one call
+[**createManagedUser**](ManagedUsersApi.md#createManagedUser) | **POST** /managed-users | Create Managed User
+[**createManagedUserEditorSession**](ManagedUsersApi.md#createManagedUserEditorSession) | **POST** /managed-users/{id}/editor-sessions | Create an editor session for a managed user
+[**deleteManagedUser**](ManagedUsersApi.md#deleteManagedUser) | **DELETE** /managed-users/{id} | Delete Managed User
+[**getAllManagedUsers**](ManagedUsersApi.md#getAllManagedUsers) | **GET** /managed-users | Get Managed Users
+[**getManagedUserById**](ManagedUsersApi.md#getManagedUserById) | **GET** /managed-users/{id} | Get Managed User By ID
+[**getManagedUserDesignDefaults**](ManagedUsersApi.md#getManagedUserDesignDefaults) | **GET** /managed-users/{id}/design-defaults | Read design defaults for one managed user
+[**getManagedUserLimits**](ManagedUsersApi.md#getManagedUserLimits) | **GET** /managed-users/{id}/limits | Read monthly credit cap and usage for one managed user
+[**getManagedUserStorageUsage**](ManagedUsersApi.md#getManagedUserStorageUsage) | **GET** /managed-users/{id}/storage-usage | Storage used by one managed user&#39;s uploads
+[**getManagedUserUsage**](ManagedUsersApi.md#getManagedUserUsage) | **GET** /managed-users/{id}/usage | What a managed user&#39;s editor sessions spent
+[**getManagedUsersByManagerId**](ManagedUsersApi.md#getManagedUsersByManagerId) | **GET** /users/{managerId}/managed-users | Get Managed Users By Manager
+[**listManagedUserEntries**](ManagedUsersApi.md#listManagedUserEntries) | **GET** /managed-users/{id}/entries | List entries across a managed user&#39;s compositions
+[**revokeManagedUserEditorSession**](ManagedUsersApi.md#revokeManagedUserEditorSession) | **DELETE** /managed-users/{id}/editor-sessions/{sessionId} | End one editor session of a managed user
+[**revokeManagedUserEditorSessions**](ManagedUsersApi.md#revokeManagedUserEditorSessions) | **DELETE** /managed-users/{id}/editor-sessions | End every editor session of a managed user
+[**setManagedUserDesignDefaults**](ManagedUsersApi.md#setManagedUserDesignDefaults) | **PUT** /managed-users/{id}/design-defaults | Set or clear design defaults for one managed user
+[**setManagedUserLimits**](ManagedUsersApi.md#setManagedUserLimits) | **PUT** /managed-users/{id}/limits | Set or clear the monthly credit cap for one managed user
+[**updateManagedUser**](ManagedUsersApi.md#updateManagedUser) | **PUT** /managed-users/{id} | Update Managed User
 
 
 
-## copyPresetForManagedUser_0
+## copyPresetForManagedUser
 
 Give a managed user a copy of one of your presets
 
@@ -49,7 +50,7 @@ The managed user must be yours and active.
 ### Example
 
 ```bash
-client.sh copyPresetForManagedUser_0 id=value key=value Idempotency-Key:value
+client.sh copyPresetForManagedUser id=value key=value Idempotency-Key:value
 ```
 
 ### Parameters
@@ -78,7 +79,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## createCompositionFromPreset_0
+## createCompositionFromPreset
 
 Create a composition from one of your presets in one call
 
@@ -100,7 +101,7 @@ composition is created, not two.
 ### Example
 
 ```bash
-client.sh createCompositionFromPreset_0 id=value key=value Idempotency-Key:value
+client.sh createCompositionFromPreset id=value key=value Idempotency-Key:value
 ```
 
 ### Parameters
@@ -115,7 +116,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-[**CreateCompositionFromWidget201Response**](CreateCompositionFromWidget201Response.md)
+[**CompositionResponse**](CompositionResponse.md)
 
 ### Authorization
 
@@ -129,7 +130,46 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## createManagedUserEditorSession_0
+## createManagedUser
+
+Create Managed User
+
+Creates a new managed user for a partner account.
+
+The 'Idempotency-Key' header is required ('400' without it). Send the same key when you retry, so one
+managed user is created, not two.
+
+### Example
+
+```bash
+client.sh createManagedUser Idempotency-Key:value
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **idempotencyKey** | **string** | Required: a call without it is refused with '400'. A key of your own that names this one request; a UUID is ideal. It is 8 to 50 characters of letters, digits, '-' and '_'. Send the same key again when you retry (after a timeout, a dropped connection or a '5xx') and the call is carried out once: the retry gets the first answer back, marked 'X-Idempotency-Cached: true'. The same key with a different body is refused with '422', and a retry that arrives while the first call is still running with '409' (see 'Retry-After'). | [default to null]
+ **newManagedUser** | [**NewManagedUser**](NewManagedUser.md) |  |
+
+### Return type
+
+[**ManagedUserResponse**](ManagedUserResponse.md)
+
+### Authorization
+
+[apiKeyAuth](../README.md#apiKeyAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+
+## createManagedUserEditorSession
 
 Create an editor session for a managed user
 
@@ -142,7 +182,7 @@ The token is shown once. It starts with 'wgt_ses_' and the browser sends it as
 'Authorization: Bearer <token>'. It can do only what the 'surfaces' you name allow, and only for this
 managed user:
 
-- 'files': upload a file ('uploadsPost') and list the files uploaded for this user ('uploadsGet'). Every
+- 'files': upload a file ('uploadFile') and list the files uploaded for this user ('listUploads'). Every
   file is filed for this user and stored in your own storage destination, never in Widgetic's: a file a
   customer uploads is yours to keep, and takes none of your storage allowance. Partner storage is not
   optional, so no session, whatever its surfaces, can be made until you have set a destination
@@ -171,13 +211,13 @@ managed user:
   'updateConversation', 'getMessages', 'createMessage', 'updateMessage', 'restoreCheckpoint'); and read a
   widget's schemas and give it its repository ('getWidgetContentSchema', 'getWidgetDesignSchema',
   'updateWidgetRepository'). The AI that builds a widget is part of it: list the models
-  ('agentModelsGet'), open the widget's repository ('agentRepositoriesPost',
-  'agentRepositoriesRepoIdGet'), start a generation and follow or cancel it ('agentCodeGeneratePost',
-  'operationsStreamGet', 'operationsIdGet', 'operationsIdCancelPost'), build and preview the result
-  ('agentWidgetBuilderRepoHeadWidgetIdGet', 'buildWidgetFromRepo', 'previewWidgetVersion'), publish a
-  version of the widget and move between its versions ('agentWidgetBuilderPublishWidgetIdPost',
+  ('listLlmModels'), open the widget's repository ('createRepository',
+  'getRepository'), start a generation and follow or cancel it ('generateCode',
+  'streamOperationUpdates', 'getOperation', 'cancelOperation'), build and preview the result
+  ('getWidgetRepositoryHead', 'buildWidgetFromRepo', 'previewWidgetVersion'), publish a
+  version of the widget and move between its versions ('publishBuiltWidget',
   'getWidgetPublishHistory', 'setWidgetPublishHistoryLive', 'renameWidgetPublishHistoryTitle'), and
-  turn a stroke or a sentence into a decision ('agentShapeRecognizePost', 'agentDesignResolvePost'). It can
+  turn a stroke or a sentence into a decision ('recognizeShape', 'resolveDesignProperty'). It can
   also offer the customer your presets as starting points: read them and ask for a copy for this customer
   ('listMyPresets', 'copyMyPreset'; you choose the presets with 'setPartnerPreset').
   What the session makes is filed for this managed user, and the lists it reads hold only this user's
@@ -186,7 +226,7 @@ managed user:
   with 'managedUserId'); any other canvas, widget, composition, conversation, message, repository, file
   or operation, including another of your users', answers 404. The creator also saves the composition
   it is editing ('updateComposition', from the 'editor' surface) and attaches pictures to its chat
-  ('uploadsPost', from the 'files' surface), and the surfaces do not imply one another: to open the
+  ('uploadFile', from the 'files' surface), and the surfaces do not imply one another: to open the
   whole creator for a user, ask for 'creator', 'editor' and 'files' together. A generation or a build
   one user starts can be followed and cancelled by that user and by you, never by another of your
   users. The AI is paid for by your account, as your own calls are: its credits and allowances are
@@ -206,7 +246,8 @@ managed user:
   'getWorkspaceWorkflowVersion', 'restoreWorkspaceWorkflowVersion'); pause, resume, archive and unarchive it
   ('pauseWorkspaceWorkflow', 'resumeWorkspaceWorkflow', 'archiveWorkspaceWorkflow',
   'unarchiveWorkspaceWorkflow'); and read its counts ('getWorkspaceWorkflowStats'). The workspace in each
-  path is 'personal': a session has no other, and a path that names an organization is refused. What the
+  path is your partner workspace, the 'workspaceId' the session answers with: a session has no other, and a
+  path that names any other workspace (a team you belong to included) answers 404. What the
   session makes is filed for this managed user ('managedUserId'), the lists hold only this user's workflows,
   and it can reach only workflows made for this managed user; any other workflow, including one of yours
   or of another of your users, answers 404. A workflow can chain only the compositions you made for this
@@ -240,7 +281,7 @@ the token is never stored where a retry could read it back. The answer is sent w
 ### Example
 
 ```bash
-client.sh createManagedUserEditorSession_0 id=value
+client.sh createManagedUserEditorSession id=value
 ```
 
 ### Parameters
@@ -267,46 +308,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## createManagedUser_0
-
-Create Managed User
-
-Creates a new managed user for a partner account.
-
-The 'Idempotency-Key' header is required ('400' without it). Send the same key when you retry, so one
-managed user is created, not two.
-
-### Example
-
-```bash
-client.sh createManagedUser_0 Idempotency-Key:value
-```
-
-### Parameters
-
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **idempotencyKey** | **string** | Required: a call without it is refused with '400'. A key of your own that names this one request; a UUID is ideal. It is 8 to 50 characters of letters, digits, '-' and '_'. Send the same key again when you retry (after a timeout, a dropped connection or a '5xx') and the call is carried out once: the retry gets the first answer back, marked 'X-Idempotency-Cached: true'. The same key with a different body is refused with '422', and a retry that arrives while the first call is still running with '409' (see 'Retry-After'). | [default to null]
- **newManagedUser** | [**NewManagedUser**](NewManagedUser.md) |  |
-
-### Return type
-
-[**ManagedUserResponse**](ManagedUserResponse.md)
-
-### Authorization
-
-[apiKeyAuth](../README.md#apiKeyAuth)
-
-### HTTP request headers
-
-- **Content-Type**: application/json
-- **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
-
-## deleteManagedUser_0
+## deleteManagedUser
 
 Delete Managed User
 
@@ -315,7 +317,7 @@ Deletes a managed user by ID. Its editor sessions end with it. What was filed un
 ### Example
 
 ```bash
-client.sh deleteManagedUser_0 id=value
+client.sh deleteManagedUser id=value
 ```
 
 ### Parameters
@@ -327,7 +329,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-[**DeleteManagedUser200Response**](DeleteManagedUser200Response.md)
+[**ManagedUserRemovalResponse**](ManagedUserRemovalResponse.md)
 
 ### Authorization
 
@@ -341,7 +343,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getAllManagedUsers_0
+## getAllManagedUsers
 
 Get Managed Users
 
@@ -350,7 +352,7 @@ Retrieve the managed users you manage, with pagination support. (Admins see ever
 ### Example
 
 ```bash
-client.sh getAllManagedUsers_0  page=value  size=value  sort=value
+client.sh getAllManagedUsers  page=value  size=value  sort=value
 ```
 
 ### Parameters
@@ -378,7 +380,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getManagedUserById_0
+## getManagedUserById
 
 Get Managed User By ID
 
@@ -387,7 +389,7 @@ Retrieves a specific managed user by ID.
 ### Example
 
 ```bash
-client.sh getManagedUserById_0 id=value
+client.sh getManagedUserById id=value
 ```
 
 ### Parameters
@@ -413,14 +415,14 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getManagedUserDesignDefaults_0
+## getManagedUserDesignDefaults
 
 Read design defaults for one managed user
 
 ### Example
 
 ```bash
-client.sh getManagedUserDesignDefaults_0 id=value
+client.sh getManagedUserDesignDefaults id=value
 ```
 
 ### Parameters
@@ -432,7 +434,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-[**GetPartnerDesignDefaults200Response**](GetPartnerDesignDefaults200Response.md)
+[**DesignDefaultsResponse**](DesignDefaultsResponse.md)
 
 ### Authorization
 
@@ -446,14 +448,14 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getManagedUserLimits_0
+## getManagedUserLimits
 
 Read monthly credit cap and usage for one managed user
 
 ### Example
 
 ```bash
-client.sh getManagedUserLimits_0 id=value
+client.sh getManagedUserLimits id=value
 ```
 
 ### Parameters
@@ -465,7 +467,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-[**GetManagedUserLimits200Response**](GetManagedUserLimits200Response.md)
+[**ManagedUserLimitsResponse**](ManagedUserLimitsResponse.md)
 
 ### Authorization
 
@@ -479,14 +481,14 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getManagedUserStorageUsage_0
+## getManagedUserStorageUsage
 
 Storage used by one managed user's uploads
 
 ### Example
 
 ```bash
-client.sh getManagedUserStorageUsage_0 id=value
+client.sh getManagedUserStorageUsage id=value
 ```
 
 ### Parameters
@@ -512,7 +514,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getManagedUserUsage_0
+## getManagedUserUsage
 
 What a managed user's editor sessions spent
 
@@ -532,7 +534,7 @@ all of October give 'startDate=2026-10-01' and 'endDate=2026-11-01'.
 ### Example
 
 ```bash
-client.sh getManagedUserUsage_0 id=value  startDate=value  endDate=value
+client.sh getManagedUserUsage id=value  startDate=value  endDate=value
 ```
 
 ### Parameters
@@ -560,7 +562,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getManagedUsersByManagerId_0
+## getManagedUsersByManagerId
 
 Get Managed Users By Manager
 
@@ -569,7 +571,7 @@ Retrieve managed users for a specific manager with pagination support.
 ### Example
 
 ```bash
-client.sh getManagedUsersByManagerId_0 managerId=value  page=value  size=value  sort=value
+client.sh getManagedUsersByManagerId managerId=value  page=value  size=value  sort=value
 ```
 
 ### Parameters
@@ -598,17 +600,16 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## revokeManagedUserEditorSession_0
+## listManagedUserEntries
 
-End one editor session of a managed user
+List entries across a managed user's compositions
 
-Ends the session at once: its token stops working on the next request (on another server of ours, within
-a few seconds). Ending a session that has already ended is fine.
+Merges eligible tables (time and id columns) across the managed user's compositions in global time order, then compositionId, table, and id (byte order). Only tables with both a time and an id column take part. Rate limit 30 requests per minute.
 
 ### Example
 
 ```bash
-client.sh revokeManagedUserEditorSession_0 id=value sessionId=value
+client.sh listManagedUserEntries id=value  compositionId=value  table=value  limit=value  order=value  since=value  until=value  cursor=value  Specify as:   Specify as: 
 ```
 
 ### Parameters
@@ -616,12 +617,28 @@ client.sh revokeManagedUserEditorSession_0 id=value sessionId=value
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **id** | **string** | The managed user the session is for | [default to null]
- **sessionId** | **string** | The 'sessionId' of the session, from 'createManagedUserEditorSession' | [default to null]
+ **id** | **string** |  | [default to null]
+ **compositionId** | **string** |  | [optional] [default to null]
+ **table** | **string** |  | [optional] [default to null]
+ **limit** | **integer** |  | [optional] [default to 25]
+ **order** | **string** | 'desc' (the default) lists the newest entry first, 'asc' the oldest. Entries are sorted by their time, then
+by their id (compared as text, byte by byte) in the same direction, so the order of two entries made at the
+same instant is always the same; an entry with no time counts as the oldest. A table with no time column is
+sorted by its id. The managed-user feed sorts by time, then by composition id, table and id. | [optional] [default to desc]
+ **since** | **string** | Only entries made at this time or later: 'since' is INCLUSIVE (an entry made at exactly 'since' is
+returned). A date and time with an offset, such as '2026-10-01T00:00:00Z'; anything else answers 400
+'INVALID_SINCE'. An entry with no time never matches, and a table with no time column answers 400
+'ENTRY_TABLE_HAS_NO_TIME'. | [optional] [default to null]
+ **_until** | **string** | Only entries made before this time: 'until' is EXCLUSIVE (an entry made at exactly 'until' is NOT
+returned), so 'since=A&until=B' followed by 'since=B&until=C' counts every entry once. Same form and same
+refusals as 'since' (400 'INVALID_UNTIL'). | [optional] [default to null]
+ **cursor** | **string** |  | [optional] [default to null]
+ **context** | [**map[String, string]**](string.md) | Host context filters as 'context[key]=value' (max 5 keys, counting dotted 'context.key' too). Use 'column.<name>=value' for columns whose names collide with reserved parameters. | [optional] [default to null]
+ **filter** | [**map[String, string]**](string.md) | Column filters as 'filter[columnName]=value' (same meaning as bare 'columnName=value' or 'column.columnName=value'; max 10 column filters counting all spellings). A plain 'filter=value' still filters a column named 'filter'. | [optional] [default to null]
 
 ### Return type
 
-[**DeleteManagedUser200Response**](DeleteManagedUser200Response.md)
+[**ManagedUserEntriesPageSuccess**](ManagedUserEntriesPageSuccess.md)
 
 ### Authorization
 
@@ -635,7 +652,44 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## revokeManagedUserEditorSessions_0
+## revokeManagedUserEditorSession
+
+End one editor session of a managed user
+
+Ends the session at once: its token stops working on the next request (on another server of ours, within
+a few seconds). Ending a session that has already ended is fine.
+
+### Example
+
+```bash
+client.sh revokeManagedUserEditorSession id=value sessionId=value
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **id** | **string** | The managed user the session is for | [default to null]
+ **sessionId** | **string** | The 'sessionId' of the session, from 'createManagedUserEditorSession' | [default to null]
+
+### Return type
+
+[**ManagedUserRemovalResponse**](ManagedUserRemovalResponse.md)
+
+### Authorization
+
+[apiKeyAuth](../README.md#apiKeyAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not Applicable
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+
+## revokeManagedUserEditorSessions
 
 End every editor session of a managed user
 
@@ -646,7 +700,7 @@ It is fine to call it for a user who has none.
 ### Example
 
 ```bash
-client.sh revokeManagedUserEditorSessions_0 id=value
+client.sh revokeManagedUserEditorSessions id=value
 ```
 
 ### Parameters
@@ -672,7 +726,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## setManagedUserDesignDefaults_0
+## setManagedUserDesignDefaults
 
 Set or clear design defaults for one managed user
 
@@ -683,7 +737,7 @@ under the request body.
 ### Example
 
 ```bash
-client.sh setManagedUserDesignDefaults_0 id=value
+client.sh setManagedUserDesignDefaults id=value
 ```
 
 ### Parameters
@@ -696,7 +750,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-[**GetPartnerDesignDefaults200Response**](GetPartnerDesignDefaults200Response.md)
+[**DesignDefaultsResponse**](DesignDefaultsResponse.md)
 
 ### Authorization
 
@@ -710,7 +764,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## setManagedUserLimits_0
+## setManagedUserLimits
 
 Set or clear the monthly credit cap for one managed user
 
@@ -719,7 +773,7 @@ Send monthlyCredits as a whole number from 0 up to 2147483647 to cap what this c
 ### Example
 
 ```bash
-client.sh setManagedUserLimits_0 id=value
+client.sh setManagedUserLimits id=value
 ```
 
 ### Parameters
@@ -732,7 +786,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-[**GetManagedUserLimits200Response**](GetManagedUserLimits200Response.md)
+[**ManagedUserLimitsResponse**](ManagedUserLimitsResponse.md)
 
 ### Authorization
 
@@ -746,7 +800,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## updateManagedUser_0
+## updateManagedUser
 
 Update Managed User
 
@@ -760,7 +814,7 @@ The 'Idempotency-Key' header is required ('400' without it).
 ### Example
 
 ```bash
-client.sh updateManagedUser_0 id=value Idempotency-Key:value
+client.sh updateManagedUser id=value Idempotency-Key:value
 ```
 
 ### Parameters

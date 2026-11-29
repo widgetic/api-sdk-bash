@@ -4,14 +4,14 @@ All URIs are relative to */v1*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**createCompositionFromWidget_0**](WidgetsApi.md#createCompositionFromWidget_0) | **POST** /widgets/{id}/composition | Create a composition for a widget in one call
-[**createWidget_0**](WidgetsApi.md#createWidget_0) | **POST** /widgets | Create Widget
-[**getWidgetsBatch_0**](WidgetsApi.md#getWidgetsBatch_0) | **POST** /widgets/batch | Get Widgets Batch
-[**getWidgets_0**](WidgetsApi.md#getWidgets_0) | **GET** /widgets | List Widgets
+[**createCompositionFromWidget**](WidgetsApi.md#createCompositionFromWidget) | **POST** /widgets/{id}/composition | Create a composition for a widget in one call
+[**createWidget**](WidgetsApi.md#createWidget) | **POST** /widgets | Create Widget
+[**getWidgets**](WidgetsApi.md#getWidgets) | **GET** /widgets | List Widgets
+[**getWidgetsBatch**](WidgetsApi.md#getWidgetsBatch) | **POST** /widgets/batch | Get Widgets Batch
 
 
 
-## createCompositionFromWidget_0
+## createCompositionFromWidget
 
 Create a composition for a widget in one call
 
@@ -33,7 +33,7 @@ The widget must be published. The 'Idempotency-Key' header is required.
 ### Example
 
 ```bash
-client.sh createCompositionFromWidget_0 id=value Idempotency-Key:value
+client.sh createCompositionFromWidget id=value Idempotency-Key:value
 ```
 
 ### Parameters
@@ -47,7 +47,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-[**CreateCompositionFromWidget201Response**](CreateCompositionFromWidget201Response.md)
+[**CompositionResponse**](CompositionResponse.md)
 
 ### Authorization
 
@@ -61,7 +61,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## createWidget_0
+## createWidget
 
 Create Widget
 
@@ -73,9 +73,15 @@ you say otherwise ('isDraft: false').
 If a step after the widget was saved does not go through, the widget is still created, and
 'data.warnings' says what did not. Read it before relying on the widget.
 
-A widget can be placed on one of your canvases ('canvasId'), in a project you can edit ('projectId') or in an
-organization where you may create widgets ('organizationId'). Naming anything you cannot use is refused
+A widget can be placed on one of your canvases ('canvasId'), in a project you can edit ('projectId') or in a
+workspace where you may create widgets ('organizationId'). Naming anything you cannot use is refused
 with 403, and the answer is the same whether it exists or not.
+
+Every widget belongs to one workspace. It goes where its project is; with no project, in the workspace you
+name ('organizationId'); and when you name neither, in the workspace the call works in (the one your API key
+or connection belongs to, or the one you last chose on widgetic.com). A project of one workspace together with
+the id of another is refused with 400. A person who belongs to no workspace yet is told so (403
+'NO_WORKSPACE'), and a call that acts for no person (an internal service) must name the workspace.
 
 To make the widget for one of your managed users, send 'managedUserId' or 'managedUserExternalId'. The widget
 stays in your account and is yours to edit; the tag lets you list one user's widgets with 'getWidgets'. The
@@ -92,7 +98,7 @@ two.
 ### Example
 
 ```bash
-client.sh createWidget_0 Idempotency-Key:value
+client.sh createWidget Idempotency-Key:value
 ```
 
 ### Parameters
@@ -119,42 +125,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getWidgetsBatch_0
-
-Get Widgets Batch
-
-Retrieves multiple widgets by their IDs in a single request. An id that is not found, or that is not yours, is reported in 'errors' exactly like one that does not exist. Called with an editor session, only the widgets made for the session's managed user are returned.
-
-### Example
-
-```bash
-client.sh getWidgetsBatch_0
-```
-
-### Parameters
-
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **getWidgetsBatchRequest** | [**GetWidgetsBatchRequest**](GetWidgetsBatchRequest.md) |  |
-
-### Return type
-
-[**GetWidgetsBatchResponse**](GetWidgetsBatchResponse.md)
-
-### Authorization
-
-[apiKeyAuth](../README.md#apiKeyAuth)
-
-### HTTP request headers
-
-- **Content-Type**: application/json
-- **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
-
-## getWidgets_0
+## getWidgets
 
 List Widgets
 
@@ -177,7 +148,7 @@ that is not yours, or does not exist, is answered with 404 and 'MANAGED_USER_NOT
 ### Example
 
 ```bash
-client.sh getWidgets_0  page=value  size=value  canvasId=value  managedUserId=value  managedUserExternalId=value
+client.sh getWidgets  page=value  size=value  canvasId=value  managedUserId=value  managedUserExternalId=value
 ```
 
 ### Parameters
@@ -202,6 +173,41 @@ Name | Type | Description  | Notes
 ### HTTP request headers
 
 - **Content-Type**: Not Applicable
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+
+## getWidgetsBatch
+
+Get Widgets Batch
+
+Retrieves multiple widgets by their IDs in a single request. An id that is not found, or that is not yours, is reported in 'errors' exactly like one that does not exist. Called with an editor session, only the widgets made for the session's managed user are returned.
+
+### Example
+
+```bash
+client.sh getWidgetsBatch
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **getWidgetsBatchRequest** | [**GetWidgetsBatchRequest**](GetWidgetsBatchRequest.md) |  |
+
+### Return type
+
+[**GetWidgetsBatchResponse**](GetWidgetsBatchResponse.md)
+
+### Authorization
+
+[apiKeyAuth](../README.md#apiKeyAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json
 - **Accept**: application/json
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)

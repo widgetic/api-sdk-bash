@@ -4,64 +4,30 @@ All URIs are relative to */v1*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**uploadsGet_0**](UploadsApi.md#uploadsGet_0) | **GET** /uploads | List the account&#39;s uploads
-[**uploadsIdDelete_0**](UploadsApi.md#uploadsIdDelete_0) | **DELETE** /uploads/{id} | Delete an upload
-[**uploadsIdGet_0**](UploadsApi.md#uploadsIdGet_0) | **GET** /uploads/{id} | Get an upload by id
-[**uploadsLimitsGet_0**](UploadsApi.md#uploadsLimitsGet_0) | **GET** /uploads/limits | Upload size limits and accepted file types
-[**uploadsPost_0**](UploadsApi.md#uploadsPost_0) | **POST** /uploads | Upload a file
+[**deleteUpload**](UploadsApi.md#deleteUpload) | **DELETE** /uploads/{id} | Delete an upload
+[**getUpload**](UploadsApi.md#getUpload) | **GET** /uploads/{id} | Get an upload by id
+[**getUploadLimits**](UploadsApi.md#getUploadLimits) | **GET** /uploads/limits | Upload size limits and accepted file types
+[**listUploads**](UploadsApi.md#listUploads) | **GET** /uploads | List the account&#39;s uploads
+[**uploadFile**](UploadsApi.md#uploadFile) | **POST** /uploads | Upload a file
 
 
 
-## uploadsGet_0
-
-List the account's uploads
-
-The files the account has uploaded, newest first. Deleted files are not listed. Returns at most 'limit' files and has no further pages: a client that needs more narrows the list instead, for example to one managed user's files with 'managedUserId' or 'managedUserExternalId'. The files that visitors sent through a widget's upload adapter ('source' is 'widget-visitor-upload') are not part of this list, so that a popular widget does not push the account's own files out of it; naming one widget with 'widgetId' lists what visitors sent to that widget as well.
-
-### Example
-
-```bash
-client.sh uploadsGet_0  limit=value  managedUserId=value  managedUserExternalId=value
-```
-
-### Parameters
-
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **limit** | **integer** | Maximum number of files to return | [optional] [default to 50]
- **managedUserId** | **string** | List only the files uploaded for this managed user (Widgetic's id for the user). Send this or 'managedUserExternalId', not both. | [optional] [default to null]
- **managedUserExternalId** | **string** | List only the files uploaded for the managed user you registered with this 'externalId' (your own identifier for the user). Send this or 'managedUserId', not both. | [optional] [default to null]
-
-### Return type
-
-[**UploadsGet200Response**](UploadsGet200Response.md)
-
-### Authorization
-
-[apiKeyAuth](../README.md#apiKeyAuth)
-
-### HTTP request headers
-
-- **Content-Type**: Not Applicable
-- **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
-
-## uploadsIdDelete_0
+## deleteUpload
 
 Delete an upload
 
 Removes the stored file and the upload row. A file in Widgetic's own storage gives back the space it took from
-your storage allowance; a file in your own bucket is removed from your bucket. Deleting an upload that is
-already gone succeeds the same way as the first delete. An upload that belongs to another account is not found.
+the storage allowance it was charged to (the team's shared space for a file uploaded in a team workspace); a file in
+your own bucket is removed from your bucket. Deleting an upload that is already gone succeeds the same way as the
+first delete. A file you uploaded can always be deleted by you. A file in a team's workspace can also be deleted by
+the owner and by every active member of that team, whoever uploaded it (the files of a workspace are the whole
+team's). An upload that belongs to another account, or to a team you are not a member of, is not found.
 If the storage cannot be reached the call fails and nothing is marked deleted, so it can be repeated.
 
 ### Example
 
 ```bash
-client.sh uploadsIdDelete_0 id=value
+client.sh deleteUpload id=value
 ```
 
 ### Parameters
@@ -73,7 +39,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-[**UploadsIdDelete200Response**](UploadsIdDelete200Response.md)
+[**DeleteUpload200Response**](DeleteUpload200Response.md)
 
 ### Authorization
 
@@ -87,7 +53,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## uploadsIdGet_0
+## getUpload
 
 Get an upload by id
 
@@ -96,7 +62,7 @@ The details of one of the account's uploads. An upload that belongs to another a
 ### Example
 
 ```bash
-client.sh uploadsIdGet_0 id=value
+client.sh getUpload id=value
 ```
 
 ### Parameters
@@ -122,7 +88,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## uploadsLimitsGet_0
+## getUploadLimits
 
 Upload size limits and accepted file types
 
@@ -131,7 +97,7 @@ The size limit and the accepted file types of the upload endpoints. Read them fr
 ### Example
 
 ```bash
-client.sh uploadsLimitsGet_0
+client.sh getUploadLimits
 ```
 
 ### Parameters
@@ -154,7 +120,44 @@ This endpoint does not need any parameter.
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## uploadsPost_0
+## listUploads
+
+List the account's uploads
+
+The files of the workspace the caller works in, newest first: the workspace's shared files (every member's, and those of members who have since left). The workspace is the one a person signed in on widgetic.com switched to, or the one an API key or a connection belongs to; an editor session names none and lists the files of the account. Deleted files are not listed. Returns at most 'limit' files and has no further pages: a client that needs more narrows the list instead, for example to one managed user's files with 'managedUserId' or 'managedUserExternalId'. The files that visitors sent through a widget's upload adapter ('source' is 'widget-visitor-upload') are not part of this list, so that a popular widget does not push the account's own files out of it; naming one widget with 'widgetId' lists what visitors sent to that widget as well.
+
+### Example
+
+```bash
+client.sh listUploads  limit=value  managedUserId=value  managedUserExternalId=value
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **limit** | **integer** | Maximum number of files to return | [optional] [default to 50]
+ **managedUserId** | **string** | List only the files uploaded for this managed user (Widgetic's id for the user). Send this or 'managedUserExternalId', not both. | [optional] [default to null]
+ **managedUserExternalId** | **string** | List only the files uploaded for the managed user you registered with this 'externalId' (your own identifier for the user). Send this or 'managedUserId', not both. | [optional] [default to null]
+
+### Return type
+
+[**ListUploads200Response**](ListUploads200Response.md)
+
+### Authorization
+
+[apiKeyAuth](../README.md#apiKeyAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not Applicable
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+
+## uploadFile
 
 Upload a file
 
@@ -168,7 +171,7 @@ working in: inside a team, the team's shared storage; inside their own workspace
 organization API key, and a Shopify store's session, always work in that team's shared storage. A personal
 API key or an SDK token always uses the account's own allowance. The two never add up and one never lends
 room to the other. A file over the size limit is refused with 413 and 'UPLOAD_TOO_LARGE', and a
-type that is not accepted with 415 and 'UPLOAD_UNSUPPORTED_TYPE'; 'uploadsLimitsGet' lists the size
+type that is not accepted with 415 and 'UPLOAD_UNSUPPORTED_TYPE'; 'getUploadLimits' lists the size
 limit and the accepted types.
 
 A file is judged by what is in it, not by the type it is sent as. A file that is not the type it claims (a
@@ -187,7 +190,7 @@ other team, and a person's own workspace, get the shorter message.
 
 To upload the file for one of your managed users, send 'managedUserId' (Widgetic's id for the user) or
 'managedUserExternalId' (your own identifier for the user), not both. The file stays in your account and
-counts against its allowance; the tag lets you list one user's files with 'uploadsGet'. The managed user
+counts against its allowance; the tag lets you list one user's files with 'listUploads'. The managed user
 must be yours and active: one that is not yours, or does not exist, is refused with 404 and
 'MANAGED_USER_NOT_FOUND', and one that is switched off with 409 and 'MANAGED_USER_INACTIVE', before the
 file is stored. The tag is set here and does not change afterwards.
@@ -216,7 +219,7 @@ told that the feature is not available right now.
 ### Example
 
 ```bash
-client.sh uploadsPost_0
+client.sh uploadFile
 ```
 
 ### Parameters

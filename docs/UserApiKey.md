@@ -10,6 +10,7 @@ Name | Type | Description | Notes
 **expiresAt** | **string** |  | [optional] [default to null]
 **lastUsedAt** | **string** |  | [optional] [default to null]
 **isActive** | **boolean** |  | [default to null]
+**organizationId** | **string** |  | [optional] [default to null]
 **scopes** | [**array[ApiKeyScope]**](ApiKeyScope.md) |  | [default to null]
 **preset** | **string** |  | [default to null]
 

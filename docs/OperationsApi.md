@@ -4,11 +4,11 @@ All URIs are relative to */v1*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**operationsIdGet_0**](OperationsApi.md#operationsIdGet_0) | **GET** /operations/{id} | Get operation status
+[**getOperation**](OperationsApi.md#getOperation) | **GET** /operations/{id} | Get operation status
 
 
 
-## operationsIdGet_0
+## getOperation
 
 Get operation status
 
@@ -23,7 +23,7 @@ An operation belongs to the user who started it. Asking for somebody else's oper
 ### Example
 
 ```bash
-client.sh operationsIdGet_0 id=value
+client.sh getOperation id=value
 ```
 
 ### Parameters
@@ -35,7 +35,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-[**OperationsIdGetResponse**](OperationsIdGetResponse.md)
+[**GetOperationResponse**](GetOperationResponse.md)
 
 ### Authorization
 

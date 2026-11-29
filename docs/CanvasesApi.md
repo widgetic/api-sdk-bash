@@ -4,15 +4,15 @@ All URIs are relative to */v1*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**createCanvas_0**](CanvasesApi.md#createCanvas_0) | **POST** /canvases | Create Canvas
-[**deleteCanvas_0**](CanvasesApi.md#deleteCanvas_0) | **DELETE** /canvases/{id} | Delete Canvas
-[**getAllCanvases_0**](CanvasesApi.md#getAllCanvases_0) | **GET** /canvases | Get All Canvases
-[**getCanvas_0**](CanvasesApi.md#getCanvas_0) | **GET** /canvases/{id} | Get Canvas
-[**updateCanvas_0**](CanvasesApi.md#updateCanvas_0) | **PUT** /canvases/{id} | Update Canvas
+[**createCanvas**](CanvasesApi.md#createCanvas) | **POST** /canvases | Create Canvas
+[**deleteCanvas**](CanvasesApi.md#deleteCanvas) | **DELETE** /canvases/{id} | Delete Canvas
+[**getAllCanvases**](CanvasesApi.md#getAllCanvases) | **GET** /canvases | Get All Canvases
+[**getCanvas**](CanvasesApi.md#getCanvas) | **GET** /canvases/{id} | Get Canvas
+[**updateCanvas**](CanvasesApi.md#updateCanvas) | **PUT** /canvases/{id} | Update Canvas
 
 
 
-## createCanvas_0
+## createCanvas
 
 Create Canvas
 
@@ -28,7 +28,7 @@ session's managed user.
 ### Example
 
 ```bash
-client.sh createCanvas_0
+client.sh createCanvas
 ```
 
 ### Parameters
@@ -54,7 +54,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## deleteCanvas_0
+## deleteCanvas
 
 Delete Canvas
 
@@ -67,7 +67,7 @@ and nothing is deleted. Delete such a canvas with your API key.
 ### Example
 
 ```bash
-client.sh deleteCanvas_0 id=value
+client.sh deleteCanvas id=value
 ```
 
 ### Parameters
@@ -93,7 +93,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getAllCanvases_0
+## getAllCanvases
 
 Get All Canvases
 
@@ -108,7 +108,7 @@ managed user's.
 ### Example
 
 ```bash
-client.sh getAllCanvases_0  page=value  size=value  sort=value  createdAfter=value  createdBefore=value  updatedAfter=value  updatedBefore=value  managedUserId=value  managedUserExternalId=value
+client.sh getAllCanvases  page=value  size=value  sort=value  createdAfter=value  createdBefore=value  updatedAfter=value  updatedBefore=value  managedUserId=value  managedUserExternalId=value
 ```
 
 ### Parameters
@@ -142,7 +142,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## getCanvas_0
+## getCanvas
 
 Get Canvas
 
@@ -151,7 +151,7 @@ Retrieves a specific canvas by ID.
 ### Example
 
 ```bash
-client.sh getCanvas_0 id=value
+client.sh getCanvas id=value
 ```
 
 ### Parameters
@@ -177,7 +177,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
-## updateCanvas_0
+## updateCanvas
 
 Update Canvas
 
@@ -186,7 +186,7 @@ Updates an existing canvas with the specified properties.
 ### Example
 
 ```bash
-client.sh updateCanvas_0 id=value
+client.sh updateCanvas id=value
 ```
 
 ### Parameters
