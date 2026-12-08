@@ -15,7 +15,9 @@ Name | Type | Description | Notes
 **source** | **string** |  | [default to null]
 **widgetUnderscoreid** | **string** |  | [optional] [default to null]
 **conversationUnderscoreid** | **string** |  | [optional] [default to null]
+**projectUnderscoreid** | **string** |  | [optional] [default to null]
 **managedUnderscoreuserUnderscoreid** | **string** |  | [optional] [default to null]
+**managedUnderscoreuserUnderscoreexternalUnderscoreid** | **string** |  | [optional] [default to null]
 **purpose** | **string** |  | [optional] [default to null]
 **libraryUnderscorefolderUnderscorepath** | **string** |  | [optional] [default to null]
 

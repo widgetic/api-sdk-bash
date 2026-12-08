@@ -5,7 +5,9 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **id** | **string** |  | [default to null]
 **name** | **string** |  | [default to null]
+**projectId** | **string** |  | [default to null]
 **managedUserId** | **string** |  | [optional] [default to null]
+**managedUserExternalId** | **string** |  | [optional] [default to null]
 **status** | [**WorkflowStatus**](WorkflowStatus.md) |  | [default to null]
 **revision** | **integer** |  | [default to null]
 **unpublishedChanges** | **boolean** |  | [default to null]

@@ -69,6 +69,21 @@ _client.sh()
     # The list of available operation in the REST service
     # It's modelled as an associative array for efficient key lookup
     declare -A operations
+    operations["checkWorkspaceABTestAutoStop"]=1
+    operations["createWorkspaceABTest"]=1
+    operations["deleteWorkspaceABTest"]=1
+    operations["getAvailableMetrics"]=1
+    operations["getCompositionABGoalTargets"]=1
+    operations["getWorkspaceABTest"]=1
+    operations["getWorkspaceABTestDiagnosis"]=1
+    operations["getWorkspaceABTestStatistics"]=1
+    operations["listWorkspaceABTests"]=1
+    operations["pauseWorkspaceABTest"]=1
+    operations["setWorkspaceABTestDuration"]=1
+    operations["startWorkspaceABTest"]=1
+    operations["stopWorkspaceABTest"]=1
+    operations["updateWorkspaceABTest"]=1
+    operations["validateWorkspaceGoalTracking"]=1
     operations["deleteBrandKit"]=1
     operations["deleteBrandKitAsset"]=1
     operations["getBrandKit"]=1
@@ -115,7 +130,9 @@ _client.sh()
     operations["patchCompositionContentItem"]=1
     operations["readCompositionEntries"]=1
     operations["removeAiAnswersKnowledgeDocument"]=1
+    operations["removeCompositionManagedUser"]=1
     operations["setCompositionDataSource"]=1
+    operations["setCompositionManagedUser"]=1
     operations["setDynamicContent"]=1
     operations["updateComposition"]=1
     operations["updateCompositionDatabaseRecord"]=1
@@ -146,8 +163,15 @@ _client.sh()
     operations["updateManagedUser"]=1
     operations["getOperation"]=1
     operations["addOrganizationDomain"]=1
+    operations["createOrganizationApiKey"]=1
+    operations["createOrganizationTranslation"]=1
+    operations["deleteOrganizationApiKey"]=1
     operations["deleteOrganizationDomain"]=1
+    operations["getOrganizationApiKeyUsageLogs"]=1
+    operations["getOrganizationApiKeys"]=1
     operations["getOrganizationDomains"]=1
+    operations["listOrganizationTranslations"]=1
+    operations["updateOrganizationApiKey"]=1
     operations["updateOrganizationDomain"]=1
     operations["confirmPartnerAdapterConnection"]=1
     operations["createPartnerExtraCreditsInvoice"]=1
@@ -191,7 +215,6 @@ _client.sh()
     operations["verifyPartnerDataDatabase"]=1
     operations["verifyPartnerStorageDestination"]=1
     operations["callPublicCompositionAdapter"]=1
-    operations["clearPublicCompositionEntries"]=1
     operations["createPublicCompositionEntry"]=1
     operations["getPublicCompositionEmbed"]=1
     operations["getPublicCompositionIframe"]=1
@@ -202,24 +225,32 @@ _client.sh()
     operations["reportPublicWorkflowEvents"]=1
     operations["uploadPublicCompositionAdapterFile"]=1
     operations["validateToken"]=1
+    operations["addLanguagesToTranslation"]=1
+    operations["deleteTranslation"]=1
+    operations["getLanguagePresets"]=1
+    operations["getSupportedLanguages"]=1
+    operations["getTranslation"]=1
+    operations["getTranslationAnalytics"]=1
+    operations["removeLanguageFromTranslation"]=1
+    operations["retranslateExperiment"]=1
+    operations["updateTranslationStatus"]=1
     operations["deleteUpload"]=1
     operations["getUpload"]=1
     operations["getUploadLimits"]=1
     operations["listUploads"]=1
+    operations["removeUploadManagedUser"]=1
+    operations["setUploadManagedUser"]=1
     operations["uploadFile"]=1
     operations["confirmUserAdapterConnection"]=1
-    operations["createUserApiKey"]=1
-    operations["deleteUserApiKey"]=1
     operations["getUserAdapterConnections"]=1
-    operations["getUserApiKeyUsageLogs"]=1
-    operations["getUserApiKeys"]=1
     operations["removeUserAdapterConnection"]=1
     operations["setUserAdapterConnection"]=1
-    operations["updateUserApiKey"]=1
     operations["createCompositionFromWidget"]=1
     operations["createWidget"]=1
     operations["getWidgets"]=1
     operations["getWidgetsBatch"]=1
+    operations["removeWidgetManagedUser"]=1
+    operations["setWidgetManagedUser"]=1
     operations["archiveWorkspaceWorkflow"]=1
     operations["createWorkspaceWorkflow"]=1
     operations["createWorkspaceWorkflowFromPreset"]=1
@@ -235,14 +266,31 @@ _client.sh()
     operations["listWorkspaceWorkflows"]=1
     operations["pauseWorkspaceWorkflow"]=1
     operations["publishWorkspaceWorkflow"]=1
+    operations["removeWorkspaceWorkflowManagedUser"]=1
     operations["restoreWorkspaceWorkflowVersion"]=1
     operations["resumeWorkspaceWorkflow"]=1
     operations["saveWorkspaceWorkflow"]=1
+    operations["setWorkspaceWorkflowManagedUser"]=1
     operations["unarchiveWorkspaceWorkflow"]=1
 
     # An associative array of operations to their parameters
     # Only include path, query and header parameters
     declare -A operation_parameters
+    operation_parameters["checkWorkspaceABTestAutoStop"]="workspaceId= testId= X-Managed-User-Id: X-Managed-User-External-Id: "
+    operation_parameters["createWorkspaceABTest"]="workspaceId= Idempotency-Key: X-Managed-User-Id: X-Managed-User-External-Id: "
+    operation_parameters["deleteWorkspaceABTest"]="workspaceId= testId= X-Managed-User-Id: X-Managed-User-External-Id: "
+    operation_parameters["getAvailableMetrics"]=""
+    operation_parameters["getCompositionABGoalTargets"]="workspaceId= id= metric= X-Managed-User-Id: X-Managed-User-External-Id: "
+    operation_parameters["getWorkspaceABTest"]="workspaceId= testId= X-Managed-User-Id: X-Managed-User-External-Id: "
+    operation_parameters["getWorkspaceABTestDiagnosis"]="workspaceId= testId= X-Managed-User-Id: X-Managed-User-External-Id: "
+    operation_parameters["getWorkspaceABTestStatistics"]="workspaceId= testId= X-Managed-User-Id: X-Managed-User-External-Id: "
+    operation_parameters["listWorkspaceABTests"]="workspaceId= status= projectId= X-Managed-User-Id: X-Managed-User-External-Id: "
+    operation_parameters["pauseWorkspaceABTest"]="workspaceId= testId= Idempotency-Key: X-Managed-User-Id: X-Managed-User-External-Id: "
+    operation_parameters["setWorkspaceABTestDuration"]="workspaceId= testId= Idempotency-Key: X-Managed-User-Id: X-Managed-User-External-Id: "
+    operation_parameters["startWorkspaceABTest"]="workspaceId= testId= Idempotency-Key: X-Managed-User-Id: X-Managed-User-External-Id: "
+    operation_parameters["stopWorkspaceABTest"]="workspaceId= testId= Idempotency-Key: X-Managed-User-Id: X-Managed-User-External-Id: "
+    operation_parameters["updateWorkspaceABTest"]="workspaceId= testId= Idempotency-Key: X-Managed-User-Id: X-Managed-User-External-Id: "
+    operation_parameters["validateWorkspaceGoalTracking"]="workspaceId= Idempotency-Key: X-Managed-User-Id: X-Managed-User-External-Id: "
     operation_parameters["deleteBrandKit"]="organizationId= "
     operation_parameters["deleteBrandKitAsset"]="assetId= organizationId= "
     operation_parameters["getBrandKit"]="organizationId= "
@@ -271,7 +319,7 @@ _client.sh()
     operation_parameters["duplicateComposition"]="id= Idempotency-Key: X-Managed-User-Id: X-Managed-User-External-Id: "
     operation_parameters["exportCompositionEntryItems"]="id= table= format= order= since= until= context= filter= X-Managed-User-Id: X-Managed-User-External-Id: "
     operation_parameters["getAiAnswersKnowledge"]="id= X-Managed-User-Id: X-Managed-User-External-Id: "
-    operation_parameters["getAllCompositions"]="page= size= sort= widgetId= workspace= projectFolder= status= managedUserId= managedUserExternalId= X-Managed-User-Id: X-Managed-User-External-Id: "
+    operation_parameters["getAllCompositions"]="page= size= sort= widgetId= workspace= projectId= projectFolder= status= managedUserId= managedUserExternalId= X-Managed-User-Id: X-Managed-User-External-Id: "
     operation_parameters["getCompositionById"]="id= If-None-Match: X-Managed-User-Id: X-Managed-User-External-Id: "
     operation_parameters["getCompositionContent"]="id= X-Managed-User-Id: X-Managed-User-External-Id: "
     operation_parameters["getCompositionContentSchema"]="id= X-Managed-User-Id: X-Managed-User-External-Id: "
@@ -289,7 +337,9 @@ _client.sh()
     operation_parameters["patchCompositionContentItem"]="id= list= itemId= If-Match: Idempotency-Key: X-Managed-User-Id: X-Managed-User-External-Id: "
     operation_parameters["readCompositionEntries"]="id= table= groupBy= rows= aggregate= column= since= until= context= filter= X-Managed-User-Id: X-Managed-User-External-Id: "
     operation_parameters["removeAiAnswersKnowledgeDocument"]="id= documentId= X-Managed-User-Id: X-Managed-User-External-Id: "
+    operation_parameters["removeCompositionManagedUser"]="id= "
     operation_parameters["setCompositionDataSource"]="id= Idempotency-Key: X-Managed-User-Id: X-Managed-User-External-Id: "
+    operation_parameters["setCompositionManagedUser"]="id= "
     operation_parameters["setDynamicContent"]="id= If-Match: Idempotency-Key: X-Managed-User-Id: X-Managed-User-External-Id: "
     operation_parameters["updateComposition"]="id= If-Match: Idempotency-Key: X-Managed-User-Id: X-Managed-User-External-Id: "
     operation_parameters["updateCompositionDatabaseRecord"]="id= table= recordId= Idempotency-Key: X-Managed-User-Id: X-Managed-User-External-Id: "
@@ -305,13 +355,13 @@ _client.sh()
     operation_parameters["createManagedUser"]="Idempotency-Key: "
     operation_parameters["createManagedUserEditorSession"]="id= "
     operation_parameters["deleteManagedUser"]="id= "
-    operation_parameters["getAllManagedUsers"]="page= size= sort= "
+    operation_parameters["getAllManagedUsers"]="page= size= sort= search= cursor= include= externalId= "
     operation_parameters["getManagedUserById"]="id= "
     operation_parameters["getManagedUserDesignDefaults"]="id= "
     operation_parameters["getManagedUserLimits"]="id= "
     operation_parameters["getManagedUserStorageUsage"]="id= "
     operation_parameters["getManagedUserUsage"]="id= startDate= endDate= "
-    operation_parameters["getManagedUsersByManagerId"]="managerId= page= size= sort= "
+    operation_parameters["getManagedUsersByManagerId"]="managerId= page= size= sort= externalId= "
     operation_parameters["listManagedUserEntries"]="id= compositionId= table= limit= order= since= until= cursor= context= filter= "
     operation_parameters["revokeManagedUserEditorSession"]="id= sessionId= "
     operation_parameters["revokeManagedUserEditorSessions"]="id= "
@@ -320,8 +370,15 @@ _client.sh()
     operation_parameters["updateManagedUser"]="id= Idempotency-Key: "
     operation_parameters["getOperation"]="id= "
     operation_parameters["addOrganizationDomain"]="orgId= "
+    operation_parameters["createOrganizationApiKey"]="orgId= Idempotency-Key: "
+    operation_parameters["createOrganizationTranslation"]="orgId= X-Managed-User-Id: X-Managed-User-External-Id: "
+    operation_parameters["deleteOrganizationApiKey"]="orgId= keyId= "
     operation_parameters["deleteOrganizationDomain"]="orgId= domainId= "
+    operation_parameters["getOrganizationApiKeyUsageLogs"]="orgId= keyId= limit= "
+    operation_parameters["getOrganizationApiKeys"]="orgId= "
     operation_parameters["getOrganizationDomains"]="orgId= "
+    operation_parameters["listOrganizationTranslations"]="orgId= status= projectId= X-Managed-User-Id: X-Managed-User-External-Id: "
+    operation_parameters["updateOrganizationApiKey"]="orgId= keyId= "
     operation_parameters["updateOrganizationDomain"]="orgId= domainId= "
     operation_parameters["confirmPartnerAdapterConnection"]="partnerId= adapterId= credentialKey= "
     operation_parameters["createPartnerExtraCreditsInvoice"]="partnerId= Idempotency-Key: "
@@ -365,7 +422,6 @@ _client.sh()
     operation_parameters["verifyPartnerDataDatabase"]="partnerId= "
     operation_parameters["verifyPartnerStorageDestination"]="partnerId= "
     operation_parameters["callPublicCompositionAdapter"]="compositionId= adapterId= operation= "
-    operation_parameters["clearPublicCompositionEntries"]="compositionId= table= X-Widgetic-Write-Token: "
     operation_parameters["createPublicCompositionEntry"]="compositionId= table= X-Widgetic-Write-Token: X-Widgetic-Visitor-Id: "
     operation_parameters["getPublicCompositionEmbed"]="compositionId= "
     operation_parameters["getPublicCompositionIframe"]="compositionId= "
@@ -376,24 +432,32 @@ _client.sh()
     operation_parameters["reportPublicWorkflowEvents"]="workflowId= "
     operation_parameters["uploadPublicCompositionAdapterFile"]="compositionId= ticket= "
     operation_parameters["validateToken"]=""
+    operation_parameters["addLanguagesToTranslation"]="id= Idempotency-Key: X-Managed-User-Id: X-Managed-User-External-Id: "
+    operation_parameters["deleteTranslation"]="id= X-Managed-User-Id: X-Managed-User-External-Id: "
+    operation_parameters["getLanguagePresets"]=""
+    operation_parameters["getSupportedLanguages"]=""
+    operation_parameters["getTranslation"]="id= X-Managed-User-Id: X-Managed-User-External-Id: "
+    operation_parameters["getTranslationAnalytics"]="id= period= X-Managed-User-Id: X-Managed-User-External-Id: "
+    operation_parameters["removeLanguageFromTranslation"]="id= languageCode= X-Managed-User-Id: X-Managed-User-External-Id: "
+    operation_parameters["retranslateExperiment"]="id= Idempotency-Key: X-Managed-User-Id: X-Managed-User-External-Id: "
+    operation_parameters["updateTranslationStatus"]="id= Idempotency-Key: X-Managed-User-Id: X-Managed-User-External-Id: "
     operation_parameters["deleteUpload"]="id= "
     operation_parameters["getUpload"]="id= "
     operation_parameters["getUploadLimits"]=""
-    operation_parameters["listUploads"]="limit= managedUserId= managedUserExternalId= "
+    operation_parameters["listUploads"]="limit= projectId= managedUserId= managedUserExternalId= "
+    operation_parameters["removeUploadManagedUser"]="id= "
+    operation_parameters["setUploadManagedUser"]="id= "
     operation_parameters["uploadFile"]=""
     operation_parameters["confirmUserAdapterConnection"]="userId= adapterId= credentialKey= "
-    operation_parameters["createUserApiKey"]="id= Idempotency-Key: "
-    operation_parameters["deleteUserApiKey"]="id= keyId= "
     operation_parameters["getUserAdapterConnections"]="userId= "
-    operation_parameters["getUserApiKeyUsageLogs"]="id= keyId= limit= "
-    operation_parameters["getUserApiKeys"]="id= "
     operation_parameters["removeUserAdapterConnection"]="userId= adapterId= credentialKey= "
     operation_parameters["setUserAdapterConnection"]="userId= adapterId= credentialKey= "
-    operation_parameters["updateUserApiKey"]="id= keyId= "
     operation_parameters["createCompositionFromWidget"]="id= Idempotency-Key: "
     operation_parameters["createWidget"]="Idempotency-Key: "
     operation_parameters["getWidgets"]="page= size= canvasId= managedUserId= managedUserExternalId= "
     operation_parameters["getWidgetsBatch"]=""
+    operation_parameters["removeWidgetManagedUser"]="id= "
+    operation_parameters["setWidgetManagedUser"]="id= "
     operation_parameters["archiveWorkspaceWorkflow"]="workspaceId= workflowId= X-Managed-User-Id: X-Managed-User-External-Id: "
     operation_parameters["createWorkspaceWorkflow"]="workspaceId= Idempotency-Key: X-Managed-User-Id: X-Managed-User-External-Id: "
     operation_parameters["createWorkspaceWorkflowFromPreset"]="workspaceId= Idempotency-Key: X-Managed-User-Id: X-Managed-User-External-Id: "
@@ -403,15 +467,17 @@ _client.sh()
     operation_parameters["getWorkspaceWorkflow"]="workspaceId= workflowId= X-Managed-User-Id: X-Managed-User-External-Id: "
     operation_parameters["getWorkspaceWorkflowStats"]="workspaceId= workflowId= versionId= from= to= X-Managed-User-Id: X-Managed-User-External-Id: "
     operation_parameters["getWorkspaceWorkflowVersion"]="workspaceId= workflowId= versionId= X-Managed-User-Id: X-Managed-User-External-Id: "
-    operation_parameters["listWorkspaceWorkflowCompositionOptions"]="workspaceId= search= ids= limit= offset= X-Managed-User-Id: X-Managed-User-External-Id: "
+    operation_parameters["listWorkspaceWorkflowCompositionOptions"]="workspaceId= search= projectId= ids= limit= offset= X-Managed-User-Id: X-Managed-User-External-Id: "
     operation_parameters["listWorkspaceWorkflowPresets"]="workspaceId= X-Managed-User-Id: X-Managed-User-External-Id: "
     operation_parameters["listWorkspaceWorkflowVersions"]="workspaceId= workflowId= X-Managed-User-Id: X-Managed-User-External-Id: "
-    operation_parameters["listWorkspaceWorkflows"]="workspaceId= search= status= sort= limit= offset= X-Managed-User-Id: X-Managed-User-External-Id: "
+    operation_parameters["listWorkspaceWorkflows"]="workspaceId= search= projectId= managedUserId= managedUserExternalId= status= sort= limit= offset= X-Managed-User-Id: X-Managed-User-External-Id: "
     operation_parameters["pauseWorkspaceWorkflow"]="workspaceId= workflowId= X-Managed-User-Id: X-Managed-User-External-Id: "
     operation_parameters["publishWorkspaceWorkflow"]="workspaceId= workflowId= Idempotency-Key: X-Managed-User-Id: X-Managed-User-External-Id: "
+    operation_parameters["removeWorkspaceWorkflowManagedUser"]="workspaceId= workflowId= "
     operation_parameters["restoreWorkspaceWorkflowVersion"]="workspaceId= workflowId= versionId= X-Managed-User-Id: X-Managed-User-External-Id: "
     operation_parameters["resumeWorkspaceWorkflow"]="workspaceId= workflowId= X-Managed-User-Id: X-Managed-User-External-Id: "
     operation_parameters["saveWorkspaceWorkflow"]="workspaceId= workflowId= X-Managed-User-Id: X-Managed-User-External-Id: "
+    operation_parameters["setWorkspaceWorkflowManagedUser"]="workspaceId= workflowId= "
     operation_parameters["unarchiveWorkspaceWorkflow"]="workspaceId= workflowId= X-Managed-User-Id: X-Managed-User-External-Id: "
 
     # An associative array of possible values for enum parameters

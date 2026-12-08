@@ -103,6 +103,21 @@ All URIs are relative to */v1*
 
 Class | Method | HTTP request | Description
 ------------ | ------------- | ------------- | -------------
+*ABTestingApi* | [**checkWorkspaceABTestAutoStop**](docs/ABTestingApi.md#checkworkspaceabtestautostop) | **GET** /workspaces/{workspaceId}/ab-tests/{testId}/auto-stop-check | Check Auto-Stop Status in Workspace
+*ABTestingApi* | [**createWorkspaceABTest**](docs/ABTestingApi.md#createworkspaceabtest) | **POST** /workspaces/{workspaceId}/ab-tests | Create AB Test in Workspace
+*ABTestingApi* | [**deleteWorkspaceABTest**](docs/ABTestingApi.md#deleteworkspaceabtest) | **DELETE** /workspaces/{workspaceId}/ab-tests/{testId} | Delete AB Test from Workspace
+*ABTestingApi* | [**getAvailableMetrics**](docs/ABTestingApi.md#getavailablemetrics) | **GET** /metrics/available | Get Available Success Metrics
+*ABTestingApi* | [**getCompositionABGoalTargets**](docs/ABTestingApi.md#getcompositionabgoaltargets) | **GET** /workspaces/{workspaceId}/compositions/{id}/ab-goal-targets | List the Elements of a Composition That Can Be an A/B Test Goal
+*ABTestingApi* | [**getWorkspaceABTest**](docs/ABTestingApi.md#getworkspaceabtest) | **GET** /workspaces/{workspaceId}/ab-tests/{testId} | Get AB Test from Workspace
+*ABTestingApi* | [**getWorkspaceABTestDiagnosis**](docs/ABTestingApi.md#getworkspaceabtestdiagnosis) | **GET** /workspaces/{workspaceId}/ab-tests/{testId}/diagnosis | Get AB Test AI Review from Workspace
+*ABTestingApi* | [**getWorkspaceABTestStatistics**](docs/ABTestingApi.md#getworkspaceabteststatistics) | **GET** /workspaces/{workspaceId}/ab-tests/{testId}/statistics | Get AB Test Statistics from Workspace
+*ABTestingApi* | [**listWorkspaceABTests**](docs/ABTestingApi.md#listworkspaceabtests) | **GET** /workspaces/{workspaceId}/ab-tests | List AB Tests in Workspace
+*ABTestingApi* | [**pauseWorkspaceABTest**](docs/ABTestingApi.md#pauseworkspaceabtest) | **POST** /workspaces/{workspaceId}/ab-tests/{testId}/pause | Pause AB Test in Workspace
+*ABTestingApi* | [**setWorkspaceABTestDuration**](docs/ABTestingApi.md#setworkspaceabtestduration) | **PUT** /workspaces/{workspaceId}/ab-tests/{testId}/duration | Set AB Test Duration in Workspace
+*ABTestingApi* | [**startWorkspaceABTest**](docs/ABTestingApi.md#startworkspaceabtest) | **POST** /workspaces/{workspaceId}/ab-tests/{testId}/start | Start AB Test in Workspace
+*ABTestingApi* | [**stopWorkspaceABTest**](docs/ABTestingApi.md#stopworkspaceabtest) | **POST** /workspaces/{workspaceId}/ab-tests/{testId}/stop | Stop AB Test in Workspace
+*ABTestingApi* | [**updateWorkspaceABTest**](docs/ABTestingApi.md#updateworkspaceabtest) | **PUT** /workspaces/{workspaceId}/ab-tests/{testId} | Update AB Test in Workspace
+*ABTestingApi* | [**validateWorkspaceGoalTracking**](docs/ABTestingApi.md#validateworkspacegoaltracking) | **POST** /workspaces/{workspaceId}/ab-tests/validate-goal-tracking | Validate Goal Tracking in Workspace
 *BrandKitApi* | [**deleteBrandKit**](docs/BrandKitApi.md#deletebrandkit) | **DELETE** /brand-kit | Reset the Brand Kit to the default
 *BrandKitApi* | [**deleteBrandKitAsset**](docs/BrandKitApi.md#deletebrandkitasset) | **DELETE** /brand-kit/assets/{assetId} | Remove a font or icon from the Brand Kit
 *BrandKitApi* | [**getBrandKit**](docs/BrandKitApi.md#getbrandkit) | **GET** /brand-kit | The Brand Kit of the current workspace
@@ -149,7 +164,9 @@ Class | Method | HTTP request | Description
 *CompositionsApi* | [**patchCompositionContentItem**](docs/CompositionsApi.md#patchcompositioncontentitem) | **PATCH** /compositions/{id}/content/{list}/items/{itemId} | Update a content list item
 *CompositionsApi* | [**readCompositionEntries**](docs/CompositionsApi.md#readcompositionentries) | **GET** /compositions/{id}/entries/{table} | Read the Entries of a Composition&#39;s Table
 *CompositionsApi* | [**removeAiAnswersKnowledgeDocument**](docs/CompositionsApi.md#removeaianswersknowledgedocument) | **DELETE** /compositions/{id}/adapters/ai-answers/knowledge/documents/{documentId} | Remove a document from a widget&#39;s knowledge base
+*CompositionsApi* | [**removeCompositionManagedUser**](docs/CompositionsApi.md#removecompositionmanageduser) | **DELETE** /compositions/{id}/managed-user | Take a Composition&#39;s Managed User Label Off
 *CompositionsApi* | [**setCompositionDataSource**](docs/CompositionsApi.md#setcompositiondatasource) | **PUT** /compositions/{id}/data-source | Bind a public JSON data source for embed refresh
+*CompositionsApi* | [**setCompositionManagedUser**](docs/CompositionsApi.md#setcompositionmanageduser) | **PUT** /compositions/{id}/managed-user | Move a Composition to Another Managed User
 *CompositionsApi* | [**setDynamicContent**](docs/CompositionsApi.md#setdynamiccontent) | **PUT** /compositions/{id}/content | Set Dynamic Content
 *CompositionsApi* | [**updateComposition**](docs/CompositionsApi.md#updatecomposition) | **PUT** /compositions/{id} | Update Composition
 *CompositionsApi* | [**updateCompositionDatabaseRecord**](docs/CompositionsApi.md#updatecompositiondatabaserecord) | **PUT** /compositions/{id}/database/{table}/{recordId} | Update Record In Composition Database
@@ -180,8 +197,15 @@ Class | Method | HTTP request | Description
 *ManagedUsersApi* | [**updateManagedUser**](docs/ManagedUsersApi.md#updatemanageduser) | **PUT** /managed-users/{id} | Update Managed User
 *OperationsApi* | [**getOperation**](docs/OperationsApi.md#getoperation) | **GET** /operations/{id} | Get operation status
 *OrganizationsApi* | [**addOrganizationDomain**](docs/OrganizationsApi.md#addorganizationdomain) | **POST** /organizations/{orgId}/domains | Add Organization Allowed Domain
+*OrganizationsApi* | [**createOrganizationApiKey**](docs/OrganizationsApi.md#createorganizationapikey) | **POST** /organizations/{orgId}/api-keys | Create Organization API Key
+*OrganizationsApi* | [**createOrganizationTranslation**](docs/OrganizationsApi.md#createorganizationtranslation) | **POST** /organizations/{orgId}/translations | Create Organization Translation
+*OrganizationsApi* | [**deleteOrganizationApiKey**](docs/OrganizationsApi.md#deleteorganizationapikey) | **DELETE** /organizations/{orgId}/api-keys/{keyId} | Delete Organization API Key
 *OrganizationsApi* | [**deleteOrganizationDomain**](docs/OrganizationsApi.md#deleteorganizationdomain) | **DELETE** /organizations/{orgId}/domains/{domainId} | Delete Organization Allowed Domain
+*OrganizationsApi* | [**getOrganizationApiKeyUsageLogs**](docs/OrganizationsApi.md#getorganizationapikeyusagelogs) | **GET** /organizations/{orgId}/api-keys/{keyId}/logs | Get Organization API Key Usage Logs
+*OrganizationsApi* | [**getOrganizationApiKeys**](docs/OrganizationsApi.md#getorganizationapikeys) | **GET** /organizations/{orgId}/api-keys | Get Organization API Keys
 *OrganizationsApi* | [**getOrganizationDomains**](docs/OrganizationsApi.md#getorganizationdomains) | **GET** /organizations/{orgId}/domains | Get Organization Allowed Domains
+*OrganizationsApi* | [**listOrganizationTranslations**](docs/OrganizationsApi.md#listorganizationtranslations) | **GET** /organizations/{orgId}/translations | List Organization Translations
+*OrganizationsApi* | [**updateOrganizationApiKey**](docs/OrganizationsApi.md#updateorganizationapikey) | **PUT** /organizations/{orgId}/api-keys/{keyId} | Update Organization API Key
 *OrganizationsApi* | [**updateOrganizationDomain**](docs/OrganizationsApi.md#updateorganizationdomain) | **PUT** /organizations/{orgId}/domains/{domainId} | Update Organization Allowed Domain
 *PartnersApi* | [**confirmPartnerAdapterConnection**](docs/PartnersApi.md#confirmpartneradapterconnection) | **POST** /partners/{partnerId}/adapter-connections/{adapterId}/{credentialKey}/confirm | Confirm a partner&#39;s adapter address with the code that was emailed to it
 *PartnersApi* | [**createPartnerExtraCreditsInvoice**](docs/PartnersApi.md#createpartnerextracreditsinvoice) | **POST** /partners/{partnerId}/credits/extra-invoice | Buy extra credits for a partner
@@ -225,7 +249,6 @@ Class | Method | HTTP request | Description
 *PartnersApi* | [**verifyPartnerDataDatabase**](docs/PartnersApi.md#verifypartnerdatadatabase) | **POST** /partners/{partnerId}/data-database/verify | Check that a partner&#39;s own database still works
 *PartnersApi* | [**verifyPartnerStorageDestination**](docs/PartnersApi.md#verifypartnerstoragedestination) | **POST** /partners/{partnerId}/storage/verify | Check that a partner&#39;s storage destination still works
 *PublicEmbedApi* | [**callPublicCompositionAdapter**](docs/PublicEmbedApi.md#callpubliccompositionadapter) | **POST** /embed/compositions/{compositionId}/adapters/{adapterId}/{operation} | Call a gateway operation of an adapter a published widget uses
-*PublicEmbedApi* | [**clearPublicCompositionEntries**](docs/PublicEmbedApi.md#clearpubliccompositionentries) | **DELETE** /embed/compositions/{compositionId}/entries/{table} | Reset one table of a composition
 *PublicEmbedApi* | [**createPublicCompositionEntry**](docs/PublicEmbedApi.md#createpubliccompositionentry) | **POST** /embed/compositions/{compositionId}/entries/{table} | Append a visitor entry through the gateway
 *PublicEmbedApi* | [**getPublicCompositionEmbed**](docs/PublicEmbedApi.md#getpubliccompositionembed) | **GET** /embed/compositions/{compositionId} | Resolve a composition UUID to a published widget URL
 *PublicEmbedApi* | [**getPublicCompositionIframe**](docs/PublicEmbedApi.md#getpubliccompositioniframe) | **GET** /embed/compositions/{compositionId}/frame | Embed a published composition with its saved values
@@ -236,24 +259,32 @@ Class | Method | HTTP request | Description
 *PublicEmbedApi* | [**reportPublicWorkflowEvents**](docs/PublicEmbedApi.md#reportpublicworkflowevents) | **POST** /embed/workflows/{workflowId}/events | Report what visitors did in a Workflow, as counts
 *PublicEmbedApi* | [**uploadPublicCompositionAdapterFile**](docs/PublicEmbedApi.md#uploadpubliccompositionadapterfile) | **PUT** /embed/compositions/{compositionId}/adapters/upload/files/{ticket} | Send the file a visitor chose through the upload adapter of a published widget
 *TokensApi* | [**validateToken**](docs/TokensApi.md#validatetoken) | **GET** /tokens/validate | Validate current authentication token
+*TranslationsApi* | [**addLanguagesToTranslation**](docs/TranslationsApi.md#addlanguagestotranslation) | **POST** /translations/{id}/languages | Add new languages to translation experiment
+*TranslationsApi* | [**deleteTranslation**](docs/TranslationsApi.md#deletetranslation) | **DELETE** /translations/{id} | Delete a translation experiment
+*TranslationsApi* | [**getLanguagePresets**](docs/TranslationsApi.md#getlanguagepresets) | **GET** /translations/language-presets | Get language presets for quick selection
+*TranslationsApi* | [**getSupportedLanguages**](docs/TranslationsApi.md#getsupportedlanguages) | **GET** /translations/supported-languages | Get supported languages
+*TranslationsApi* | [**getTranslation**](docs/TranslationsApi.md#gettranslation) | **GET** /translations/{id} | Get a specific translation experiment
+*TranslationsApi* | [**getTranslationAnalytics**](docs/TranslationsApi.md#gettranslationanalytics) | **GET** /translations/{id}/analytics | Get analytics for translation experiment
+*TranslationsApi* | [**removeLanguageFromTranslation**](docs/TranslationsApi.md#removelanguagefromtranslation) | **DELETE** /translations/{id}/languages/{languageCode} | Remove a language from translation experiment
+*TranslationsApi* | [**retranslateExperiment**](docs/TranslationsApi.md#retranslateexperiment) | **POST** /translations/{id}/retranslate | Retranslate language variants
+*TranslationsApi* | [**updateTranslationStatus**](docs/TranslationsApi.md#updatetranslationstatus) | **PUT** /translations/{id}/status | Update translation experiment status
 *UploadsApi* | [**deleteUpload**](docs/UploadsApi.md#deleteupload) | **DELETE** /uploads/{id} | Delete an upload
 *UploadsApi* | [**getUpload**](docs/UploadsApi.md#getupload) | **GET** /uploads/{id} | Get an upload by id
 *UploadsApi* | [**getUploadLimits**](docs/UploadsApi.md#getuploadlimits) | **GET** /uploads/limits | Upload size limits and accepted file types
-*UploadsApi* | [**listUploads**](docs/UploadsApi.md#listuploads) | **GET** /uploads | List the account&#39;s uploads
+*UploadsApi* | [**listUploads**](docs/UploadsApi.md#listuploads) | **GET** /uploads | List the files of your projects
+*UploadsApi* | [**removeUploadManagedUser**](docs/UploadsApi.md#removeuploadmanageduser) | **DELETE** /uploads/{id}/managed-user | Take an upload&#39;s managed user label off
+*UploadsApi* | [**setUploadManagedUser**](docs/UploadsApi.md#setuploadmanageduser) | **PUT** /uploads/{id}/managed-user | Move an upload to another managed user
 *UploadsApi* | [**uploadFile**](docs/UploadsApi.md#uploadfile) | **POST** /uploads | Upload a file
 *UsersApi* | [**confirmUserAdapterConnection**](docs/UsersApi.md#confirmuseradapterconnection) | **POST** /users/{userId}/adapter-connections/{adapterId}/{credentialKey}/confirm | Confirm an adapter address with the code that was emailed to it
-*UsersApi* | [**createUserApiKey**](docs/UsersApi.md#createuserapikey) | **POST** /users/{id}/keys | Create an API key
-*UsersApi* | [**deleteUserApiKey**](docs/UsersApi.md#deleteuserapikey) | **DELETE** /users/{id}/keys/{keyId} | Delete an API key
 *UsersApi* | [**getUserAdapterConnections**](docs/UsersApi.md#getuseradapterconnections) | **GET** /users/{userId}/adapter-connections | See which adapter keys an account has connected
-*UsersApi* | [**getUserApiKeyUsageLogs**](docs/UsersApi.md#getuserapikeyusagelogs) | **GET** /users/{id}/api-keys/{keyId}/logs | Read what an API key was used for
-*UsersApi* | [**getUserApiKeys**](docs/UsersApi.md#getuserapikeys) | **GET** /users/{id}/keys | List the API keys of an account
 *UsersApi* | [**removeUserAdapterConnection**](docs/UsersApi.md#removeuseradapterconnection) | **DELETE** /users/{userId}/adapter-connections/{adapterId}/{credentialKey} | Remove an adapter key from an account
 *UsersApi* | [**setUserAdapterConnection**](docs/UsersApi.md#setuseradapterconnection) | **PUT** /users/{userId}/adapter-connections/{adapterId}/{credentialKey} | Connect an adapter key to an account
-*UsersApi* | [**updateUserApiKey**](docs/UsersApi.md#updateuserapikey) | **PUT** /users/{id}/keys/{keyId} | Rename an API key, or switch it off or on
 *WidgetsApi* | [**createCompositionFromWidget**](docs/WidgetsApi.md#createcompositionfromwidget) | **POST** /widgets/{id}/composition | Create a composition for a widget in one call
 *WidgetsApi* | [**createWidget**](docs/WidgetsApi.md#createwidget) | **POST** /widgets | Create Widget
 *WidgetsApi* | [**getWidgets**](docs/WidgetsApi.md#getwidgets) | **GET** /widgets | List Widgets
 *WidgetsApi* | [**getWidgetsBatch**](docs/WidgetsApi.md#getwidgetsbatch) | **POST** /widgets/batch | Get Widgets Batch
+*WidgetsApi* | [**removeWidgetManagedUser**](docs/WidgetsApi.md#removewidgetmanageduser) | **DELETE** /widgets/{id}/managed-user | Take a Widget&#39;s Managed User Label Off
+*WidgetsApi* | [**setWidgetManagedUser**](docs/WidgetsApi.md#setwidgetmanageduser) | **PUT** /widgets/{id}/managed-user | Move a Widget to Another Managed User
 *WorkflowsApi* | [**archiveWorkspaceWorkflow**](docs/WorkflowsApi.md#archiveworkspaceworkflow) | **POST** /workspaces/{workspaceId}/workflows/{workflowId}/archive | Archive a Workflow
 *WorkflowsApi* | [**createWorkspaceWorkflow**](docs/WorkflowsApi.md#createworkspaceworkflow) | **POST** /workspaces/{workspaceId}/workflows | Create a Workflow
 *WorkflowsApi* | [**createWorkspaceWorkflowFromPreset**](docs/WorkflowsApi.md#createworkspaceworkflowfrompreset) | **POST** /workspaces/{workspaceId}/workflows/from-preset | Start a Workflow from a starting point
@@ -269,14 +300,30 @@ Class | Method | HTTP request | Description
 *WorkflowsApi* | [**listWorkspaceWorkflows**](docs/WorkflowsApi.md#listworkspaceworkflows) | **GET** /workspaces/{workspaceId}/workflows | List the Workflows of a Workspace
 *WorkflowsApi* | [**pauseWorkspaceWorkflow**](docs/WorkflowsApi.md#pauseworkspaceworkflow) | **POST** /workspaces/{workspaceId}/workflows/{workflowId}/pause | Pause a Workflow
 *WorkflowsApi* | [**publishWorkspaceWorkflow**](docs/WorkflowsApi.md#publishworkspaceworkflow) | **POST** /workspaces/{workspaceId}/workflows/{workflowId}/publish | Publish the Draft of a Workflow
+*WorkflowsApi* | [**removeWorkspaceWorkflowManagedUser**](docs/WorkflowsApi.md#removeworkspaceworkflowmanageduser) | **DELETE** /workspaces/{workspaceId}/workflows/{workflowId}/managed-user | Take a Workflow&#39;s Managed User Label Off
 *WorkflowsApi* | [**restoreWorkspaceWorkflowVersion**](docs/WorkflowsApi.md#restoreworkspaceworkflowversion) | **POST** /workspaces/{workspaceId}/workflows/{workflowId}/versions/{versionId}/restore | Restore a Version of a Workflow into the Draft
 *WorkflowsApi* | [**resumeWorkspaceWorkflow**](docs/WorkflowsApi.md#resumeworkspaceworkflow) | **POST** /workspaces/{workspaceId}/workflows/{workflowId}/resume | Resume a Paused Workflow
 *WorkflowsApi* | [**saveWorkspaceWorkflow**](docs/WorkflowsApi.md#saveworkspaceworkflow) | **PUT** /workspaces/{workspaceId}/workflows/{workflowId} | Save the Draft of a Workflow
+*WorkflowsApi* | [**setWorkspaceWorkflowManagedUser**](docs/WorkflowsApi.md#setworkspaceworkflowmanageduser) | **PUT** /workspaces/{workspaceId}/workflows/{workflowId}/managed-user | Move a Workflow to Another Managed User
 *WorkflowsApi* | [**unarchiveWorkspaceWorkflow**](docs/WorkflowsApi.md#unarchiveworkspaceworkflow) | **POST** /workspaces/{workspaceId}/workflows/{workflowId}/unarchive | Unarchive a Workflow
 
 
 ## Documentation For Models
 
+ - [ABTest](docs/ABTest.md)
+ - [ABTestAnswer](docs/ABTestAnswer.md)
+ - [ABTestAnswerResponse](docs/ABTestAnswerResponse.md)
+ - [ABTestDiagnosis](docs/ABTestDiagnosis.md)
+ - [ABTestListAnswer](docs/ABTestListAnswer.md)
+ - [ABTestListAnswerMeta](docs/ABTestListAnswerMeta.md)
+ - [ABTestListAnswerResponse](docs/ABTestListAnswerResponse.md)
+ - [ABTestRevisionRequest](docs/ABTestRevisionRequest.md)
+ - [ABTestStatistics](docs/ABTestStatistics.md)
+ - [ABTestStatisticsOverall](docs/ABTestStatisticsOverall.md)
+ - [ABTestStatisticsOverallSampleRatioMismatch](docs/ABTestStatisticsOverallSampleRatioMismatch.md)
+ - [ABTestStatisticsRecommendation](docs/ABTestStatisticsRecommendation.md)
+ - [ABTestStatisticsVariantsInner](docs/ABTestStatisticsVariantsInner.md)
+ - [ABTestVariant](docs/ABTestVariant.md)
  - [AccountCreditBalance](docs/AccountCreditBalance.md)
  - [AccountCreditBalanceResponse](docs/AccountCreditBalanceResponse.md)
  - [AccountCreditTransaction](docs/AccountCreditTransaction.md)
@@ -288,6 +335,9 @@ Class | Method | HTTP request | Description
  - [AdapterConnectionResponse](docs/AdapterConnectionResponse.md)
  - [AddAiAnswersKnowledgeDocumentRequest](docs/AddAiAnswersKnowledgeDocumentRequest.md)
  - [AddDomainRequest](docs/AddDomainRequest.md)
+ - [AddLanguagesToTranslationAnswer](docs/AddLanguagesToTranslationAnswer.md)
+ - [AddLanguagesToTranslationAnswerResponse](docs/AddLanguagesToTranslationAnswerResponse.md)
+ - [AddLanguagesToTranslationRequest](docs/AddLanguagesToTranslationRequest.md)
  - [AddOrganizationDomainResponse](docs/AddOrganizationDomainResponse.md)
  - [AddOrganizationDomainResponseData](docs/AddOrganizationDomainResponseData.md)
  - [AiAnswersKnowledge](docs/AiAnswersKnowledge.md)
@@ -296,6 +346,7 @@ Class | Method | HTTP request | Description
  - [AiAnswersKnowledgeRemoval](docs/AiAnswersKnowledgeRemoval.md)
  - [AiAnswersKnowledgeTotals](docs/AiAnswersKnowledgeTotals.md)
  - [ApiKeyScope](docs/ApiKeyScope.md)
+ - [ApiKeyUsageLog](docs/ApiKeyUsageLog.md)
  - [BrandColor](docs/BrandColor.md)
  - [BrandFont](docs/BrandFont.md)
  - [BrandKitAssetView](docs/BrandKitAssetView.md)
@@ -308,10 +359,12 @@ Class | Method | HTTP request | Description
  - [BrandSpacing](docs/BrandSpacing.md)
  - [BrandTextStyle](docs/BrandTextStyle.md)
  - [Canvas](docs/Canvas.md)
- - [CanvasActiveOperation](docs/CanvasActiveOperation.md)
  - [CanvasResponse](docs/CanvasResponse.md)
  - [CheckCompositionAccessResponse](docs/CheckCompositionAccessResponse.md)
  - [CheckCompositionAccessResponseData](docs/CheckCompositionAccessResponseData.md)
+ - [CheckWorkspaceABTestAutoStopAnswer](docs/CheckWorkspaceABTestAutoStopAnswer.md)
+ - [CheckWorkspaceABTestAutoStopAnswerData](docs/CheckWorkspaceABTestAutoStopAnswerData.md)
+ - [CheckWorkspaceABTestAutoStopAnswerResponse](docs/CheckWorkspaceABTestAutoStopAnswerResponse.md)
  - [Composition](docs/Composition.md)
  - [CompositionDataSource](docs/CompositionDataSource.md)
  - [CompositionDataSourceResponse](docs/CompositionDataSourceResponse.md)
@@ -330,7 +383,6 @@ Class | Method | HTTP request | Description
  - [CompositionEntryItemsPageSuccess](docs/CompositionEntryItemsPageSuccess.md)
  - [CompositionEntryTable](docs/CompositionEntryTable.md)
  - [CompositionEntryTally](docs/CompositionEntryTally.md)
- - [CompositionLastEditedBy](docs/CompositionLastEditedBy.md)
  - [CompositionResponse](docs/CompositionResponse.md)
  - [CompositionVersion](docs/CompositionVersion.md)
  - [ConfirmAdapterConnectionRequest](docs/ConfirmAdapterConnectionRequest.md)
@@ -339,27 +391,33 @@ Class | Method | HTTP request | Description
  - [ContentItemWriteResultResponse](docs/ContentItemWriteResultResponse.md)
  - [ContentItemWriteResultValidationResult](docs/ContentItemWriteResultValidationResult.md)
  - [CopyPartnerPresetRequest](docs/CopyPartnerPresetRequest.md)
+ - [CreateABTestRequest](docs/CreateABTestRequest.md)
+ - [CreateABTestRequestVariantsInner](docs/CreateABTestRequestVariantsInner.md)
  - [CreateCanvasRequest](docs/CreateCanvasRequest.md)
  - [CreateCompositionContentItemRequest](docs/CreateCompositionContentItemRequest.md)
  - [CreateCompositionFromPresetRequest](docs/CreateCompositionFromPresetRequest.md)
  - [CreateCompositionFromWidgetRequest](docs/CreateCompositionFromWidgetRequest.md)
- - [CreateUserApiKeyRequest](docs/CreateUserApiKeyRequest.md)
+ - [CreateOrganizationApiKeyRequest](docs/CreateOrganizationApiKeyRequest.md)
  - [CreateWidget201Response](docs/CreateWidget201Response.md)
  - [CreateWidget201ResponseData](docs/CreateWidget201ResponseData.md)
+ - [CreateWorkspaceTranslationRequest](docs/CreateWorkspaceTranslationRequest.md)
  - [CreateWorkspaceWorkflowFromPresetRequest](docs/CreateWorkspaceWorkflowFromPresetRequest.md)
  - [CreateWorkspaceWorkflowRequest](docs/CreateWorkspaceWorkflowRequest.md)
- - [CreatedUserApiKey](docs/CreatedUserApiKey.md)
- - [CreatedUserApiKeyResponse](docs/CreatedUserApiKeyResponse.md)
+ - [CreatedOrganizationApiKey](docs/CreatedOrganizationApiKey.md)
+ - [CreatedOrganizationApiKeyResponse](docs/CreatedOrganizationApiKeyResponse.md)
  - [DeleteCompositionContentItemResponse](docs/DeleteCompositionContentItemResponse.md)
  - [DeleteCompositionContentItemResponseData](docs/DeleteCompositionContentItemResponseData.md)
  - [DeleteCompositionDataSourceResponse](docs/DeleteCompositionDataSourceResponse.md)
  - [DeleteCompositionDataSourceResponseData](docs/DeleteCompositionDataSourceResponseData.md)
+ - [DeleteOrganizationApiKeyResponse](docs/DeleteOrganizationApiKeyResponse.md)
  - [DeleteOrganizationDomainResponse](docs/DeleteOrganizationDomainResponse.md)
  - [DeleteOrganizationDomainResponseData](docs/DeleteOrganizationDomainResponseData.md)
+ - [DeleteTranslationResponse](docs/DeleteTranslationResponse.md)
+ - [DeleteTranslationResponseData](docs/DeleteTranslationResponseData.md)
  - [DeleteUpload200Response](docs/DeleteUpload200Response.md)
  - [DeleteUpload200ResponseData](docs/DeleteUpload200ResponseData.md)
- - [DeleteUserApiKeyResponse](docs/DeleteUserApiKeyResponse.md)
- - [DeleteUserApiKeyResponseData](docs/DeleteUserApiKeyResponseData.md)
+ - [DeleteWorkspaceABTestResponse](docs/DeleteWorkspaceABTestResponse.md)
+ - [DeleteWorkspaceABTestResponseData](docs/DeleteWorkspaceABTestResponseData.md)
  - [DeleteWorkspaceWorkflow200Response](docs/DeleteWorkspaceWorkflow200Response.md)
  - [DesignDefaults](docs/DesignDefaults.md)
  - [DesignDefaultsResponse](docs/DesignDefaultsResponse.md)
@@ -378,6 +436,14 @@ Class | Method | HTTP request | Description
  - [GetAllCanvasesResponseData](docs/GetAllCanvasesResponseData.md)
  - [GetAllCompositions200Response](docs/GetAllCompositions200Response.md)
  - [GetAllManagedUsers200Response](docs/GetAllManagedUsers200Response.md)
+ - [GetAvailableMetricsAnswer](docs/GetAvailableMetricsAnswer.md)
+ - [GetAvailableMetricsAnswerDataInner](docs/GetAvailableMetricsAnswerDataInner.md)
+ - [GetAvailableMetricsAnswerResponse](docs/GetAvailableMetricsAnswerResponse.md)
+ - [GetCompositionABGoalTargetsAnswer](docs/GetCompositionABGoalTargetsAnswer.md)
+ - [GetCompositionABGoalTargetsAnswerData](docs/GetCompositionABGoalTargetsAnswerData.md)
+ - [GetCompositionABGoalTargetsAnswerDataGoalsInner](docs/GetCompositionABGoalTargetsAnswerDataGoalsInner.md)
+ - [GetCompositionABGoalTargetsAnswerDataTargetsInner](docs/GetCompositionABGoalTargetsAnswerDataTargetsInner.md)
+ - [GetCompositionABGoalTargetsAnswerResponse](docs/GetCompositionABGoalTargetsAnswerResponse.md)
  - [GetCompositionContentResponse](docs/GetCompositionContentResponse.md)
  - [GetCompositionContentSchemaResponse](docs/GetCompositionContentSchemaResponse.md)
  - [GetCompositionContentSchemaResponseData](docs/GetCompositionContentSchemaResponseData.md)
@@ -396,6 +462,9 @@ Class | Method | HTTP request | Description
  - [GetCompositionsBatchResponse](docs/GetCompositionsBatchResponse.md)
  - [GetCompositionsBatchResponseData](docs/GetCompositionsBatchResponseData.md)
  - [GetInvoicesByPartnerId200Response](docs/GetInvoicesByPartnerId200Response.md)
+ - [GetLanguagePresetsAnswer](docs/GetLanguagePresetsAnswer.md)
+ - [GetLanguagePresetsAnswerData](docs/GetLanguagePresetsAnswerData.md)
+ - [GetLanguagePresetsAnswerResponse](docs/GetLanguagePresetsAnswerResponse.md)
  - [GetManagedUserEntitlementsResponse](docs/GetManagedUserEntitlementsResponse.md)
  - [GetManagedUserEntitlementsResponseData](docs/GetManagedUserEntitlementsResponseData.md)
  - [GetManagedUserStorageUsage200Response](docs/GetManagedUserStorageUsage200Response.md)
@@ -406,6 +475,9 @@ Class | Method | HTTP request | Description
  - [GetOperationResponse](docs/GetOperationResponse.md)
  - [GetOperationResponseData](docs/GetOperationResponseData.md)
  - [GetOperationResponseDataMetadata](docs/GetOperationResponseDataMetadata.md)
+ - [GetOrganizationApiKeyUsageLogsResponse](docs/GetOrganizationApiKeyUsageLogsResponse.md)
+ - [GetOrganizationApiKeyUsageLogsResponseData](docs/GetOrganizationApiKeyUsageLogsResponseData.md)
+ - [GetOrganizationApiKeys200Response](docs/GetOrganizationApiKeys200Response.md)
  - [GetOrganizationDomains200Response](docs/GetOrganizationDomains200Response.md)
  - [GetPartnerBillingOverview200Response](docs/GetPartnerBillingOverview200Response.md)
  - [GetPartnerEntitlementsResponse](docs/GetPartnerEntitlementsResponse.md)
@@ -417,14 +489,22 @@ Class | Method | HTTP request | Description
  - [GetPublicCompositionEmbed200ResponseDirect](docs/GetPublicCompositionEmbed200ResponseDirect.md)
  - [GetPublicCompositionEmbed200ResponseEntries](docs/GetPublicCompositionEmbed200ResponseEntries.md)
  - [GetPublicCompositionEmbed200ResponseMedia](docs/GetPublicCompositionEmbed200ResponseMedia.md)
- - [GetUserApiKeyUsageLogsResponse](docs/GetUserApiKeyUsageLogsResponse.md)
- - [GetUserApiKeyUsageLogsResponseData](docs/GetUserApiKeyUsageLogsResponseData.md)
- - [GetUserApiKeys200Response](docs/GetUserApiKeys200Response.md)
+ - [GetSupportedLanguagesAnswer](docs/GetSupportedLanguagesAnswer.md)
+ - [GetSupportedLanguagesAnswerData](docs/GetSupportedLanguagesAnswerData.md)
+ - [GetSupportedLanguagesAnswerDataLanguagesValue](docs/GetSupportedLanguagesAnswerDataLanguagesValue.md)
+ - [GetSupportedLanguagesAnswerResponse](docs/GetSupportedLanguagesAnswerResponse.md)
+ - [GetTranslationAnalyticsAnswer](docs/GetTranslationAnalyticsAnswer.md)
+ - [GetTranslationAnalyticsAnswerData](docs/GetTranslationAnalyticsAnswerData.md)
+ - [GetTranslationAnalyticsAnswerDataLanguageBreakdownInner](docs/GetTranslationAnalyticsAnswerDataLanguageBreakdownInner.md)
+ - [GetTranslationAnalyticsAnswerDataTopPerformingLanguagesInner](docs/GetTranslationAnalyticsAnswerDataTopPerformingLanguagesInner.md)
+ - [GetTranslationAnalyticsAnswerResponse](docs/GetTranslationAnalyticsAnswerResponse.md)
  - [GetWidgets200Response](docs/GetWidgets200Response.md)
  - [GetWidgetsBatchRequest](docs/GetWidgetsBatchRequest.md)
  - [GetWidgetsBatchResponse](docs/GetWidgetsBatchResponse.md)
  - [GetWidgetsBatchResponseData](docs/GetWidgetsBatchResponseData.md)
  - [GetWidgetsBatchResponseDataErrorsInner](docs/GetWidgetsBatchResponseDataErrorsInner.md)
+ - [GetWorkspaceABTestDiagnosis200Response](docs/GetWorkspaceABTestDiagnosis200Response.md)
+ - [GetWorkspaceABTestStatistics200Response](docs/GetWorkspaceABTestStatistics200Response.md)
  - [GetWorkspaceWorkflowStats200Response](docs/GetWorkspaceWorkflowStats200Response.md)
  - [GetWorkspaceWorkflowVersion200Response](docs/GetWorkspaceWorkflowVersion200Response.md)
  - [ListPartnerPresets200Response](docs/ListPartnerPresets200Response.md)
@@ -435,12 +515,16 @@ Class | Method | HTTP request | Description
  - [ListWorkspaceWorkflowVersions200Response](docs/ListWorkspaceWorkflowVersions200Response.md)
  - [ListWorkspaceWorkflows200Response](docs/ListWorkspaceWorkflows200Response.md)
  - [ManagedUser](docs/ManagedUser.md)
+ - [ManagedUserContentCounts](docs/ManagedUserContentCounts.md)
  - [ManagedUserEntriesMeta](docs/ManagedUserEntriesMeta.md)
  - [ManagedUserEntriesPageSuccess](docs/ManagedUserEntriesPageSuccess.md)
  - [ManagedUserEntryItem](docs/ManagedUserEntryItem.md)
+ - [ManagedUserLabel](docs/ManagedUserLabel.md)
+ - [ManagedUserLabelResponse](docs/ManagedUserLabelResponse.md)
  - [ManagedUserLimits](docs/ManagedUserLimits.md)
  - [ManagedUserLimitsResponse](docs/ManagedUserLimitsResponse.md)
  - [ManagedUserOperationUsage](docs/ManagedUserOperationUsage.md)
+ - [ManagedUserReference](docs/ManagedUserReference.md)
  - [ManagedUserRemoval](docs/ManagedUserRemoval.md)
  - [ManagedUserRemovalResponse](docs/ManagedUserRemovalResponse.md)
  - [ManagedUserResponse](docs/ManagedUserResponse.md)
@@ -450,6 +534,7 @@ Class | Method | HTTP request | Description
  - [MyPartner](docs/MyPartner.md)
  - [MyPartners](docs/MyPartners.md)
  - [MyPartnersResponse](docs/MyPartnersResponse.md)
+ - [MyPartnership](docs/MyPartnership.md)
  - [NewComposition](docs/NewComposition.md)
  - [NewEditorSession](docs/NewEditorSession.md)
  - [NewManagedUser](docs/NewManagedUser.md)
@@ -458,6 +543,8 @@ Class | Method | HTTP request | Description
  - [OfferedWorkflowPreset](docs/OfferedWorkflowPreset.md)
  - [OfferedWorkflowPresetList](docs/OfferedWorkflowPresetList.md)
  - [OfferedWorkflowPresetWidget](docs/OfferedWorkflowPresetWidget.md)
+ - [OrganizationApiKey](docs/OrganizationApiKey.md)
+ - [OrganizationApiKeyResponse](docs/OrganizationApiKeyResponse.md)
  - [OrganizationDomain](docs/OrganizationDomain.md)
  - [PartnerAnalyticsByManagedUser](docs/PartnerAnalyticsByManagedUser.md)
  - [PartnerAnalyticsByManagedUserResponse](docs/PartnerAnalyticsByManagedUserResponse.md)
@@ -554,10 +641,14 @@ Class | Method | HTTP request | Description
  - [PurposeStorageBucket](docs/PurposeStorageBucket.md)
  - [PutBrandKitRequest](docs/PutBrandKitRequest.md)
  - [RemoveAiAnswersKnowledgeDocument200Response](docs/RemoveAiAnswersKnowledgeDocument200Response.md)
+ - [RemoveLanguageFromTranslationAnswer](docs/RemoveLanguageFromTranslationAnswer.md)
+ - [RemoveLanguageFromTranslationAnswerResponse](docs/RemoveLanguageFromTranslationAnswerResponse.md)
  - [RemovePartnerWorkflowPreset200Response](docs/RemovePartnerWorkflowPreset200Response.md)
  - [ReportPublicWorkflowEvents200Response](docs/ReportPublicWorkflowEvents200Response.md)
  - [RequestExtraCredits](docs/RequestExtraCredits.md)
  - [ResponseMeta](docs/ResponseMeta.md)
+ - [RetranslateExperimentRequest](docs/RetranslateExperimentRequest.md)
+ - [RetranslateExperimentResponse](docs/RetranslateExperimentResponse.md)
  - [RevokeManagedUserEditorSessionsResponse](docs/RevokeManagedUserEditorSessionsResponse.md)
  - [RevokeManagedUserEditorSessionsResponseData](docs/RevokeManagedUserEditorSessionsResponseData.md)
  - [SaveWorkspaceWorkflowRequest](docs/SaveWorkspaceWorkflowRequest.md)
@@ -573,41 +664,53 @@ Class | Method | HTTP request | Description
  - [SetPartnerPresetRequest](docs/SetPartnerPresetRequest.md)
  - [SetPartnerStorageDestinationRequest](docs/SetPartnerStorageDestinationRequest.md)
  - [SetPartnerWorkflowPreset200Response](docs/SetPartnerWorkflowPreset200Response.md)
+ - [SetWorkspaceABTestDurationAnswer](docs/SetWorkspaceABTestDurationAnswer.md)
+ - [SetWorkspaceABTestDurationAnswerResponse](docs/SetWorkspaceABTestDurationAnswerResponse.md)
+ - [SetWorkspaceABTestDurationRequest](docs/SetWorkspaceABTestDurationRequest.md)
+ - [StopWorkspaceABTestAnswer](docs/StopWorkspaceABTestAnswer.md)
+ - [StopWorkspaceABTestAnswerResponse](docs/StopWorkspaceABTestAnswerResponse.md)
+ - [StopWorkspaceABTestRequest](docs/StopWorkspaceABTestRequest.md)
  - [SuccessResponse](docs/SuccessResponse.md)
+ - [Translation](docs/Translation.md)
+ - [TranslationAnswer](docs/TranslationAnswer.md)
+ - [TranslationAnswerResponse](docs/TranslationAnswerResponse.md)
+ - [TranslationListResponse](docs/TranslationListResponse.md)
+ - [TranslationListResponseData](docs/TranslationListResponseData.md)
+ - [TranslationRevisionRequest](docs/TranslationRevisionRequest.md)
+ - [TranslationVariant](docs/TranslationVariant.md)
+ - [TranslationWithMessageResponse](docs/TranslationWithMessageResponse.md)
+ - [TranslationWithMessageResponseData](docs/TranslationWithMessageResponseData.md)
+ - [UpdateABTestRequest](docs/UpdateABTestRequest.md)
+ - [UpdateABTestRequestVariantsInner](docs/UpdateABTestRequestVariantsInner.md)
  - [UpdateCanvasRequest](docs/UpdateCanvasRequest.md)
  - [UpdateComposition](docs/UpdateComposition.md)
  - [UpdateCompositionStatusRequest](docs/UpdateCompositionStatusRequest.md)
  - [UpdateDomainRequest](docs/UpdateDomainRequest.md)
  - [UpdateManagedUser](docs/UpdateManagedUser.md)
+ - [UpdateOrganizationApiKeyRequest](docs/UpdateOrganizationApiKeyRequest.md)
  - [UpdateOrganizationDomainResponse](docs/UpdateOrganizationDomainResponse.md)
  - [UpdatePartnerEntryContextSigningRequest](docs/UpdatePartnerEntryContextSigningRequest.md)
  - [UpdatePartnerNotificationSettingsRequest](docs/UpdatePartnerNotificationSettingsRequest.md)
- - [UpdateUserApiKeyRequest](docs/UpdateUserApiKeyRequest.md)
+ - [UpdateTranslationStatusAnswer](docs/UpdateTranslationStatusAnswer.md)
+ - [UpdateTranslationStatusAnswerResponse](docs/UpdateTranslationStatusAnswerResponse.md)
+ - [UpdateTranslationStatusRequest](docs/UpdateTranslationStatusRequest.md)
  - [Upload](docs/Upload.md)
  - [UploadLimits](docs/UploadLimits.md)
  - [UploadLimitsResponse](docs/UploadLimitsResponse.md)
  - [UploadResponse](docs/UploadResponse.md)
- - [UserApiKey](docs/UserApiKey.md)
- - [UserApiKeyResponse](docs/UserApiKeyResponse.md)
- - [UserApiKeyUsageLog](docs/UserApiKeyUsageLog.md)
  - [ValidateCompositionContentResponse](docs/ValidateCompositionContentResponse.md)
  - [ValidateCompositionContentResponseData](docs/ValidateCompositionContentResponseData.md)
  - [ValidateToken200Response](docs/ValidateToken200Response.md)
  - [ValidateToken200ResponseData](docs/ValidateToken200ResponseData.md)
+ - [ValidateToken200ResponseDataProjectsInner](docs/ValidateToken200ResponseDataProjectsInner.md)
  - [ValidateToken200ResponseDataWorkspace](docs/ValidateToken200ResponseDataWorkspace.md)
+ - [ValidateWorkspaceGoalTrackingAnswer](docs/ValidateWorkspaceGoalTrackingAnswer.md)
+ - [ValidateWorkspaceGoalTrackingAnswerData](docs/ValidateWorkspaceGoalTrackingAnswerData.md)
+ - [ValidateWorkspaceGoalTrackingAnswerDataIssuesInner](docs/ValidateWorkspaceGoalTrackingAnswerDataIssuesInner.md)
+ - [ValidateWorkspaceGoalTrackingAnswerResponse](docs/ValidateWorkspaceGoalTrackingAnswerResponse.md)
+ - [ValidateWorkspaceGoalTrackingRequest](docs/ValidateWorkspaceGoalTrackingRequest.md)
+ - [ValidateWorkspaceGoalTrackingRequestVariantsInner](docs/ValidateWorkspaceGoalTrackingRequestVariantsInner.md)
  - [Widget](docs/Widget.md)
- - [WidgetClarification](docs/WidgetClarification.md)
- - [WidgetClarificationOption](docs/WidgetClarificationOption.md)
- - [WidgetClarificationQuestion](docs/WidgetClarificationQuestion.md)
- - [WidgetCodeChange](docs/WidgetCodeChange.md)
- - [WidgetCodeChanges](docs/WidgetCodeChanges.md)
- - [WidgetNextStep](docs/WidgetNextStep.md)
- - [WidgetPlan](docs/WidgetPlan.md)
- - [WidgetPlanDecisions](docs/WidgetPlanDecisions.md)
- - [WidgetPlanDecisionsAdaptersInner](docs/WidgetPlanDecisionsAdaptersInner.md)
- - [WidgetPlanDecisionsLibrariesInner](docs/WidgetPlanDecisionsLibrariesInner.md)
- - [WidgetPlanDecisionsResponsive](docs/WidgetPlanDecisionsResponsive.md)
- - [WidgetPlanTask](docs/WidgetPlanTask.md)
  - [Workflow](docs/Workflow.md)
  - [WorkflowCompositionAction](docs/WorkflowCompositionAction.md)
  - [WorkflowCompositionField](docs/WorkflowCompositionField.md)

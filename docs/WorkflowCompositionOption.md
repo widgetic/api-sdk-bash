@@ -5,6 +5,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **id** | **string** |  | [default to null]
 **name** | **string** |  | [default to null]
+**projectId** | **string** |  | [default to null]
 **thumbnailUrl** | **string** |  | [optional] [default to null]
 **published** | **boolean** |  | [default to null]
 **allowedWebsites** | **array[string]** |  | [default to null]

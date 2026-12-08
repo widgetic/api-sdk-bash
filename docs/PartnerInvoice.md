@@ -7,6 +7,7 @@ Name | Type | Description | Notes
 **partnerId** | **string** |  | [optional] [default to null]
 **number** | **string** |  | [optional] [default to null]
 **description** | **string** |  | [optional] [default to null]
+**purpose** | **string** |  | [optional] [default to null]
 **amount** | **integer** |  | [optional] [default to null]
 **subtotal** | **integer** |  | [optional] [default to null]
 **taxAmount** | **integer** |  | [optional] [default to null]

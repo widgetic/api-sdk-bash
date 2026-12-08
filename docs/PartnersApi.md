@@ -105,9 +105,8 @@ Buy extra credits for a partner
 
 Asks Widgetic for an invoice for extra credits, on top of the credits of the contract. Name the dollars; the
 invoice is for the most whole credits they buy at the **list price** of a credit (the price a contract may
-lower belongs to the contract), so it is never for more than you asked: 12.34 buys 123 credits and the invoice
-says 12.30. The smallest purchase is 10 dollars and one request buys at most 100000 (ask Widgetic for an
-invoice for more).
+lower belongs to the contract), so it is never for more than you asked, and can be a few cents under it. The
+smallest purchase is 10 dollars and one request buys at most 100000 (ask Widgetic for an invoice for more).
 
 Pay the invoice with the link in the answer. When it is paid the credits are added **once, for good**, to the
 account of the person who administers the partner, which is the account everything the partner builds is
@@ -118,6 +117,10 @@ extra credits never stops the partner: only an unpaid invoice of the contract do
 Available only to partners that have an active paid contract in force with Widgetic ('NO_PAID_CONTRACT' when
 none is in force) and no overdue contract invoice ('CONTRACT_INVOICE_OVERDUE' while a contract invoice is past
 its due day). A partner that has run out of credits during its period can buy more at the list price.
+
+Not available once an end date is set for the partnership ('PARTNERSHIP_ENDING', from the day the date is set,
+whether it is still ahead or past): credits bought for a partnership that is ending would be forfeited with it.
+A partner that needs more credits before its end date asks Widgetic.
 
 An 'Idempotency-Key' is required, and it is what makes a retry safe: the same key with the same body returns
 the invoice already issued, the same key with a different body is refused with 422, and a duplicate that
@@ -164,15 +167,18 @@ Find the partner you administer
 
 Returns the partner (nearly always one) that the signed-in account administers, with the id every other
 partner route asks for and the standing it is in: 'active', 'inactive' (not activated yet), 'suspended'
-(paused, with the reason Widgetic gave) or 'payment_arrears' (a contract invoice is past its due date and
-unpaid, since 'overdueSince'; the partner is stopped until it is paid). A partner API key ('wgt_prt_') is that
-account's key, and so is a workspace key ('wdg_org_') of the partner's home workspace, so either reads its own
+(paused, with the reason Widgetic gave), 'payment_arrears' (a contract invoice is past its due date and
+unpaid, since 'overdueSince'; the partner is stopped until it is paid), 'winding_down' (the partnership has
+ended and nothing can be changed any more) or 'closed' (the wind-down is over). Each partner says where its
+partnership is on the way to its end in 'partnership'. A partner API key ('wgt_prt_') is a
+key of the partner's home workspace and acts as the account that administers the partner, so it reads its own
 partner here.
 
 An account that administers no partner is not refused: it gets 'standing: not_a_partner' and an empty
 list, so a dashboard can tell \"this is not a partner account\" from \"something failed\".
 
-The call stays open while the partner is paused, not yet active or in payment arrears: that is when its
+The call stays open while the partner is paused, not yet active, in payment arrears, winding down or closed
+(to the owner signed in on widgetic.com; a key is refused once the partnership is closed): that is when its
 dashboard has to say why.
 
 ### Example
@@ -214,8 +220,8 @@ An empty list means no adapter takes a key from a partner at the moment. The lis
 whether one is connected and when it was last set.
 
 Connect a key with 'setPartnerAdapterConnection'; take it away with 'removePartnerAdapterConnection'. A managed
-customer never holds a key: the widgets of a managed customer use the partner's, and never the personal key
-of the person who administers the partner.
+customer never holds a key: the widgets of a managed customer use the partner's, and never the keys the person
+who administers the partner has connected to their own account.
 
 The caller must be the person who administers the partner (an API key of that account works, with the
 'partner:read' scope), or a Widgetic administrator.
@@ -919,6 +925,10 @@ reminders to pay them, a warning when your credits run low, and the changes to t
 (activated, paused, resumed). It is the same list your dashboard shows, and each entry is what your webhook
 receives as 'data' when you have one ('updatePartnerNotificationSettings').
 
+'title' and 'body' are English for a program. Your dashboard shows them in the language of the person reading
+it, written again from the notification's own 'data'; 'type', 'tone', 'data' and 'createdAt' never change with
+the language. Never match on the text: read 'type' and 'data'.
+
 A page holds 'limit' notifications (20 by default, at most 100). When there are older ones 'nextBefore' is
 set: ask again with it as 'before' to get the next page.
 
@@ -966,7 +976,7 @@ users as starting points. The list is the same for every managed user.
 Use a preset in one of two ways:
 - **Make a composition of it** (the content and design editor): call 'createComposition' with the preset's
   'widgetId' and the managed user. The widget itself stays yours; a composition is the user's own content.
-- **Give the user a copy to build on** (the widget creator): call 'copyPresetForManagedUser'. The user gets
+- **Give the user a copy to build on** (the Widget Creator): call 'copyPresetForManagedUser'. The user gets
   a widget and a canvas of their own.
 
 Presets are not the same as the widgets Widgetic puts on every new Widgetic account. Those are chosen by
@@ -1190,6 +1200,9 @@ already in the partner's bucket are not touched and are not moved: they stay whe
 addresses they were given.
 
 Removing a destination the partner does not have is not an error: the answer is 'removed: false'.
+
+The partner's owner is emailed when a destination is removed, and the email says whether a person signed in
+or an API key did it.
 
 The caller must be the person who administers the partner, or a Widgetic administrator.
 
@@ -1775,6 +1788,9 @@ as long as that bucket stays publicly readable.
 Once a destination is set, an upload is never stored with Widgetic instead: when the destination cannot be
 used the upload is refused with 503 'STORAGE_DESTINATION_UNAVAILABLE', and when the bucket rejects the
 file with 502 'STORAGE_DESTINATION_WRITE_FAILED'.
+
+The partner's owner is emailed when a destination is saved, and the email says whether a person signed in
+or an API key did it.
 
 The caller must be the person who administers the partner (an API key of that account works); anyone else
 is refused with 403 whether or not the partner exists. Widgetic administrators can set any partner's.

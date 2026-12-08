@@ -11,6 +11,7 @@ Name | Type | Description | Notes
 **platformDomain** | **string** |  | [default to null]
 **suspendedAt** | **string** |  | [default to null]
 **suspensionReason** | **string** |  | [default to null]
+**partnership** | [**MyPartnership**](MyPartnership.md) |  | [default to null]
 **createdAt** | **string** |  | [optional] [default to null]
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

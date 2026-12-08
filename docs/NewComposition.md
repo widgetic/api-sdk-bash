@@ -5,7 +5,6 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **name** | **string** |  | [default to null]
 **widgetId** | **string** |  | [default to null]
-**creatorId** | **string** |  | [optional] [default to null]
 **content** | **map** |  | [optional] [default to null]
 **status** | **string** |  | [optional] [default to draft]
 **embedSettings** | **map** |  | [optional] [default to null]

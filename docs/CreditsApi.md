@@ -57,10 +57,10 @@ Name | Type | Description  | Notes
 
 List an account's credit ledger
 
-Lists the entries of an account's credit ledger in the workspace the request acts in, newest first: the
-entries a team's allowance and spending wrote when it is a team's workspace, the rest when it is the
-person's own. A credential that belongs to a team acts in that team, a person signed in on widgetic.com
-acts in the workspace they last switched to, and any other credential acts in the person's own workspace.
+Lists the entries of an account's credit ledger in the workspace the request acts in, newest first. A
+credential that belongs to a team acts in that team, a person signed in on widgetic.com acts in the
+workspace they last switched to, and any other credential acts in the person's default workspace (the
+oldest workspace they own, and for the person who administers a partner, the partner's own workspace).
 This is also how an account's usage is read: every operation that spends credits is a 'debit' entry, so
 summing the 'debit' entries over a period gives the credits consumed in it in that workspace, and the
 other types give what was added to it.

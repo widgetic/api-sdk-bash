@@ -30,7 +30,7 @@ Method | HTTP request | Description
 Give a managed user a copy of one of your presets
 
 Copies the preset 'key' (see 'setPartnerPreset') onto a new canvas for one of your managed users, so their
-widget creator opens on a widget of their own that starts from yours. The copy is a draft widget in your
+Widget Creator opens on a widget of their own that starts from yours. The copy is a draft widget in your
 account, filed under the managed user: 'getAllWidgets' with 'managedUserId' lists it, and no other managed
 user's editor can reach it.
 
@@ -174,7 +174,7 @@ Name | Type | Description  | Notes
 Create an editor session for a managed user
 
 Makes a short-lived credential that lets the browser of ONE of your managed users use Widgetic's editor
-pieces, such as the File Browser and the composition editor, without your API key ever reaching that
+pieces, such as the File Browser and the Composition Editor, without your API key ever reaching that
 browser. Call this from your server when the page that hosts the editor opens, and hand the 'token' in
 the answer to that page.
 
@@ -198,10 +198,13 @@ managed user:
   adds one as text or as a file (a text file or a picture; a PDF once PDFs are read), and removes one
   ('getAiAnswersKnowledge', 'addAiAnswersKnowledgeDocument', 'addAiAnswersKnowledgeFile',
   'removeAiAnswersKnowledgeDocument'); adding costs no credits, and is limited for each of your users
-  separately. It can reach
+  separately. The embed options have a chat beside them too (the Embed editor): the page sends the
+  messages itself (they are not an operation you call), and the assistant reads and sets only the embed
+  options of the composition that is open. Its messages use none of your credits (30 a minute for each
+  of your users). It can reach
   only compositions you created for this managed user (tag them with 'managedUserId' when you create
   them); any other composition, including another of your users', answers 404.
-- 'creator': use Widgetic's widget creator for this user, including its AI. Draw on canvases and save
+- 'creator': use Widgetic's Widget Creator for this user, including its AI. Draw on canvases and save
   them ('getAllCanvases', 'getCanvas', 'createCanvas', 'updateCanvas', 'previewDeleteCanvas',
   'deleteCanvas'); make, change, copy and delete the widgets on them ('createWidget', 'getWidgets',
   'getWidgetsBatch', 'updateWidget', 'uploadWidgetThumbnail', 'duplicateWidget', 'deleteWidget');
@@ -245,15 +248,21 @@ managed user:
   'discardWorkspaceWorkflowChanges'); read and restore its versions ('listWorkspaceWorkflowVersions',
   'getWorkspaceWorkflowVersion', 'restoreWorkspaceWorkflowVersion'); pause, resume, archive and unarchive it
   ('pauseWorkspaceWorkflow', 'resumeWorkspaceWorkflow', 'archiveWorkspaceWorkflow',
-  'unarchiveWorkspaceWorkflow'); and read its counts ('getWorkspaceWorkflowStats'). The workspace in each
+  'unarchiveWorkspaceWorkflow'); and read its counts ('getWorkspaceWorkflowStats'). The editor's assistant
+  chat, beside the canvas, is part of this surface too: the page sends the messages itself (they are not an
+  operation you call), and it works for this managed user alone. It reads, tries and changes the draft of the
+  workflow that is open, from the compositions you made for this managed user, and it does not build widgets,
+  copy templates, make plans, read Open MCPs or suggest what to type next. Its messages use none of your
+  credits (30 a minute for each of your users), and a message that names a workflow, a composition or a file
+  that is not this managed user's answers 404. The workspace in each
   path is your partner workspace, the 'workspaceId' the session answers with: a session has no other, and a
   path that names any other workspace (a team you belong to included) answers 404. What the
   session makes is filed for this managed user ('managedUserId'), the lists hold only this user's workflows,
   and it can reach only workflows made for this managed user; any other workflow, including one of yours
   or of another of your users, answers 404. A workflow can chain only the compositions you made for this
   managed user (tag them with 'managedUserId'): one that belongs to anybody else is not available, and
-  publishing a workflow that uses it is refused. A customer can have at most 50 workflows, and what a
-  customer's session reads never says who published a version. A session cannot set who a workflow belongs
+  publishing a workflow that uses it is refused. What a customer's session reads never says who published a
+  version. A session cannot set who a workflow belongs
   to or which workspace it is in: a body with another field is refused with 403 and
   'EDITOR_SESSION_FIELD_NOT_ALLOWED'.
 
@@ -347,12 +356,18 @@ Name | Type | Description  | Notes
 
 Get Managed Users
 
-Retrieve the managed users you manage, with pagination support. (Admins see every partner's managed users.)
+Retrieve the managed users you manage (your end users), with pagination support. (Admins see every partner's managed users.)
+Search them by your own id, name or email ('search'), order them by their last activity ('sort=lastActivityAt:desc'), ask
+for what each has made ('include=counts'), and page through thousands of them by cursor: the 'nextCursor' of one page is
+the 'cursor' of the next, and unlike a page number it does not shift when the order changes between two requests.
+
+To find the managed user you registered with your own identifier, send it as 'externalId': the list then holds
+that one user, or is empty when you have none with this id.
 
 ### Example
 
 ```bash
-client.sh getAllManagedUsers  page=value  size=value  sort=value
+client.sh getAllManagedUsers  page=value  size=value  sort=value  search=value  cursor=value  include=value  externalId=value
 ```
 
 ### Parameters
@@ -362,7 +377,11 @@ Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **page** | **integer** | Page number for pagination | [optional] [default to 1]
  **size** | **integer** | Number of items per page | [optional] [default to 10]
- **sort** | **string** | Sort field and direction, '<field>:<asc|desc>'. The field is 'createdAt', 'updatedAt' or 'externalId' (the snake_case spellings 'created_at', 'updated_at' and 'external_id' work too); 'asc' or 'desc' alone sorts by 'createdAt'. Any other field is a 400. | [optional] [default to createdAt:desc]
+ **sort** | **string** | Sort field and direction, '<field>:<asc|desc>'. The field is 'createdAt', 'updatedAt', 'externalId' or 'lastActivityAt' (the snake_case spellings 'created_at', 'updated_at', 'external_id' and 'last_activity_at' work too); 'asc' or 'desc' alone sorts by 'createdAt'. Any other field is a 400. | [optional] [default to createdAt:desc]
+ **search** | **string** | Text the managed user's 'externalId', name or email contains, in upper or lower case. Cut to 100 characters. Empty: no search. | [optional] [default to null]
+ **cursor** | **string** | Where the page before ended: the 'nextCursor' that page answered. A request with a cursor returns the page that follows it and ignores 'page'. The cursor is made for one 'sort' and one 'search'; use it with the same ones (a cursor made for another sort is a 400). | [optional] [default to null]
+ **include** | **string** | 'counts' adds what each managed user has made ('counts': widgets, compositions, workflows) to every row of the page. | [optional] [default to null]
+ **externalId** | **string** | Only the managed user registered with this 'externalId', your own identifier for the user. The match is exact: the same letters in the same case. The list holds that user, or is empty ('meta.total' is 0) when none of yours has this id. Send it once, and not empty: a repeated or an empty value is a 400, never a list of everyone. | [optional] [default to null]
 
 ### Return type
 
@@ -566,12 +585,13 @@ Name | Type | Description  | Notes
 
 Get Managed Users By Manager
 
-Retrieve managed users for a specific manager with pagination support.
+Retrieve managed users for a specific manager with pagination support. Send 'externalId' to find the one registered
+with your own identifier for the user.
 
 ### Example
 
 ```bash
-client.sh getManagedUsersByManagerId managerId=value  page=value  size=value  sort=value
+client.sh getManagedUsersByManagerId managerId=value  page=value  size=value  sort=value  externalId=value
 ```
 
 ### Parameters
@@ -583,6 +603,7 @@ Name | Type | Description  | Notes
  **page** | **integer** | Page number for pagination | [optional] [default to 1]
  **size** | **integer** | Number of items per page | [optional] [default to 10]
  **sort** | **string** | Sort field and direction, '<field>:<asc|desc>'. The field is 'createdAt', 'updatedAt' or 'externalId' (the snake_case spellings 'created_at', 'updated_at' and 'external_id' work too); 'asc' or 'desc' alone sorts by 'createdAt'. Any other field is a 400. | [optional] [default to createdAt:desc]
+ **externalId** | **string** | Only the managed user registered with this 'externalId', your own identifier for the user. The match is exact: the same letters in the same case. The list holds that user, or is empty ('total' is 0) when none of yours has this id. Send it once, and not empty: a repeated or an empty value is a 400, never a list of everyone. | [optional] [default to null]
 
 ### Return type
 

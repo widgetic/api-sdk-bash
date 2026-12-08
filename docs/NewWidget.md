@@ -11,7 +11,6 @@ Name | Type | Description | Notes
 **canvasId** | **string** |  | [optional] [default to null]
 **projectId** | **string** |  | [optional] [default to null]
 **organizationId** | **string** |  | [optional] [default to null]
-**workspaceType** | **string** |  | [optional] [default to null]
 **managedUserId** | **string** |  | [optional] [default to null]
 **managedUserExternalId** | **string** |  | [optional] [default to null]
 
