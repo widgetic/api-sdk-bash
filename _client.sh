@@ -391,7 +391,8 @@ case $state in
             "getOrganizationDomains[Get Organization Allowed Domains]" \
             "listOrganizationTranslations[List Organization Translations]" \
             "updateOrganizationApiKey[Update Organization API Key]" \
-            "updateOrganizationDomain[Update Organization Allowed Domain]"             "confirmPartnerAdapterConnection[Confirm a partner's adapter address with the code that was emailed to it]" \
+            "updateOrganizationDomain[Update Organization Allowed Domain]"             "addPartnerDemoContent[Add a file to the demo content of a partner]" \
+            "confirmPartnerAdapterConnection[Confirm a partner's adapter address with the code that was emailed to it]" \
             "createPartnerExtraCreditsInvoice[Buy extra credits for a partner]" \
             "getMyPartners[Find the partner you administer]" \
             "getPartnerAdapterConnections[See which adapter keys a partner has connected]" \
@@ -409,12 +410,14 @@ case $state in
             "getPartnerNotificationSettings[Where your notifications go]" \
             "getPartnerStorageDestination[Get where a partner's uploaded files are stored]" \
             "getPartnerStorageUsage[What a partner's customers store]" \
+            "listPartnerDemoContent[List the demo content a partner sets for its customers' widgets]" \
             "listPartnerNotificationDeliveries[How your notifications reached you]" \
             "listPartnerNotifications[What your partner account was told]" \
             "listPartnerPresets[List the widgets a partner offers as presets]" \
             "listPartnerWorkflowPresets[List the workflows a partner offers as places to start]" \
             "removePartnerAdapterConnection[Remove an adapter key from a partner]" \
             "removePartnerDataDatabase[Stop keeping the data of a partner's compositions in its own database]" \
+            "removePartnerDemoContent[Remove an item from the demo content of a partner]" \
             "removePartnerPreset[Take a widget off the partner's presets]" \
             "removePartnerStorageDestination[Stop storing a partner's uploaded files in its own bucket]" \
             "removePartnerWorkflowPreset[Stop offering a workflow as a place to start]" \
@@ -428,6 +431,7 @@ case $state in
             "setPartnerPreset[Make a widget a preset, or replace a preset]" \
             "setPartnerStorageDestination[Set where a partner's uploaded files are stored]" \
             "setPartnerWorkflowPreset[Offer a workflow as a place to start, or replace what a key offers]" \
+            "updatePartnerDemoContent[Change an item of the demo content of a partner]" \
             "updatePartnerEntryContextSigning[Require a signed context, or stop requiring it]" \
             "updatePartnerNotificationSettings[Choose where your notifications go]" \
             "verifyPartnerDataDatabase[Check that a partner's own database still works]" \
@@ -1504,6 +1508,13 @@ refusals as &#39;since&#39; (400 &#39;INVALID_UNTIL&#39;)."
                     )
         _describe -t actions 'operations' _op_arguments -S '' && ret=0
         ;;
+      addPartnerDemoContent)
+        local -a _op_arguments
+        _op_arguments=(
+          "partnerId=:[PATH] The partner whose demo content to add to"
+                    )
+        _describe -t actions 'operations' _op_arguments -S '' && ret=0
+        ;;
       confirmPartnerAdapterConnection)
         local -a _op_arguments
         _op_arguments=(
@@ -1654,6 +1665,13 @@ refusals as &#39;since&#39; (400 &#39;INVALID_UNTIL&#39;)."
           )
         _describe -t actions 'operations' _op_arguments -S '' && ret=0
         ;;
+      listPartnerDemoContent)
+        local -a _op_arguments
+        _op_arguments=(
+          "partnerId=:[PATH] The partner whose demo content to list"
+                    )
+        _describe -t actions 'operations' _op_arguments -S '' && ret=0
+        ;;
       listPartnerNotificationDeliveries)
         local -a _op_arguments
         _op_arguments=(
@@ -1698,6 +1716,14 @@ refusals as &#39;since&#39; (400 &#39;INVALID_UNTIL&#39;)."
         local -a _op_arguments
         _op_arguments=(
           "partnerId=:[PATH] The partner whose database to remove"
+                    )
+        _describe -t actions 'operations' _op_arguments -S '' && ret=0
+        ;;
+      removePartnerDemoContent)
+        local -a _op_arguments
+        _op_arguments=(
+          "partnerId=:[PATH] The partner whose demo content to remove from"
+"itemId=:[PATH] The item to remove"
                     )
         _describe -t actions 'operations' _op_arguments -S '' && ret=0
         ;;
@@ -1800,6 +1826,14 @@ refusals as &#39;since&#39; (400 &#39;INVALID_UNTIL&#39;)."
         _op_arguments=(
           "partnerId=:[PATH] The partner whose starting point to set"
 "key=:[PATH] The name your code and the picker use for the starting point"
+                    )
+        _describe -t actions 'operations' _op_arguments -S '' && ret=0
+        ;;
+      updatePartnerDemoContent)
+        local -a _op_arguments
+        _op_arguments=(
+          "partnerId=:[PATH] The partner whose demo content to change"
+"itemId=:[PATH] The item to change"
                     )
         _describe -t actions 'operations' _op_arguments -S '' && ret=0
         ;;

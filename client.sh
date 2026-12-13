@@ -497,6 +497,8 @@ operation_parameters_minimum_occurrences["updateOrganizationApiKey:::UpdateOrgan
 operation_parameters_minimum_occurrences["updateOrganizationDomain:::orgId"]=1
 operation_parameters_minimum_occurrences["updateOrganizationDomain:::domainId"]=1
 operation_parameters_minimum_occurrences["updateOrganizationDomain:::UpdateDomainRequest"]=1
+operation_parameters_minimum_occurrences["addPartnerDemoContent:::partnerId"]=1
+operation_parameters_minimum_occurrences["addPartnerDemoContent:::AddPartnerDemoContentRequest"]=1
 operation_parameters_minimum_occurrences["confirmPartnerAdapterConnection:::partnerId"]=1
 operation_parameters_minimum_occurrences["confirmPartnerAdapterConnection:::adapterId"]=1
 operation_parameters_minimum_occurrences["confirmPartnerAdapterConnection:::credentialKey"]=1
@@ -541,6 +543,7 @@ operation_parameters_minimum_occurrences["getPartnerStorageDestination:::partner
 operation_parameters_minimum_occurrences["getPartnerStorageUsage:::partnerId"]=1
 operation_parameters_minimum_occurrences["getPartnerStorageUsage:::limit"]=0
 operation_parameters_minimum_occurrences["getPartnerStorageUsage:::offset"]=0
+operation_parameters_minimum_occurrences["listPartnerDemoContent:::partnerId"]=1
 operation_parameters_minimum_occurrences["listPartnerNotificationDeliveries:::partnerId"]=1
 operation_parameters_minimum_occurrences["listPartnerNotificationDeliveries:::limit"]=0
 operation_parameters_minimum_occurrences["listPartnerNotifications:::partnerId"]=1
@@ -552,6 +555,8 @@ operation_parameters_minimum_occurrences["removePartnerAdapterConnection:::partn
 operation_parameters_minimum_occurrences["removePartnerAdapterConnection:::adapterId"]=1
 operation_parameters_minimum_occurrences["removePartnerAdapterConnection:::credentialKey"]=1
 operation_parameters_minimum_occurrences["removePartnerDataDatabase:::partnerId"]=1
+operation_parameters_minimum_occurrences["removePartnerDemoContent:::partnerId"]=1
+operation_parameters_minimum_occurrences["removePartnerDemoContent:::itemId"]=1
 operation_parameters_minimum_occurrences["removePartnerPreset:::partnerId"]=1
 operation_parameters_minimum_occurrences["removePartnerPreset:::key"]=1
 operation_parameters_minimum_occurrences["removePartnerStorageDestination:::partnerId"]=1
@@ -583,6 +588,9 @@ operation_parameters_minimum_occurrences["setPartnerStorageDestination:::SetPart
 operation_parameters_minimum_occurrences["setPartnerWorkflowPreset:::partnerId"]=1
 operation_parameters_minimum_occurrences["setPartnerWorkflowPreset:::key"]=1
 operation_parameters_minimum_occurrences["setPartnerWorkflowPreset:::OfferWorkflowPresetRequest"]=1
+operation_parameters_minimum_occurrences["updatePartnerDemoContent:::partnerId"]=1
+operation_parameters_minimum_occurrences["updatePartnerDemoContent:::itemId"]=1
+operation_parameters_minimum_occurrences["updatePartnerDemoContent:::UpdatePartnerDemoContentRequest"]=1
 operation_parameters_minimum_occurrences["updatePartnerEntryContextSigning:::partnerId"]=1
 operation_parameters_minimum_occurrences["updatePartnerEntryContextSigning:::UpdatePartnerEntryContextSigningRequest"]=1
 operation_parameters_minimum_occurrences["updatePartnerEntryContextSigning:::Idempotency-Key"]=0
@@ -1200,6 +1208,8 @@ operation_parameters_maximum_occurrences["updateOrganizationApiKey:::UpdateOrgan
 operation_parameters_maximum_occurrences["updateOrganizationDomain:::orgId"]=0
 operation_parameters_maximum_occurrences["updateOrganizationDomain:::domainId"]=0
 operation_parameters_maximum_occurrences["updateOrganizationDomain:::UpdateDomainRequest"]=0
+operation_parameters_maximum_occurrences["addPartnerDemoContent:::partnerId"]=0
+operation_parameters_maximum_occurrences["addPartnerDemoContent:::AddPartnerDemoContentRequest"]=0
 operation_parameters_maximum_occurrences["confirmPartnerAdapterConnection:::partnerId"]=0
 operation_parameters_maximum_occurrences["confirmPartnerAdapterConnection:::adapterId"]=0
 operation_parameters_maximum_occurrences["confirmPartnerAdapterConnection:::credentialKey"]=0
@@ -1244,6 +1254,7 @@ operation_parameters_maximum_occurrences["getPartnerStorageDestination:::partner
 operation_parameters_maximum_occurrences["getPartnerStorageUsage:::partnerId"]=0
 operation_parameters_maximum_occurrences["getPartnerStorageUsage:::limit"]=0
 operation_parameters_maximum_occurrences["getPartnerStorageUsage:::offset"]=0
+operation_parameters_maximum_occurrences["listPartnerDemoContent:::partnerId"]=0
 operation_parameters_maximum_occurrences["listPartnerNotificationDeliveries:::partnerId"]=0
 operation_parameters_maximum_occurrences["listPartnerNotificationDeliveries:::limit"]=0
 operation_parameters_maximum_occurrences["listPartnerNotifications:::partnerId"]=0
@@ -1255,6 +1266,8 @@ operation_parameters_maximum_occurrences["removePartnerAdapterConnection:::partn
 operation_parameters_maximum_occurrences["removePartnerAdapterConnection:::adapterId"]=0
 operation_parameters_maximum_occurrences["removePartnerAdapterConnection:::credentialKey"]=0
 operation_parameters_maximum_occurrences["removePartnerDataDatabase:::partnerId"]=0
+operation_parameters_maximum_occurrences["removePartnerDemoContent:::partnerId"]=0
+operation_parameters_maximum_occurrences["removePartnerDemoContent:::itemId"]=0
 operation_parameters_maximum_occurrences["removePartnerPreset:::partnerId"]=0
 operation_parameters_maximum_occurrences["removePartnerPreset:::key"]=0
 operation_parameters_maximum_occurrences["removePartnerStorageDestination:::partnerId"]=0
@@ -1286,6 +1299,9 @@ operation_parameters_maximum_occurrences["setPartnerStorageDestination:::SetPart
 operation_parameters_maximum_occurrences["setPartnerWorkflowPreset:::partnerId"]=0
 operation_parameters_maximum_occurrences["setPartnerWorkflowPreset:::key"]=0
 operation_parameters_maximum_occurrences["setPartnerWorkflowPreset:::OfferWorkflowPresetRequest"]=0
+operation_parameters_maximum_occurrences["updatePartnerDemoContent:::partnerId"]=0
+operation_parameters_maximum_occurrences["updatePartnerDemoContent:::itemId"]=0
+operation_parameters_maximum_occurrences["updatePartnerDemoContent:::UpdatePartnerDemoContentRequest"]=0
 operation_parameters_maximum_occurrences["updatePartnerEntryContextSigning:::partnerId"]=0
 operation_parameters_maximum_occurrences["updatePartnerEntryContextSigning:::UpdatePartnerEntryContextSigningRequest"]=0
 operation_parameters_maximum_occurrences["updatePartnerEntryContextSigning:::Idempotency-Key"]=0
@@ -1900,6 +1916,8 @@ operation_parameters_collection_type["updateOrganizationApiKey:::UpdateOrganizat
 operation_parameters_collection_type["updateOrganizationDomain:::orgId"]=""
 operation_parameters_collection_type["updateOrganizationDomain:::domainId"]=""
 operation_parameters_collection_type["updateOrganizationDomain:::UpdateDomainRequest"]=""
+operation_parameters_collection_type["addPartnerDemoContent:::partnerId"]=""
+operation_parameters_collection_type["addPartnerDemoContent:::AddPartnerDemoContentRequest"]=""
 operation_parameters_collection_type["confirmPartnerAdapterConnection:::partnerId"]=""
 operation_parameters_collection_type["confirmPartnerAdapterConnection:::adapterId"]=""
 operation_parameters_collection_type["confirmPartnerAdapterConnection:::credentialKey"]=""
@@ -1944,6 +1962,7 @@ operation_parameters_collection_type["getPartnerStorageDestination:::partnerId"]
 operation_parameters_collection_type["getPartnerStorageUsage:::partnerId"]=""
 operation_parameters_collection_type["getPartnerStorageUsage:::limit"]=""
 operation_parameters_collection_type["getPartnerStorageUsage:::offset"]=""
+operation_parameters_collection_type["listPartnerDemoContent:::partnerId"]=""
 operation_parameters_collection_type["listPartnerNotificationDeliveries:::partnerId"]=""
 operation_parameters_collection_type["listPartnerNotificationDeliveries:::limit"]=""
 operation_parameters_collection_type["listPartnerNotifications:::partnerId"]=""
@@ -1955,6 +1974,8 @@ operation_parameters_collection_type["removePartnerAdapterConnection:::partnerId
 operation_parameters_collection_type["removePartnerAdapterConnection:::adapterId"]=""
 operation_parameters_collection_type["removePartnerAdapterConnection:::credentialKey"]=""
 operation_parameters_collection_type["removePartnerDataDatabase:::partnerId"]=""
+operation_parameters_collection_type["removePartnerDemoContent:::partnerId"]=""
+operation_parameters_collection_type["removePartnerDemoContent:::itemId"]=""
 operation_parameters_collection_type["removePartnerPreset:::partnerId"]=""
 operation_parameters_collection_type["removePartnerPreset:::key"]=""
 operation_parameters_collection_type["removePartnerStorageDestination:::partnerId"]=""
@@ -1986,6 +2007,9 @@ operation_parameters_collection_type["setPartnerStorageDestination:::SetPartnerS
 operation_parameters_collection_type["setPartnerWorkflowPreset:::partnerId"]=""
 operation_parameters_collection_type["setPartnerWorkflowPreset:::key"]=""
 operation_parameters_collection_type["setPartnerWorkflowPreset:::OfferWorkflowPresetRequest"]=""
+operation_parameters_collection_type["updatePartnerDemoContent:::partnerId"]=""
+operation_parameters_collection_type["updatePartnerDemoContent:::itemId"]=""
+operation_parameters_collection_type["updatePartnerDemoContent:::UpdatePartnerDemoContentRequest"]=""
 operation_parameters_collection_type["updatePartnerEntryContextSigning:::partnerId"]=""
 operation_parameters_collection_type["updatePartnerEntryContextSigning:::UpdatePartnerEntryContextSigningRequest"]=""
 operation_parameters_collection_type["updatePartnerEntryContextSigning:::Idempotency-Key"]=""
@@ -2775,6 +2799,7 @@ echo "  $ops" | column -t -s ';'
     echo ""
     echo -e "${BOLD}${WHITE}[partners]${OFF}"
 read -r -d '' ops <<EOF
+  ${CYAN}addPartnerDemoContent${OFF};Add a file to the demo content of a partner (AUTH)
   ${CYAN}confirmPartnerAdapterConnection${OFF};Confirm a partner's adapter address with the code that was emailed to it (AUTH)
   ${CYAN}createPartnerExtraCreditsInvoice${OFF};Buy extra credits for a partner (AUTH)
   ${CYAN}getMyPartners${OFF};Find the partner you administer (AUTH)
@@ -2793,12 +2818,14 @@ read -r -d '' ops <<EOF
   ${CYAN}getPartnerNotificationSettings${OFF};Where your notifications go (AUTH)
   ${CYAN}getPartnerStorageDestination${OFF};Get where a partner's uploaded files are stored (AUTH)
   ${CYAN}getPartnerStorageUsage${OFF};What a partner's customers store (AUTH)
+  ${CYAN}listPartnerDemoContent${OFF};List the demo content a partner sets for its customers' widgets (AUTH)
   ${CYAN}listPartnerNotificationDeliveries${OFF};How your notifications reached you (AUTH)
   ${CYAN}listPartnerNotifications${OFF};What your partner account was told (AUTH)
   ${CYAN}listPartnerPresets${OFF};List the widgets a partner offers as presets (AUTH)
   ${CYAN}listPartnerWorkflowPresets${OFF};List the workflows a partner offers as places to start (AUTH)
   ${CYAN}removePartnerAdapterConnection${OFF};Remove an adapter key from a partner (AUTH)
   ${CYAN}removePartnerDataDatabase${OFF};Stop keeping the data of a partner's compositions in its own database (AUTH)
+  ${CYAN}removePartnerDemoContent${OFF};Remove an item from the demo content of a partner (AUTH)
   ${CYAN}removePartnerPreset${OFF};Take a widget off the partner's presets (AUTH)
   ${CYAN}removePartnerStorageDestination${OFF};Stop storing a partner's uploaded files in its own bucket (AUTH)
   ${CYAN}removePartnerWorkflowPreset${OFF};Stop offering a workflow as a place to start (AUTH)
@@ -2812,6 +2839,7 @@ read -r -d '' ops <<EOF
   ${CYAN}setPartnerPreset${OFF};Make a widget a preset, or replace a preset (AUTH)
   ${CYAN}setPartnerStorageDestination${OFF};Set where a partner's uploaded files are stored (AUTH)
   ${CYAN}setPartnerWorkflowPreset${OFF};Offer a workflow as a place to start, or replace what a key offers (AUTH)
+  ${CYAN}updatePartnerDemoContent${OFF};Change an item of the demo content of a partner (AUTH)
   ${CYAN}updatePartnerEntryContextSigning${OFF};Require a signed context, or stop requiring it (AUTH)
   ${CYAN}updatePartnerNotificationSettings${OFF};Choose where your notifications go (AUTH)
   ${CYAN}verifyPartnerDataDatabase${OFF};Check that a partner's own database still works (AUTH)
@@ -6743,6 +6771,50 @@ print_updateOrganizationDomain_help() {
 }
 ##############################################################################
 #
+# Print help for addPartnerDemoContent operation
+#
+##############################################################################
+print_addPartnerDemoContent_help() {
+    echo ""
+    echo -e "${BOLD}${WHITE}addPartnerDemoContent - Add a file to the demo content of a partner${OFF}${BLUE}(AUTH - )${OFF}" | paste -sd' ' | fold -sw 80 | sed '2,$s/^/    /'
+    echo -e ""
+    echo -e "Adds a file you uploaded to your demo content. Upload it first with 'uploadFile', with your own key and without naming a
+customer, and send the id the upload answered with. The file stays in your own storage; nothing is copied. The kind of the item
+(image, video, audio or pdf) is the kind of the file and never changes.
+
+The item is given a name that never changes, and widgets are given the address of that name
+('https://api.widgetic.com/demo-media/<name>.<extension>'), which sends the browser to the file the item holds today. That is
+why a file can be replaced later ('updatePartnerDemoContent') and every widget that already shows it follows.
+
+A video can have a poster, an image you uploaded the same way. A file is one item, and you can have 50 items of each kind
+(the ones that are off count). The file must be one of your workspace's own: a file uploaded for one of your customers, a file
+that was removed and a file that was quarantined are refused like a file that does not exist.
+
+The caller must be the person who administers the partner (an API key of that account works), or a Widgetic administrator." | paste -sd' ' | fold -sw 80
+    echo -e ""
+    echo -e "${BOLD}${WHITE}Parameters${OFF}"
+    echo -e "  * ${GREEN}partnerId${OFF} ${BLUE}[string]${OFF} ${RED}(required)${OFF} ${CYAN}(default: null)${OFF} - The partner whose demo content to add to ${YELLOW}Specify as: partnerId=value${OFF}" | paste -sd' ' | fold -sw 80 | sed '2,$s/^/    /'
+    echo -e "  * ${GREEN}body${OFF} ${BLUE}[application/json]${OFF} ${RED}(required)${OFF}${OFF} - " | paste -sd' ' | fold -sw 80 | sed '2,$s/^/    /'
+    echo -e ""
+    echo ""
+    echo -e "${BOLD}${WHITE}Responses${OFF}"
+    code=201
+    echo -e "${result_color_table[${code:0:1}]}  201;The item that was added${OFF}" | paste -sd' ' | column -t -s ';' | fold -sw 80 | sed '2,$s/^/       /'
+    code=400
+    echo -e "${result_color_table[${code:0:1}]}  400;A field is malformed or not allowed, the file is not an image, a video, a sound or a PDF document (DEMO_CONTENT_FILE_TYPE_NOT_SUPPORTED), or a poster is not an image or is for something that is not a video (DEMO_CONTENT_POSTER_INVALID)${OFF}" | paste -sd' ' | column -t -s ';' | fold -sw 80 | sed '2,$s/^/       /'
+    code=401
+    echo -e "${result_color_table[${code:0:1}]}  401;The API key is missing or invalid${OFF}" | paste -sd' ' | column -t -s ';' | fold -sw 80 | sed '2,$s/^/       /'
+    code=403
+    echo -e "${result_color_table[${code:0:1}]}  403;The caller does not administer this partner (a partner that does not exist is refused the same way)${OFF}" | paste -sd' ' | column -t -s ';' | fold -sw 80 | sed '2,$s/^/       /'
+    code=404
+    echo -e "${result_color_table[${code:0:1}]}  404;No usable file of the partner's workspace has the id (DEMO_CONTENT_FILE_NOT_FOUND; 'error.param' says which field)${OFF}" | paste -sd' ' | column -t -s ';' | fold -sw 80 | sed '2,$s/^/       /'
+    code=409
+    echo -e "${result_color_table[${code:0:1}]}  409;The file is an item already (DEMO_CONTENT_FILE_ALREADY_ADDED; 'error.details.itemId' says which), the partner has as many items of the kind as it may (DEMO_CONTENT_LIMIT_REACHED), or the partner has no workspace to keep demo content in (PARTNER_WORKSPACE_MISSING)${OFF}" | paste -sd' ' | column -t -s ';' | fold -sw 80 | sed '2,$s/^/       /'
+    code=503
+    echo -e "${result_color_table[${code:0:1}]}  503;Demo content cannot be set on this server right now (DEMO_CONTENT_UNAVAILABLE)${OFF}" | paste -sd' ' | column -t -s ';' | fold -sw 80 | sed '2,$s/^/       /'
+}
+##############################################################################
+#
 # Print help for confirmPartnerAdapterConnection operation
 #
 ##############################################################################
@@ -7445,6 +7517,45 @@ The caller must be the person who administers the partner (an API key of that ac
 }
 ##############################################################################
 #
+# Print help for listPartnerDemoContent operation
+#
+##############################################################################
+print_listPartnerDemoContent_help() {
+    echo ""
+    echo -e "${BOLD}${WHITE}listPartnerDemoContent - List the demo content a partner sets for its customers' widgets${OFF}${BLUE}(AUTH - )${OFF}" | paste -sd' ' | fold -sw 80 | sed '2,$s/^/    /'
+    echo -e ""
+    echo -e "The files the widgets made in the partner's workspace are filled with when they are first built: images, videos, sounds and PDF
+documents. Set them before your customers start, the way you set your Brand kit.
+
+Widgetic has demo content of its own, and it is the fallback **for each kind**: a kind you have at least one item of that is on
+and has a file is served from your files alone, and a kind you have none of is served from Widgetic's. 'kinds' says which, for each
+of the four kinds, and how many items you have of it.
+
+Every kind is a series. Each customer's widgets walk it one step at a time: the first widget a customer makes is offered the
+series from its first item, the second from the next, and so on, round to the first again. Each customer has a place of its own.
+Order the series with 'position'.
+
+The caller must be the person who administers the partner (an API key of that account works), or a Widgetic administrator." | paste -sd' ' | fold -sw 80
+    echo -e ""
+    echo -e "${BOLD}${WHITE}Parameters${OFF}"
+    echo -e "  * ${GREEN}partnerId${OFF} ${BLUE}[string]${OFF} ${RED}(required)${OFF} ${CYAN}(default: null)${OFF} - The partner whose demo content to list ${YELLOW}Specify as: partnerId=value${OFF}" | paste -sd' ' | fold -sw 80 | sed '2,$s/^/    /'
+    echo ""
+    echo -e "${BOLD}${WHITE}Responses${OFF}"
+    code=200
+    echo -e "${result_color_table[${code:0:1}]}  200;The partner's demo content (every kind served from Widgetic's, and no items, when it has set none)${OFF}" | paste -sd' ' | column -t -s ';' | fold -sw 80 | sed '2,$s/^/       /'
+    code=400
+    echo -e "${result_color_table[${code:0:1}]}  400;The partner id is not an id${OFF}" | paste -sd' ' | column -t -s ';' | fold -sw 80 | sed '2,$s/^/       /'
+    code=401
+    echo -e "${result_color_table[${code:0:1}]}  401;The API key is missing or invalid${OFF}" | paste -sd' ' | column -t -s ';' | fold -sw 80 | sed '2,$s/^/       /'
+    code=403
+    echo -e "${result_color_table[${code:0:1}]}  403;The caller does not administer this partner (a partner that does not exist is refused the same way)${OFF}" | paste -sd' ' | column -t -s ';' | fold -sw 80 | sed '2,$s/^/       /'
+    code=409
+    echo -e "${result_color_table[${code:0:1}]}  409;The partner has no workspace to keep demo content in (PARTNER_WORKSPACE_MISSING). Widgetic staff meet it for a partner that does not exist, too${OFF}" | paste -sd' ' | column -t -s ';' | fold -sw 80 | sed '2,$s/^/       /'
+    code=503
+    echo -e "${result_color_table[${code:0:1}]}  503;Demo content cannot be set on this server right now (DEMO_CONTENT_UNAVAILABLE)${OFF}" | paste -sd' ' | column -t -s ';' | fold -sw 80 | sed '2,$s/^/       /'
+}
+##############################################################################
+#
 # Print help for listPartnerNotificationDeliveries operation
 #
 ##############################################################################
@@ -7680,6 +7791,43 @@ Widgetic administrator." | paste -sd' ' | fold -sw 80
     echo -e "${result_color_table[${code:0:1}]}  429;Too many changes in a short time. Try again after the Retry-After seconds.${OFF}" | paste -sd' ' | column -t -s ';' | fold -sw 80 | sed '2,$s/^/       /'
     code=503
     echo -e "${result_color_table[${code:0:1}]}  503;Widgetic could not check what the database holds (PARTNER_DATABASE_UNAVAILABLE). Nothing was changed.${OFF}" | paste -sd' ' | column -t -s ';' | fold -sw 80 | sed '2,$s/^/       /'
+}
+##############################################################################
+#
+# Print help for removePartnerDemoContent operation
+#
+##############################################################################
+print_removePartnerDemoContent_help() {
+    echo ""
+    echo -e "${BOLD}${WHITE}removePartnerDemoContent - Remove an item from the demo content of a partner${OFF}${BLUE}(AUTH - )${OFF}" | paste -sd' ' | fold -sw 80 | sed '2,$s/^/    /'
+    echo -e ""
+    echo -e "Removes the item from your demo content. The file it held is not touched: it stays in your storage and in your uploads.
+
+**The item's address stops working.** A widget that was made with this item and still shows its address finds nothing there. To
+stop widgets being offered an item and keep the widgets that already show it working, switch it off instead
+('updatePartnerDemoContent' with 'active: false').
+
+The caller must be the person who administers the partner (an API key of that account works), or a Widgetic administrator." | paste -sd' ' | fold -sw 80
+    echo -e ""
+    echo -e "${BOLD}${WHITE}Parameters${OFF}"
+    echo -e "  * ${GREEN}partnerId${OFF} ${BLUE}[string]${OFF} ${RED}(required)${OFF} ${CYAN}(default: null)${OFF} - The partner whose demo content to remove from ${YELLOW}Specify as: partnerId=value${OFF}" | paste -sd' ' | fold -sw 80 | sed '2,$s/^/    /'
+    echo -e "  * ${GREEN}itemId${OFF} ${BLUE}[string]${OFF} ${RED}(required)${OFF} ${CYAN}(default: null)${OFF} - The item to remove ${YELLOW}Specify as: itemId=value${OFF}" | paste -sd' ' | fold -sw 80 | sed '2,$s/^/    /'
+    echo ""
+    echo -e "${BOLD}${WHITE}Responses${OFF}"
+    code=200
+    echo -e "${result_color_table[${code:0:1}]}  200;The item was removed${OFF}" | paste -sd' ' | column -t -s ';' | fold -sw 80 | sed '2,$s/^/       /'
+    code=400
+    echo -e "${result_color_table[${code:0:1}]}  400;An id is not an id${OFF}" | paste -sd' ' | column -t -s ';' | fold -sw 80 | sed '2,$s/^/       /'
+    code=401
+    echo -e "${result_color_table[${code:0:1}]}  401;The API key is missing or invalid${OFF}" | paste -sd' ' | column -t -s ';' | fold -sw 80 | sed '2,$s/^/       /'
+    code=403
+    echo -e "${result_color_table[${code:0:1}]}  403;The caller does not administer this partner (a partner that does not exist is refused the same way)${OFF}" | paste -sd' ' | column -t -s ';' | fold -sw 80 | sed '2,$s/^/       /'
+    code=404
+    echo -e "${result_color_table[${code:0:1}]}  404;The partner has no such item (DEMO_CONTENT_NOT_FOUND)${OFF}" | paste -sd' ' | column -t -s ';' | fold -sw 80 | sed '2,$s/^/       /'
+    code=409
+    echo -e "${result_color_table[${code:0:1}]}  409;The partner has no workspace to keep demo content in (PARTNER_WORKSPACE_MISSING)${OFF}" | paste -sd' ' | column -t -s ';' | fold -sw 80 | sed '2,$s/^/       /'
+    code=503
+    echo -e "${result_color_table[${code:0:1}]}  503;Demo content cannot be set on this server right now (DEMO_CONTENT_UNAVAILABLE)${OFF}" | paste -sd' ' | column -t -s ';' | fold -sw 80 | sed '2,$s/^/       /'
 }
 ##############################################################################
 #
@@ -8348,6 +8496,47 @@ administrator, who offers the partner's workflow on its behalf." | paste -sd' ' 
     echo -e "${result_color_table[${code:0:1}]}  422;The workflow cannot be given away as it is (see the description for the reasons)${OFF}" | paste -sd' ' | column -t -s ';' | fold -sw 80 | sed '2,$s/^/       /'
     code=503
     echo -e "${result_color_table[${code:0:1}]}  503;Workflows cannot be used on this server right now${OFF}" | paste -sd' ' | column -t -s ';' | fold -sw 80 | sed '2,$s/^/       /'
+}
+##############################################################################
+#
+# Print help for updatePartnerDemoContent operation
+#
+##############################################################################
+print_updatePartnerDemoContent_help() {
+    echo ""
+    echo -e "${BOLD}${WHITE}updatePartnerDemoContent - Change an item of the demo content of a partner${OFF}${BLUE}(AUTH - )${OFF}" | paste -sd' ' | fold -sw 80 | sed '2,$s/^/    /'
+    echo -e ""
+    echo -e "Gives an item another file, a poster, a label or another place in its series, or switches it on or off. Send the fields you
+want to change; the rest of the item stays as it is.
+
+A new file ('uploadId') must be of the same kind as the item: an item keeps its kind and its name for good, so a video is
+replaced by a video. Every widget that already shows the item shows the new file within minutes, with no change to the widget.
+Switch an item off ('active: false') instead of removing it when you only want widgets to stop being offered it: its address
+keeps working for the widgets that already show it.
+
+The caller must be the person who administers the partner (an API key of that account works), or a Widgetic administrator." | paste -sd' ' | fold -sw 80
+    echo -e ""
+    echo -e "${BOLD}${WHITE}Parameters${OFF}"
+    echo -e "  * ${GREEN}partnerId${OFF} ${BLUE}[string]${OFF} ${RED}(required)${OFF} ${CYAN}(default: null)${OFF} - The partner whose demo content to change ${YELLOW}Specify as: partnerId=value${OFF}" | paste -sd' ' | fold -sw 80 | sed '2,$s/^/    /'
+    echo -e "  * ${GREEN}itemId${OFF} ${BLUE}[string]${OFF} ${RED}(required)${OFF} ${CYAN}(default: null)${OFF} - The item to change ${YELLOW}Specify as: itemId=value${OFF}" | paste -sd' ' | fold -sw 80 | sed '2,$s/^/    /'
+    echo -e "  * ${GREEN}body${OFF} ${BLUE}[application/json]${OFF} ${RED}(required)${OFF}${OFF} - " | paste -sd' ' | fold -sw 80 | sed '2,$s/^/    /'
+    echo -e ""
+    echo ""
+    echo -e "${BOLD}${WHITE}Responses${OFF}"
+    code=200
+    echo -e "${result_color_table[${code:0:1}]}  200;The item as it is now${OFF}" | paste -sd' ' | column -t -s ';' | fold -sw 80 | sed '2,$s/^/       /'
+    code=400
+    echo -e "${result_color_table[${code:0:1}]}  400;No field was sent, a field is malformed or not allowed, the file is not an image, a video, a sound or a PDF document, or a poster is not an image or is for something that is not a video${OFF}" | paste -sd' ' | column -t -s ';' | fold -sw 80 | sed '2,$s/^/       /'
+    code=401
+    echo -e "${result_color_table[${code:0:1}]}  401;The API key is missing or invalid${OFF}" | paste -sd' ' | column -t -s ';' | fold -sw 80 | sed '2,$s/^/       /'
+    code=403
+    echo -e "${result_color_table[${code:0:1}]}  403;The caller does not administer this partner (a partner that does not exist is refused the same way)${OFF}" | paste -sd' ' | column -t -s ';' | fold -sw 80 | sed '2,$s/^/       /'
+    code=404
+    echo -e "${result_color_table[${code:0:1}]}  404;The partner has no such item (DEMO_CONTENT_NOT_FOUND), or no usable file of the partner's workspace has the id (DEMO_CONTENT_FILE_NOT_FOUND)${OFF}" | paste -sd' ' | column -t -s ';' | fold -sw 80 | sed '2,$s/^/       /'
+    code=409
+    echo -e "${result_color_table[${code:0:1}]}  409;The new file is of another kind than the item (DEMO_CONTENT_KIND_MISMATCH), the file is an item already (DEMO_CONTENT_FILE_ALREADY_ADDED), or the partner has no workspace to keep demo content in (PARTNER_WORKSPACE_MISSING)${OFF}" | paste -sd' ' | column -t -s ';' | fold -sw 80 | sed '2,$s/^/       /'
+    code=503
+    echo -e "${result_color_table[${code:0:1}]}  503;Demo content cannot be set on this server right now (DEMO_CONTENT_UNAVAILABLE)${OFF}" | paste -sd' ' | column -t -s ';' | fold -sw 80 | sed '2,$s/^/       /'
 }
 ##############################################################################
 #
@@ -16226,6 +16415,84 @@ call_updateOrganizationDomain() {
 
 ##############################################################################
 #
+# Call addPartnerDemoContent operation
+#
+##############################################################################
+call_addPartnerDemoContent() {
+    # ignore error about 'path_parameter_names' being unused; passed by reference
+    # shellcheck disable=SC2034
+    local path_parameter_names=(partnerId)
+    # ignore error about 'query_parameter_names' being unused; passed by reference
+    # shellcheck disable=SC2034
+    local query_parameter_names=(  )
+    local path
+
+    if ! path=$(build_request_path "/v1/partners/{partnerId}/demo-content" path_parameter_names query_parameter_names); then
+        ERROR_MSG=$path
+        exit 1
+    fi
+    local method="POST"
+    local headers_curl
+    headers_curl=$(header_arguments_to_curl)
+    if [[ -n $header_accept ]]; then
+        headers_curl="${headers_curl} -H 'Accept: ${header_accept}'"
+    fi
+
+    local basic_auth_option=""
+    if [[ -n $basic_auth_credential ]]; then
+        basic_auth_option="-u ${basic_auth_credential}"
+    fi
+    local body_json_curl=""
+
+    #
+    # Check if the user provided 'Content-type' headers in the
+    # command line. If not try to set them based on the OpenAPI specification
+    # if values produces and consumes are defined unambiguously
+    #
+    if [[ -z $header_content_type ]]; then
+        header_content_type="application/json"
+    fi
+
+
+    if [[ -z $header_content_type && "$force" = false ]]; then
+        :
+        echo "ERROR: Request's content-type not specified!!!"
+        echo "This operation expects content-type in one of the following formats:"
+        echo -e "\\t- application/json"
+        echo ""
+        echo "Use '--content-type' to set proper content type"
+        exit 1
+    else
+        headers_curl="${headers_curl} -H 'Content-type: ${header_content_type}'"
+    fi
+
+
+    #
+    # If we have received some body content over pipe, pass it from the
+    # temporary file to cURL
+    #
+    if [[ -n $body_content_temp_file ]]; then
+        if [[ "$print_curl" = true ]]; then
+            echo "cat ${body_content_temp_file} | curl ${basic_auth_option} ${curl_arguments} ${headers_curl} -X ${method} \"${host}${path}\" -d @-"
+        else
+            eval "cat ${body_content_temp_file} | curl ${basic_auth_option} ${curl_arguments} ${headers_curl} -X ${method} \"${host}${path}\" -d @-"
+        fi
+        rm "${body_content_temp_file}"
+    #
+    # If not, try to build the content body from arguments KEY==VALUE and KEY:=VALUE
+    #
+    else
+        body_json_curl=$(body_parameters_to_json)
+        if [[ "$print_curl" = true ]]; then
+            echo "curl ${basic_auth_option} ${curl_arguments} ${headers_curl} -X ${method} ${body_json_curl} \"${host}${path}\""
+        else
+            eval "curl ${basic_auth_option} ${curl_arguments} ${headers_curl} -X ${method} ${body_json_curl} \"${host}${path}\""
+        fi
+    fi
+}
+
+##############################################################################
+#
 # Call confirmPartnerAdapterConnection operation
 #
 ##############################################################################
@@ -16958,6 +17225,42 @@ call_getPartnerStorageUsage() {
 
 ##############################################################################
 #
+# Call listPartnerDemoContent operation
+#
+##############################################################################
+call_listPartnerDemoContent() {
+    # ignore error about 'path_parameter_names' being unused; passed by reference
+    # shellcheck disable=SC2034
+    local path_parameter_names=(partnerId)
+    # ignore error about 'query_parameter_names' being unused; passed by reference
+    # shellcheck disable=SC2034
+    local query_parameter_names=(  )
+    local path
+
+    if ! path=$(build_request_path "/v1/partners/{partnerId}/demo-content" path_parameter_names query_parameter_names); then
+        ERROR_MSG=$path
+        exit 1
+    fi
+    local method="GET"
+    local headers_curl
+    headers_curl=$(header_arguments_to_curl)
+    if [[ -n $header_accept ]]; then
+        headers_curl="${headers_curl} -H 'Accept: ${header_accept}'"
+    fi
+
+    local basic_auth_option=""
+    if [[ -n $basic_auth_credential ]]; then
+        basic_auth_option="-u ${basic_auth_credential}"
+    fi
+    if [[ "$print_curl" = true ]]; then
+        echo "curl -d '' ${basic_auth_option} ${curl_arguments} ${headers_curl} -X ${method} \"${host}${path}\""
+    else
+        eval "curl -d '' ${basic_auth_option} ${curl_arguments} ${headers_curl} -X ${method} \"${host}${path}\""
+    fi
+}
+
+##############################################################################
+#
 # Call listPartnerNotificationDeliveries operation
 #
 ##############################################################################
@@ -17151,6 +17454,42 @@ call_removePartnerDataDatabase() {
     local path
 
     if ! path=$(build_request_path "/v1/partners/{partnerId}/data-database" path_parameter_names query_parameter_names); then
+        ERROR_MSG=$path
+        exit 1
+    fi
+    local method="DELETE"
+    local headers_curl
+    headers_curl=$(header_arguments_to_curl)
+    if [[ -n $header_accept ]]; then
+        headers_curl="${headers_curl} -H 'Accept: ${header_accept}'"
+    fi
+
+    local basic_auth_option=""
+    if [[ -n $basic_auth_credential ]]; then
+        basic_auth_option="-u ${basic_auth_credential}"
+    fi
+    if [[ "$print_curl" = true ]]; then
+        echo "curl -d '' ${basic_auth_option} ${curl_arguments} ${headers_curl} -X ${method} \"${host}${path}\""
+    else
+        eval "curl -d '' ${basic_auth_option} ${curl_arguments} ${headers_curl} -X ${method} \"${host}${path}\""
+    fi
+}
+
+##############################################################################
+#
+# Call removePartnerDemoContent operation
+#
+##############################################################################
+call_removePartnerDemoContent() {
+    # ignore error about 'path_parameter_names' being unused; passed by reference
+    # shellcheck disable=SC2034
+    local path_parameter_names=(partnerId itemId)
+    # ignore error about 'query_parameter_names' being unused; passed by reference
+    # shellcheck disable=SC2034
+    local query_parameter_names=(  )
+    local path
+
+    if ! path=$(build_request_path "/v1/partners/{partnerId}/demo-content/{itemId}" path_parameter_names query_parameter_names); then
         ERROR_MSG=$path
         exit 1
     fi
@@ -17875,6 +18214,84 @@ call_setPartnerWorkflowPreset() {
         exit 1
     fi
     local method="PUT"
+    local headers_curl
+    headers_curl=$(header_arguments_to_curl)
+    if [[ -n $header_accept ]]; then
+        headers_curl="${headers_curl} -H 'Accept: ${header_accept}'"
+    fi
+
+    local basic_auth_option=""
+    if [[ -n $basic_auth_credential ]]; then
+        basic_auth_option="-u ${basic_auth_credential}"
+    fi
+    local body_json_curl=""
+
+    #
+    # Check if the user provided 'Content-type' headers in the
+    # command line. If not try to set them based on the OpenAPI specification
+    # if values produces and consumes are defined unambiguously
+    #
+    if [[ -z $header_content_type ]]; then
+        header_content_type="application/json"
+    fi
+
+
+    if [[ -z $header_content_type && "$force" = false ]]; then
+        :
+        echo "ERROR: Request's content-type not specified!!!"
+        echo "This operation expects content-type in one of the following formats:"
+        echo -e "\\t- application/json"
+        echo ""
+        echo "Use '--content-type' to set proper content type"
+        exit 1
+    else
+        headers_curl="${headers_curl} -H 'Content-type: ${header_content_type}'"
+    fi
+
+
+    #
+    # If we have received some body content over pipe, pass it from the
+    # temporary file to cURL
+    #
+    if [[ -n $body_content_temp_file ]]; then
+        if [[ "$print_curl" = true ]]; then
+            echo "cat ${body_content_temp_file} | curl ${basic_auth_option} ${curl_arguments} ${headers_curl} -X ${method} \"${host}${path}\" -d @-"
+        else
+            eval "cat ${body_content_temp_file} | curl ${basic_auth_option} ${curl_arguments} ${headers_curl} -X ${method} \"${host}${path}\" -d @-"
+        fi
+        rm "${body_content_temp_file}"
+    #
+    # If not, try to build the content body from arguments KEY==VALUE and KEY:=VALUE
+    #
+    else
+        body_json_curl=$(body_parameters_to_json)
+        if [[ "$print_curl" = true ]]; then
+            echo "curl ${basic_auth_option} ${curl_arguments} ${headers_curl} -X ${method} ${body_json_curl} \"${host}${path}\""
+        else
+            eval "curl ${basic_auth_option} ${curl_arguments} ${headers_curl} -X ${method} ${body_json_curl} \"${host}${path}\""
+        fi
+    fi
+}
+
+##############################################################################
+#
+# Call updatePartnerDemoContent operation
+#
+##############################################################################
+call_updatePartnerDemoContent() {
+    # ignore error about 'path_parameter_names' being unused; passed by reference
+    # shellcheck disable=SC2034
+    local path_parameter_names=(partnerId itemId)
+    # ignore error about 'query_parameter_names' being unused; passed by reference
+    # shellcheck disable=SC2034
+    local query_parameter_names=(  )
+    local path
+
+    if ! path=$(build_request_path "/v1/partners/{partnerId}/demo-content/{itemId}" path_parameter_names query_parameter_names); then
+        ERROR_MSG=$path
+        exit 1
+    fi
+    local method="PATCH"
     local headers_curl
     headers_curl=$(header_arguments_to_curl)
     if [[ -n $header_accept ]]; then
@@ -21679,6 +22096,9 @@ case $key in
     updateOrganizationDomain)
     operation="updateOrganizationDomain"
     ;;
+    addPartnerDemoContent)
+    operation="addPartnerDemoContent"
+    ;;
     confirmPartnerAdapterConnection)
     operation="confirmPartnerAdapterConnection"
     ;;
@@ -21733,6 +22153,9 @@ case $key in
     getPartnerStorageUsage)
     operation="getPartnerStorageUsage"
     ;;
+    listPartnerDemoContent)
+    operation="listPartnerDemoContent"
+    ;;
     listPartnerNotificationDeliveries)
     operation="listPartnerNotificationDeliveries"
     ;;
@@ -21750,6 +22173,9 @@ case $key in
     ;;
     removePartnerDataDatabase)
     operation="removePartnerDataDatabase"
+    ;;
+    removePartnerDemoContent)
+    operation="removePartnerDemoContent"
     ;;
     removePartnerPreset)
     operation="removePartnerPreset"
@@ -21789,6 +22215,9 @@ case $key in
     ;;
     setPartnerWorkflowPreset)
     operation="setPartnerWorkflowPreset"
+    ;;
+    updatePartnerDemoContent)
+    operation="updatePartnerDemoContent"
     ;;
     updatePartnerEntryContextSigning)
     operation="updatePartnerEntryContextSigning"
@@ -22389,6 +22818,9 @@ case $operation in
     updateOrganizationDomain)
     call_updateOrganizationDomain
     ;;
+    addPartnerDemoContent)
+    call_addPartnerDemoContent
+    ;;
     confirmPartnerAdapterConnection)
     call_confirmPartnerAdapterConnection
     ;;
@@ -22443,6 +22875,9 @@ case $operation in
     getPartnerStorageUsage)
     call_getPartnerStorageUsage
     ;;
+    listPartnerDemoContent)
+    call_listPartnerDemoContent
+    ;;
     listPartnerNotificationDeliveries)
     call_listPartnerNotificationDeliveries
     ;;
@@ -22460,6 +22895,9 @@ case $operation in
     ;;
     removePartnerDataDatabase)
     call_removePartnerDataDatabase
+    ;;
+    removePartnerDemoContent)
+    call_removePartnerDemoContent
     ;;
     removePartnerPreset)
     call_removePartnerPreset
@@ -22499,6 +22937,9 @@ case $operation in
     ;;
     setPartnerWorkflowPreset)
     call_setPartnerWorkflowPreset
+    ;;
+    updatePartnerDemoContent)
+    call_updatePartnerDemoContent
     ;;
     updatePartnerEntryContextSigning)
     call_updatePartnerEntryContextSigning

@@ -173,6 +173,7 @@ _client.sh()
     operations["listOrganizationTranslations"]=1
     operations["updateOrganizationApiKey"]=1
     operations["updateOrganizationDomain"]=1
+    operations["addPartnerDemoContent"]=1
     operations["confirmPartnerAdapterConnection"]=1
     operations["createPartnerExtraCreditsInvoice"]=1
     operations["getMyPartners"]=1
@@ -191,12 +192,14 @@ _client.sh()
     operations["getPartnerNotificationSettings"]=1
     operations["getPartnerStorageDestination"]=1
     operations["getPartnerStorageUsage"]=1
+    operations["listPartnerDemoContent"]=1
     operations["listPartnerNotificationDeliveries"]=1
     operations["listPartnerNotifications"]=1
     operations["listPartnerPresets"]=1
     operations["listPartnerWorkflowPresets"]=1
     operations["removePartnerAdapterConnection"]=1
     operations["removePartnerDataDatabase"]=1
+    operations["removePartnerDemoContent"]=1
     operations["removePartnerPreset"]=1
     operations["removePartnerStorageDestination"]=1
     operations["removePartnerWorkflowPreset"]=1
@@ -210,6 +213,7 @@ _client.sh()
     operations["setPartnerPreset"]=1
     operations["setPartnerStorageDestination"]=1
     operations["setPartnerWorkflowPreset"]=1
+    operations["updatePartnerDemoContent"]=1
     operations["updatePartnerEntryContextSigning"]=1
     operations["updatePartnerNotificationSettings"]=1
     operations["verifyPartnerDataDatabase"]=1
@@ -380,6 +384,7 @@ _client.sh()
     operation_parameters["listOrganizationTranslations"]="orgId= status= projectId= X-Managed-User-Id: X-Managed-User-External-Id: "
     operation_parameters["updateOrganizationApiKey"]="orgId= keyId= "
     operation_parameters["updateOrganizationDomain"]="orgId= domainId= "
+    operation_parameters["addPartnerDemoContent"]="partnerId= "
     operation_parameters["confirmPartnerAdapterConnection"]="partnerId= adapterId= credentialKey= "
     operation_parameters["createPartnerExtraCreditsInvoice"]="partnerId= Idempotency-Key: "
     operation_parameters["getMyPartners"]=""
@@ -398,12 +403,14 @@ _client.sh()
     operation_parameters["getPartnerNotificationSettings"]="partnerId= "
     operation_parameters["getPartnerStorageDestination"]="partnerId= "
     operation_parameters["getPartnerStorageUsage"]="partnerId= limit= offset= "
+    operation_parameters["listPartnerDemoContent"]="partnerId= "
     operation_parameters["listPartnerNotificationDeliveries"]="partnerId= limit= "
     operation_parameters["listPartnerNotifications"]="partnerId= limit= before= "
     operation_parameters["listPartnerPresets"]="partnerId= "
     operation_parameters["listPartnerWorkflowPresets"]="partnerId= "
     operation_parameters["removePartnerAdapterConnection"]="partnerId= adapterId= credentialKey= "
     operation_parameters["removePartnerDataDatabase"]="partnerId= "
+    operation_parameters["removePartnerDemoContent"]="partnerId= itemId= "
     operation_parameters["removePartnerPreset"]="partnerId= key= "
     operation_parameters["removePartnerStorageDestination"]="partnerId= "
     operation_parameters["removePartnerWorkflowPreset"]="partnerId= key= "
@@ -417,6 +424,7 @@ _client.sh()
     operation_parameters["setPartnerPreset"]="partnerId= key= "
     operation_parameters["setPartnerStorageDestination"]="partnerId= "
     operation_parameters["setPartnerWorkflowPreset"]="partnerId= key= "
+    operation_parameters["updatePartnerDemoContent"]="partnerId= itemId= "
     operation_parameters["updatePartnerEntryContextSigning"]="partnerId= Idempotency-Key: "
     operation_parameters["updatePartnerNotificationSettings"]="partnerId= Idempotency-Key: "
     operation_parameters["verifyPartnerDataDatabase"]="partnerId= "

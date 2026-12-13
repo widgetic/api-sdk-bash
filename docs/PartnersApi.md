@@ -4,6 +4,7 @@ All URIs are relative to */v1*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
+[**addPartnerDemoContent**](PartnersApi.md#addPartnerDemoContent) | **POST** /partners/{partnerId}/demo-content | Add a file to the demo content of a partner
 [**confirmPartnerAdapterConnection**](PartnersApi.md#confirmPartnerAdapterConnection) | **POST** /partners/{partnerId}/adapter-connections/{adapterId}/{credentialKey}/confirm | Confirm a partner&#39;s adapter address with the code that was emailed to it
 [**createPartnerExtraCreditsInvoice**](PartnersApi.md#createPartnerExtraCreditsInvoice) | **POST** /partners/{partnerId}/credits/extra-invoice | Buy extra credits for a partner
 [**getMyPartners**](PartnersApi.md#getMyPartners) | **GET** /partners/mine | Find the partner you administer
@@ -22,12 +23,14 @@ Method | HTTP request | Description
 [**getPartnerNotificationSettings**](PartnersApi.md#getPartnerNotificationSettings) | **GET** /partners/{partnerId}/notifications/settings | Where your notifications go
 [**getPartnerStorageDestination**](PartnersApi.md#getPartnerStorageDestination) | **GET** /partners/{partnerId}/storage | Get where a partner&#39;s uploaded files are stored
 [**getPartnerStorageUsage**](PartnersApi.md#getPartnerStorageUsage) | **GET** /partners/{partnerId}/storage/usage | What a partner&#39;s customers store
+[**listPartnerDemoContent**](PartnersApi.md#listPartnerDemoContent) | **GET** /partners/{partnerId}/demo-content | List the demo content a partner sets for its customers&#39; widgets
 [**listPartnerNotificationDeliveries**](PartnersApi.md#listPartnerNotificationDeliveries) | **GET** /partners/{partnerId}/notifications/deliveries | How your notifications reached you
 [**listPartnerNotifications**](PartnersApi.md#listPartnerNotifications) | **GET** /partners/{partnerId}/notifications | What your partner account was told
 [**listPartnerPresets**](PartnersApi.md#listPartnerPresets) | **GET** /partners/{partnerId}/presets | List the widgets a partner offers as presets
 [**listPartnerWorkflowPresets**](PartnersApi.md#listPartnerWorkflowPresets) | **GET** /partners/{partnerId}/workflow-presets | List the workflows a partner offers as places to start
 [**removePartnerAdapterConnection**](PartnersApi.md#removePartnerAdapterConnection) | **DELETE** /partners/{partnerId}/adapter-connections/{adapterId}/{credentialKey} | Remove an adapter key from a partner
 [**removePartnerDataDatabase**](PartnersApi.md#removePartnerDataDatabase) | **DELETE** /partners/{partnerId}/data-database | Stop keeping the data of a partner&#39;s compositions in its own database
+[**removePartnerDemoContent**](PartnersApi.md#removePartnerDemoContent) | **DELETE** /partners/{partnerId}/demo-content/{itemId} | Remove an item from the demo content of a partner
 [**removePartnerPreset**](PartnersApi.md#removePartnerPreset) | **DELETE** /partners/{partnerId}/presets/{key} | Take a widget off the partner&#39;s presets
 [**removePartnerStorageDestination**](PartnersApi.md#removePartnerStorageDestination) | **DELETE** /partners/{partnerId}/storage | Stop storing a partner&#39;s uploaded files in its own bucket
 [**removePartnerWorkflowPreset**](PartnersApi.md#removePartnerWorkflowPreset) | **DELETE** /partners/{partnerId}/workflow-presets/{key} | Stop offering a workflow as a place to start
@@ -41,11 +44,60 @@ Method | HTTP request | Description
 [**setPartnerPreset**](PartnersApi.md#setPartnerPreset) | **PUT** /partners/{partnerId}/presets/{key} | Make a widget a preset, or replace a preset
 [**setPartnerStorageDestination**](PartnersApi.md#setPartnerStorageDestination) | **PUT** /partners/{partnerId}/storage | Set where a partner&#39;s uploaded files are stored
 [**setPartnerWorkflowPreset**](PartnersApi.md#setPartnerWorkflowPreset) | **PUT** /partners/{partnerId}/workflow-presets/{key} | Offer a workflow as a place to start, or replace what a key offers
+[**updatePartnerDemoContent**](PartnersApi.md#updatePartnerDemoContent) | **PATCH** /partners/{partnerId}/demo-content/{itemId} | Change an item of the demo content of a partner
 [**updatePartnerEntryContextSigning**](PartnersApi.md#updatePartnerEntryContextSigning) | **PUT** /partners/{partnerId}/entry-context-signing | Require a signed context, or stop requiring it
 [**updatePartnerNotificationSettings**](PartnersApi.md#updatePartnerNotificationSettings) | **PUT** /partners/{partnerId}/notifications/settings | Choose where your notifications go
 [**verifyPartnerDataDatabase**](PartnersApi.md#verifyPartnerDataDatabase) | **POST** /partners/{partnerId}/data-database/verify | Check that a partner&#39;s own database still works
 [**verifyPartnerStorageDestination**](PartnersApi.md#verifyPartnerStorageDestination) | **POST** /partners/{partnerId}/storage/verify | Check that a partner&#39;s storage destination still works
 
+
+
+## addPartnerDemoContent
+
+Add a file to the demo content of a partner
+
+Adds a file you uploaded to your demo content. Upload it first with 'uploadFile', with your own key and without naming a
+customer, and send the id the upload answered with. The file stays in your own storage; nothing is copied. The kind of the item
+(image, video, audio or pdf) is the kind of the file and never changes.
+
+The item is given a name that never changes, and widgets are given the address of that name
+('https://api.widgetic.com/demo-media/<name>.<extension>'), which sends the browser to the file the item holds today. That is
+why a file can be replaced later ('updatePartnerDemoContent') and every widget that already shows it follows.
+
+A video can have a poster, an image you uploaded the same way. A file is one item, and you can have 50 items of each kind
+(the ones that are off count). The file must be one of your workspace's own: a file uploaded for one of your customers, a file
+that was removed and a file that was quarantined are refused like a file that does not exist.
+
+The caller must be the person who administers the partner (an API key of that account works), or a Widgetic administrator.
+
+### Example
+
+```bash
+client.sh addPartnerDemoContent partnerId=value
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **partnerId** | **string** | The partner whose demo content to add to | [default to null]
+ **addPartnerDemoContentRequest** | [**AddPartnerDemoContentRequest**](AddPartnerDemoContentRequest.md) |  |
+
+### Return type
+
+[**PartnerDemoItemResponse**](PartnerDemoItemResponse.md)
+
+### Authorization
+
+[apiKeyAuth](../README.md#apiKeyAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
 ## confirmPartnerAdapterConnection
@@ -869,6 +921,52 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 
+## listPartnerDemoContent
+
+List the demo content a partner sets for its customers' widgets
+
+The files the widgets made in the partner's workspace are filled with when they are first built: images, videos, sounds and PDF
+documents. Set them before your customers start, the way you set your Brand kit.
+
+Widgetic has demo content of its own, and it is the fallback **for each kind**: a kind you have at least one item of that is on
+and has a file is served from your files alone, and a kind you have none of is served from Widgetic's. 'kinds' says which, for each
+of the four kinds, and how many items you have of it.
+
+Every kind is a series. Each customer's widgets walk it one step at a time: the first widget a customer makes is offered the
+series from its first item, the second from the next, and so on, round to the first again. Each customer has a place of its own.
+Order the series with 'position'.
+
+The caller must be the person who administers the partner (an API key of that account works), or a Widgetic administrator.
+
+### Example
+
+```bash
+client.sh listPartnerDemoContent partnerId=value
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **partnerId** | **string** | The partner whose demo content to list | [default to null]
+
+### Return type
+
+[**ListPartnerDemoContent200Response**](ListPartnerDemoContent200Response.md)
+
+### Authorization
+
+[apiKeyAuth](../README.md#apiKeyAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not Applicable
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+
 ## listPartnerNotificationDeliveries
 
 How your notifications reached you
@@ -1137,6 +1235,48 @@ Name | Type | Description  | Notes
 ### Return type
 
 [**PartnerDataDatabaseRemovalResponse**](PartnerDataDatabaseRemovalResponse.md)
+
+### Authorization
+
+[apiKeyAuth](../README.md#apiKeyAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not Applicable
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+
+## removePartnerDemoContent
+
+Remove an item from the demo content of a partner
+
+Removes the item from your demo content. The file it held is not touched: it stays in your storage and in your uploads.
+
+**The item's address stops working.** A widget that was made with this item and still shows its address finds nothing there. To
+stop widgets being offered an item and keep the widgets that already show it working, switch it off instead
+('updatePartnerDemoContent' with 'active: false').
+
+The caller must be the person who administers the partner (an API key of that account works), or a Widgetic administrator.
+
+### Example
+
+```bash
+client.sh removePartnerDemoContent partnerId=value itemId=value
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **partnerId** | **string** | The partner whose demo content to remove from | [default to null]
+ **itemId** | **string** | The item to remove | [default to null]
+
+### Return type
+
+[**RemovePartnerDemoContent200Response**](RemovePartnerDemoContent200Response.md)
 
 ### Authorization
 
@@ -1871,6 +2011,51 @@ Name | Type | Description  | Notes
 ### Return type
 
 [**SetPartnerWorkflowPreset200Response**](SetPartnerWorkflowPreset200Response.md)
+
+### Authorization
+
+[apiKeyAuth](../README.md#apiKeyAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+
+## updatePartnerDemoContent
+
+Change an item of the demo content of a partner
+
+Gives an item another file, a poster, a label or another place in its series, or switches it on or off. Send the fields you
+want to change; the rest of the item stays as it is.
+
+A new file ('uploadId') must be of the same kind as the item: an item keeps its kind and its name for good, so a video is
+replaced by a video. Every widget that already shows the item shows the new file within minutes, with no change to the widget.
+Switch an item off ('active: false') instead of removing it when you only want widgets to stop being offered it: its address
+keeps working for the widgets that already show it.
+
+The caller must be the person who administers the partner (an API key of that account works), or a Widgetic administrator.
+
+### Example
+
+```bash
+client.sh updatePartnerDemoContent partnerId=value itemId=value
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **partnerId** | **string** | The partner whose demo content to change | [default to null]
+ **itemId** | **string** | The item to change | [default to null]
+ **updatePartnerDemoContentRequest** | [**UpdatePartnerDemoContentRequest**](UpdatePartnerDemoContentRequest.md) |  |
+
+### Return type
+
+[**PartnerDemoItemResponse**](PartnerDemoItemResponse.md)
 
 ### Authorization
 
